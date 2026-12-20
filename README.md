@@ -532,6 +532,7 @@
 * 国内经验
     * [字节分布式数据治理的思路](https://mp.weixin.qq.com/s/eQCe3CWZ-h6z_hZJnQsULQ) 从问题出发，分布式自治
 * 海外精要
+    * [DPDP-Compliant Air-Gapped 70B Legal LLM Architecture](https://www.gurdharam.com/blog/dpdp-air-gapped-legal-llm) - 面向印度《数字个人数据保护法》（DPDP Act 2023）的纯本地回环 70B 大模型与离线 MCP 检索架构实践，无任何外部 HTTP 出站流量。
 
 
 ## 网站外链
