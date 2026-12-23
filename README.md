@@ -410,6 +410,7 @@
     * [ipleak](https://ipleak.net/) - 检查IP泄露工具
     * [Browser Leaks](https://browserleaks.com/) - 检查浏览器泄露信息工具
     * [DNS Leaks](https://www.dnsleaktest.com/) - 检查DNS泄露信息工具
+    * [AnonymFlow DNS leak test](https://www.anonymflow.com/en/tools/dns-leak-test) - 发起四次一次性 DNS 查询并列出实际应答的解析器及其所在国家，可判断开启 VPN 后 DNS 是否绕过隧道（英文）
 
 * 检索
     * [searx: Privacy-respecting metasearch engine](https://github.com/searx/searx) - 隐私防追踪检索引擎
