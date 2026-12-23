@@ -405,6 +405,7 @@
     * [DataDefender](https://github.com/armenak/DataDefender) - java版本的识别，脱敏工具
     * [新加坡 pdpc](https://www.pdpc.gov.sg/news-and-events/announcements/2022/05/data-anonymisation-tool-now-available) - 新加坡官方的数据脱敏工具 | [详细说明](https://www.pdpc.gov.sg/-/media/Files/PDPC/PDF-Files/Advisory-Guidelines/Guide-to-Basic-Anonymisation-31-March-2022.ashx)
     * [Apache ShardingSphere](https://github.com/apache/shardingsphere) - 可以在JDBC层面进行数据脱敏
+    * [office-pdf-local-fidelity-benchmark](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark) - MIT开源PDF涂黑脱敏漏字、Info/XMP元数据残留与本地OOXML保真度测试基准及零上传检测工具（[在线零上传检测器](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/)）
 
 * 网络
     * [ipleak](https://ipleak.net/) - 检查IP泄露工具
