@@ -1,0 +1,146 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Global Canonical Regulatory Instrument Record (RegID v1.0)",
+  "description": "Cross-jurisdiction machine-readable catalog of major data security, privacy, and AI compliance instruments indexed by canonical RegID.",
+  "type": "object",
+  "required": [
+    "id",
+    "reg_id",
+    "jurisdiction",
+    "authority",
+    "title_zh",
+    "title_en",
+    "doc_type",
+    "status",
+    "domains",
+    "feed_source",
+    "verification"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9.-]+$",
+      "description": "lowercase stable record key derived from reg_id"
+    },
+    "reg_id": {
+      "type": "string",
+      "pattern": "^[A-Z]{2,3}(?:-[A-Z]{2})?-[A-Z0-9]+(?:-[A-Z0-9.]+){1,4}$",
+      "description": "globally unique canonical Regulation Identifier"
+    },
+    "legacy_id": {
+      "type": "string"
+    },
+    "jurisdiction": {
+      "type": "string",
+      "pattern": "^[A-Z]{2,3}(?:-[A-Z0-9]{2,4})?$"
+    },
+    "authority": {
+      "type": "string",
+      "minLength": 2
+    },
+    "official_doc_no": {
+      "type": "string"
+    },
+    "title_zh": {
+      "type": "string",
+      "minLength": 2
+    },
+    "title_en": {
+      "type": "string",
+      "minLength": 2
+    },
+    "doc_type": {
+      "type": "string",
+      "enum": [
+        "statute",
+        "administrative_regulation",
+        "departmental_rule",
+        "normative_document",
+        "mandatory_standard",
+        "recommended_standard",
+        "technical_guidance",
+        "international_standard",
+        "regulatory_opinion",
+        "enforcement_notice",
+        "draft_for_comment"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "in_force",
+        "partially_in_force",
+        "adopted_not_yet_in_force",
+        "draft_for_comment",
+        "amended",
+        "superseded",
+        "repealed"
+      ]
+    },
+    "promulgated_date": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "effective_date": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "published_precision": {
+      "type": "string"
+    },
+    "milestones": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["date", "scope"],
+        "properties": {
+          "date": { "type": "string", "minLength": 4 },
+          "scope": { "type": "string", "minLength": 4 }
+        }
+      }
+    },
+    "domains": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "official_url": {
+      "type": "string",
+      "pattern": "^https?://"
+    },
+    "machine_url": {
+      "type": "string",
+      "pattern": "^https?://"
+    },
+    "http_verified_status": {
+      "type": "string"
+    },
+    "feed_source": {
+      "type": "string",
+      "minLength": 2
+    },
+    "amends_reg_id": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "supersedes_reg_id": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "verification": {
+      "type": "string",
+      "enum": ["confirmed", "disputed", "unverified"]
+    },
+    "evidence_quote": {
+      "type": "string"
+    },
+    "conflict_note": {
+      "type": "string"
+    },
+    "source_id": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}

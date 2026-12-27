@@ -722,6 +722,134 @@
       "official": true,
       "note": "检索结果页,非标准正文;用于佐证标准号与名称存在,量化阈值仍需取正文",
       "doc_kind": "index"
+    },
+    {
+      "id": "cac-order-24-risk-assessment-full",
+      "title": "网络数据安全风险评估办法（国家网信办、工信部、公安部令 第24号全文）",
+      "url": "https://www.cac.gov.cn/2026-06/18/c_1783525609815499.htm",
+      "category": "rule",
+      "publisher": "国家互联网信息办公室、工业和信息化部、公安部",
+      "official": true
+    },
+    {
+      "id": "cac-order-25-small-pi-processors",
+      "title": "小型个人信息处理者个人信息保护简化措施规定（令第25号）",
+      "url": "https://www.cac.gov.cn/2026-07/24/c_1786638889704872.htm",
+      "category": "rule",
+      "publisher": "国家互联网信息办公室、公安部",
+      "official": true
+    },
+    {
+      "id": "cac-order-21-anthropomorphic-ai",
+      "title": "人工智能拟人化互动服务管理暂行办法（令第21号）",
+      "url": "https://www.cac.gov.cn/2026-04/10/c_1777558395078289.htm",
+      "category": "rule",
+      "publisher": "国家互联网信息办公室等五部门",
+      "official": true
+    },
+    {
+      "id": "cac-order-23-mcn-distribution",
+      "title": "互联网信息内容多渠道分发服务管理规定（令第23号）",
+      "url": "https://www.cac.gov.cn/2026-05/29/c_1781795864412597.htm",
+      "category": "rule",
+      "publisher": "国家互联网信息办公室等五部门",
+      "official": true
+    },
+    {
+      "id": "cac-ai-labeling-measures-2025",
+      "title": "人工智能生成合成内容标识办法（国信办通字〔2025〕2号）",
+      "url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+      "category": "normative_document",
+      "publisher": "国家互联网信息办公室、工业和信息化部、公安部、国家广播电视总局",
+      "official": true
+    },
+    {
+      "id": "cac-incident-reporting-measures-2025",
+      "title": "国家网络安全事件报告管理办法",
+      "url": "https://www.cac.gov.cn/2025-09/15/c_1759583017717009.htm",
+      "category": "normative_document",
+      "publisher": "国家互联网信息办公室",
+      "official": true
+    },
+    {
+      "id": "cac-cyber-labeling-measures-2026",
+      "title": "网络安全标识管理办法（国信办发文〔2026〕4号）",
+      "url": "https://www.miit.gov.cn/jgsj/waj/wjfb/art/2026/art_b269dcde9d9d4381b35119b0b1d88f83.html",
+      "category": "normative_document",
+      "publisher": "国家互联网信息办公室、工业和信息化部、公安部",
+      "official": true
+    },
+    {
+      "id": "cac-minors-large-platform-id-2026",
+      "title": "未成年人用户数量巨大和对未成年人群体具有显著影响的网络平台服务提供者认定办法（国信办发文〔2026〕2号）",
+      "url": "https://www.cac.gov.cn/2026-02/28/c_1774010730056867.htm",
+      "category": "normative_document",
+      "publisher": "国家互联网信息办公室",
+      "official": true
+    },
+    {
+      "id": "cac-did-interoperability-2026",
+      "title": "分布式数字身份互通互认应用规定（国信办发文〔2026〕9号）",
+      "url": "https://www.cac.gov.cn/2026-11/27/c_1797537998148556.htm",
+      "category": "normative_document",
+      "publisher": "国家互联网信息办公室等十一部门",
+      "official": true
+    },
+    {
+      "id": "mps-network-id-measures-2025",
+      "title": "国家网络身份认证公共服务管理办法（六部门令第173号）",
+      "url": "https://www.cac.gov.cn/2025-05/23/c_1749711107835487.htm",
+      "category": "rule",
+      "publisher": "公安部、国家互联网信息办公室等六部门",
+      "official": true
+    },
+    {
+      "id": "oscca-cii-commercial-crypto-2025",
+      "title": "关键信息基础设施商用密码使用管理规定（国家密码管理局令第5号）",
+      "url": "https://www.cac.gov.cn/2025-07/01/c_1753083518894995.htm",
+      "category": "rule",
+      "publisher": "国家密码管理局",
+      "official": true
+    },
+    {
+      "id": "cac-cbdt-qa-2026-09",
+      "title": "数据出境安全管理政策法规问答（2026年9月）",
+      "url": "https://www.cac.gov.cn/2026-09/11/c_1790876549989064.htm",
+      "category": "qa",
+      "publisher": "国家互联网信息办公室",
+      "official": true
+    },
+    {
+      "id": "cac-app-notice-2026-09-30apps",
+      "title": "关于30款App个人信息收集使用问题的通报",
+      "url": "https://www.cac.gov.cn/2026-09/20/c_1791481881543149.htm",
+      "category": "enforcement",
+      "publisher": "国家互联网信息办公室",
+      "official": true
+    },
+    {
+      "id": "cac-audit-certified-institutions-b3-2026-10",
+      "title": "通过个人信息保护合规审计服务认证的专业机构名单（第三批）",
+      "url": "https://www.cac.gov.cn/2026-10/28/c_1794942554784626.htm",
+      "category": "notice",
+      "publisher": "国家互联网信息办公室",
+      "official": true
+    },
+    {
+      "id": "cac-aigf-3-0-2026-09",
+      "title": "《人工智能安全治理框架》3.0版发布公告",
+      "url": "https://www.cac.gov.cn/2026-09/14/c_1791137092283345.htm",
+      "category": "guide",
+      "publisher": "全国网络安全标准化技术委员会",
+      "official": true
+    },
+    {
+      "id": "tc260-pi-identification-guide-2026-12",
+      "title": "网络安全标准实践指南——个人信息保护 个人信息识别指南（网安秘字〔2026〕139号）",
+      "url": "https://www.tc260.org.cn/tc260/tzgg/202612/1f38ae6dffab47f5b7b3e432f3ceaaaf.shtml",
+      "category": "guide",
+      "publisher": "全国网络安全标准化技术委员会",
+      "official": true
     }
   ]
 }

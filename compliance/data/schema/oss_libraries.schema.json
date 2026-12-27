@@ -1,0 +1,61 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Verified Open-Source Privacy & Data Security Library Record",
+  "description": "One actively maintained open-source library for privacy engineering, PII detection/redaction, PETs, AI guardrails, data governance, DLP, or compliance-as-code.",
+  "type": "object",
+  "required": [
+    "id",
+    "full_name",
+    "url",
+    "category",
+    "stargazers_count",
+    "license_effective",
+    "pushed_at",
+    "archived",
+    "description_en",
+    "description_zh",
+    "verified_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "full_name": {
+      "type": "string",
+      "pattern": "^[^/]+/[^/]+$"
+    },
+    "url": {
+      "type": "string",
+      "pattern": "^https://github\\.com/"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "pii_redaction_synthetic",
+        "privacy_as_code_compliance",
+        "pets",
+        "ai_llm_security",
+        "data_governance_access",
+        "secret_scanning_dlp",
+        "regulatory_legal_schemas"
+      ]
+    },
+    "subcategory": { "type": "string" },
+    "stargazers_count": { "type": "integer" },
+    "forks_count": { "type": "integer" },
+    "license": { "type": "string" },
+    "license_effective": { "type": "string", "minLength": 2 },
+    "language": { "type": "string" },
+    "language_note": { "type": "string" },
+    "pushed_at": { "type": "string", "minLength": 10 },
+    "archived": { "type": "boolean" },
+    "homepage": { "type": "string" },
+    "description_en": { "type": "string", "minLength": 10 },
+    "description_zh": { "type": "string", "minLength": 8 },
+    "why_it_matters": { "type": "string" },
+    "watch_note": { "type": "string" },
+    "editorial_note": { "type": "string" },
+    "verified_at": { "type": "string", "minLength": 10 }
+  }
+}

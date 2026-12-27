@@ -17,6 +17,11 @@
       "pattern": "^[a-z0-9-]+$",
       "description": "stable kebab-case identifier"
     },
+    "reg_id": {
+      "type": "string",
+      "pattern": "^[A-Z]{2,3}(?:-[A-Z]{2})?-[A-Z0-9]+(?:-[A-Z0-9.]+){1,4}$",
+      "description": "canonical cross-jurisdiction Regulation Identifier (RegID v1.0), e.g. CN-LAW-PIPL-2021"
+    },
     "name": {
       "type": "string",
       "minLength": 2,
@@ -62,11 +67,12 @@
       "type": "string",
       "enum": [
         "in_force",
+        "adopted_not_yet_in_force",
         "draft_for_comment",
         "superseded",
         "repealed"
       ],
-      "description": "draft_for_comment = 征求意见稿, must never be presented as binding"
+      "description": "adopted_not_yet_in_force = 已公布待施行; draft_for_comment = 征求意见稿, must never be presented as binding"
     },
     "topics": {
       "type": "array",

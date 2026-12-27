@@ -5,6 +5,7 @@
   "records": [
     {
       "id": "csl-2016",
+      "reg_id": "CN-LAW-CSL-2016",
       "name": "中华人民共和国网络安全法",
       "name_en": "Cybersecurity Law of the People's Republic of China",
       "abbr": "CSL",
@@ -27,6 +28,7 @@
     },
     {
       "id": "csl-amendment-2025",
+      "reg_id": "CN-LAW-CSL-2025",
       "name": "全国人民代表大会常务委员会关于修改《中华人民共和国网络安全法》的决定",
       "level": "law",
       "publisher": "全国人民代表大会常务委员会",
@@ -46,6 +48,7 @@
     },
     {
       "id": "dsl",
+      "reg_id": "CN-LAW-DSL-2021",
       "name": "中华人民共和国数据安全法",
       "name_en": "Data Security Law of the People's Republic of China",
       "abbr": "DSL",
@@ -67,6 +70,7 @@
     },
     {
       "id": "pipl",
+      "reg_id": "CN-LAW-PIPL-2021",
       "name": "中华人民共和国个人信息保护法",
       "name_en": "Personal Information Protection Law",
       "abbr": "PIPL",
@@ -89,6 +93,7 @@
     },
     {
       "id": "network-data-security-regulation",
+      "reg_id": "CN-REG-SC-2024-790",
       "name": "网络数据安全管理条例",
       "level": "regulation",
       "publisher": "国务院",
@@ -112,6 +117,7 @@
     },
     {
       "id": "minors-network-protection-regulation",
+      "reg_id": "CN-REG-SC-2023-766",
       "name": "未成年人网络保护条例",
       "level": "regulation",
       "publisher": "国务院",
@@ -129,6 +135,7 @@
     },
     {
       "id": "cross-border-flow-provisions",
+      "reg_id": "CN-ORDER-CAC-2024-16",
       "name": "促进和规范数据跨境流动规定",
       "level": "rule",
       "publisher": "国家互联网信息办公室",
@@ -149,6 +156,7 @@
     },
     {
       "id": "cross-border-assessment-measures",
+      "reg_id": "CN-ORDER-CAC-2022-11",
       "name": "数据出境安全评估办法",
       "level": "rule",
       "publisher": "国家互联网信息办公室",
@@ -169,6 +177,7 @@
     },
     {
       "id": "cross-border-standard-contract-measures",
+      "reg_id": "CN-ORDER-CAC-2023-13",
       "name": "个人信息出境标准合同办法",
       "level": "rule",
       "publisher": "国家互联网信息办公室",
@@ -189,6 +198,7 @@
     },
     {
       "id": "compliance-audit-measures",
+      "reg_id": "CN-ORDER-CAC-2025-18",
       "name": "个人信息保护合规审计管理办法",
       "level": "rule",
       "publisher": "国家互联网信息办公室",
@@ -207,6 +217,7 @@
     },
     {
       "id": "face-recognition-measures",
+      "reg_id": "CN-ORDER-CAC-2025-19",
       "name": "人脸识别技术应用安全管理办法",
       "level": "rule",
       "publisher": "国家互联网信息办公室、公安部",
@@ -226,6 +237,7 @@
     },
     {
       "id": "genai-interim-measures",
+      "reg_id": "CN-ORDER-CAC-2023-15",
       "name": "生成式人工智能服务管理暂行办法",
       "level": "rule",
       "publisher": "国家互联网信息办公室等七部门",
@@ -245,6 +257,7 @@
     },
     {
       "id": "algorithm-recommendation-provisions",
+      "reg_id": "CN-ORDER-CAC-2021-09",
       "name": "互联网信息服务算法推荐管理规定",
       "level": "rule",
       "publisher": "国家互联网信息办公室等四部门",
@@ -262,6 +275,7 @@
     },
     {
       "id": "deep-synthesis-provisions",
+      "reg_id": "CN-ORDER-CAC-2022-12",
       "name": "互联网信息服务深度合成管理规定",
       "level": "rule",
       "publisher": "国家互联网信息办公室等三部门",
@@ -280,6 +294,7 @@
     },
     {
       "id": "cybersecurity-review-measures-2022",
+      "reg_id": "CN-ORDER-CAC-2021-08",
       "name": "网络安全审查办法(2022)",
       "level": "rule",
       "publisher": "国家互联网信息办公室等十三部门",
@@ -299,6 +314,7 @@
     },
     {
       "id": "automotive-data-provisions",
+      "reg_id": "CN-ORDER-CAC-2021-07",
       "name": "汽车数据安全管理若干规定(试行)",
       "level": "rule",
       "publisher": "国家互联网信息办公室等五部门",
@@ -317,6 +333,7 @@
     },
     {
       "id": "children-pi-protection-provisions",
+      "reg_id": "CN-ORDER-CAC-2019-04",
       "name": "儿童个人信息网络保护规定",
       "level": "rule",
       "publisher": "国家互联网信息办公室",
@@ -335,6 +352,7 @@
     },
     {
       "id": "app-necessary-pi-scope",
+      "reg_id": "CN-NORM-CAC-2021-14",
       "name": "常见类型移动互联网应用程序必要个人信息范围规定",
       "level": "normative_document",
       "publisher": "国家互联网信息办公室等四部门",
@@ -353,6 +371,7 @@
     },
     {
       "id": "app-violation-identification-method",
+      "reg_id": "CN-NORM-CAC-2019-191",
       "name": "App违法违规收集使用个人信息行为认定方法",
       "level": "normative_document",
       "publisher": "国家互联网信息办公室、工业和信息化部、公安部、市场监管总局",
@@ -371,6 +390,7 @@
     },
     {
       "id": "gbt-43697-2024",
+      "reg_id": "CN-STD-GBT43697-2024",
       "name": "GB/T 43697-2024 数据安全技术 数据分类分级规则",
       "level": "standard",
       "publisher": "国家市场监督管理总局、国家标准化管理委员会",
@@ -391,6 +411,7 @@
     },
     {
       "id": "tc260-pi-standard-system-2025",
+      "reg_id": "CN-DRAFT-TC260-PISS-2025",
       "name": "个人信息保护国家标准体系(2025版)",
       "level": "guide",
       "publisher": "全国网络安全标准化技术委员会",
@@ -407,6 +428,7 @@
     },
     {
       "id": "pi-export-certification-measures",
+      "reg_id": "CN-ORDER-CAC-2025-20",
       "name": "个人信息出境认证办法",
       "level": "rule",
       "publisher": "国家互联网信息办公室、国家市场监督管理总局",
@@ -427,9 +449,10 @@
     },
     {
       "id": "network-data-risk-assessment-measures",
+      "reg_id": "CN-ORDER-CAC-2026-24",
       "name": "网络数据安全风险评估办法",
       "level": "rule",
-      "publisher": "国家互联网信息办公室",
+      "publisher": "国家互联网信息办公室、工业和信息化部、公安部",
       "effective_date": "2026-08-20",
       "status": "in_force",
       "topics": [
@@ -437,14 +460,16 @@
         "important_data"
       ],
       "summary": "重要数据处理者年度风险评估与报送制度;报告须在评估完成后20个工作日内报送。",
-      "source_id": "network-data-risk-assessment-2026-08-20",
-      "source_url": "https://www.cac.gov.cn/2026-08/20/c_1788889498173657.htm",
+      "source_id": "cac-order-24-risk-assessment-full,network-data-risk-assessment-2026-08-20",
+      "source_url": "https://www.cac.gov.cn/2026-06/18/c_1783525609815499.htm",
       "verification": "confirmed",
-      "evidence_quote": "于2026年8月20日起施行",
-      "conflict_note": "本库归档的是实施答记者问,办法全文尚未归档;条文级引用前需取全文。"
+      "evidence_quote": "第二十五条 本办法自2026年8月20日起施行",
+      "document_number": "国家互联网信息办公室、工业和信息化部、公安部令 第24号",
+      "promulgated_date": "2026-06-18"
     },
     {
       "id": "financial-data-classification-guide",
+      "reg_id": "CN-GUIDE-CAC-2026-02",
       "name": "金融信息服务数据分类分级指南",
       "level": "guide",
       "publisher": "国家互联网信息办公室、中国人民银行、金融监管总局、证监会、国家统计局、国家外汇管理局",
@@ -465,6 +490,7 @@
     },
     {
       "id": "large-pi-processor-provisions-draft",
+      "reg_id": "CN-DRAFT-CAC-2026-LPP",
       "name": "大型个人信息处理者个人信息保护规定(征求意见稿)",
       "level": "rule",
       "publisher": "国家互联网信息办公室",
@@ -484,6 +510,7 @@
     },
     {
       "id": "pi-cert-standard-change-2025",
+      "reg_id": "CN-NOTICE-SAMR-2025-1225",
       "name": "关于变更个人信息出境认证依据标准的公告",
       "level": "normative_document",
       "publisher": "国家市场监督管理总局、国家互联网信息办公室",
@@ -502,6 +529,7 @@
     },
     {
       "id": "dpo-reporting-announcement",
+      "reg_id": "CN-NOTICE-CAC-2025-DPO",
       "name": "关于开展个人信息保护负责人信息报送工作的公告",
       "level": "normative_document",
       "publisher": "国家互联网信息办公室",
@@ -520,6 +548,7 @@
     },
     {
       "id": "minors-audit-reporting-announcement",
+      "reg_id": "CN-NOTICE-CAC-2025-MINORS",
       "name": "关于报送未成年人个人信息保护合规审计情况的公告",
       "level": "normative_document",
       "publisher": "国家互联网信息办公室",
@@ -538,6 +567,7 @@
     },
     {
       "id": "face-recognition-filing-announcement",
+      "reg_id": "CN-NOTICE-CAC-2025-FACE",
       "name": "关于开展人脸识别技术应用备案工作的公告",
       "level": "normative_document",
       "publisher": "国家互联网信息办公室",
@@ -555,6 +585,7 @@
     },
     {
       "id": "pi-certification-impl-rules",
+      "reg_id": "CN-NORM-SAMR-2022-PICERT",
       "name": "个人信息保护认证实施规则",
       "level": "normative_document",
       "publisher": "国家市场监督管理总局、国家互联网信息办公室",
@@ -572,6 +603,7 @@
     },
     {
       "id": "gbt-39335-2020",
+      "reg_id": "CN-STD-GBT39335-2020",
       "name": "GB/T 39335-2020 信息安全技术 个人信息安全影响评估指南",
       "level": "standard",
       "publisher": "国家市场监督管理总局、国家标准化管理委员会(TC260 技术归口)",
@@ -589,6 +621,7 @@
     },
     {
       "id": "gbt-42582-2023",
+      "reg_id": "CN-STD-GBT42582-2023",
       "name": "GB/T 42582-2023 信息安全技术 移动互联网应用程序(APP)个人信息安全测评规范",
       "level": "standard",
       "publisher": "国家市场监督管理总局、国家标准化管理委员会(TC260 技术归口)",
@@ -606,6 +639,7 @@
     },
     {
       "id": "gbt-44588-2024",
+      "reg_id": "CN-STD-GBT44588-2024",
       "name": "GB/T 44588-2024 数据安全技术 互联网平台及产品服务个人信息处理规则",
       "level": "standard",
       "publisher": "国家市场监督管理总局、国家标准化管理委员会(TC260 技术归口)",
@@ -623,6 +657,7 @@
     },
     {
       "id": "gbt-45392-2025",
+      "reg_id": "CN-STD-GBT45392-2025",
       "name": "GB/T 45392-2025 数据安全技术 基于个人信息的自动化决策安全要求",
       "level": "standard",
       "publisher": "国家市场监督管理总局、国家标准化管理委员会(TC260 技术归口)",
@@ -640,6 +675,7 @@
     },
     {
       "id": "gbt-45404-2025",
+      "reg_id": "CN-STD-GBT45404-2025",
       "name": "GB/T 45404-2025 数据安全技术 大型互联网企业内设个人信息保护监督机构要求",
       "level": "standard",
       "publisher": "国家市场监督管理总局、国家标准化管理委员会(TC260 技术归口)",
@@ -657,6 +693,7 @@
     },
     {
       "id": "gbt-45574-2025",
+      "reg_id": "CN-STD-GBT45574-2025",
       "name": "GB/T 45574-2025 数据安全技术 敏感个人信息处理安全要求",
       "level": "standard",
       "publisher": "国家市场监督管理总局、国家标准化管理委员会(TC260 技术归口)",
@@ -674,6 +711,7 @@
     },
     {
       "id": "gbt-46068-2025",
+      "reg_id": "CN-STD-GBT46068-2025",
       "name": "GB/T 46068-2025 数据安全技术 个人信息跨境处理活动安全认证要求",
       "level": "standard",
       "publisher": "国家市场监督管理总局、国家标准化管理委员会(TC260 技术归口)",
@@ -691,6 +729,7 @@
     },
     {
       "id": "gbt-35273-2020",
+      "reg_id": "CN-STD-GBT35273-2020",
       "name": "GB/T 35273-2020 信息安全技术 个人信息安全规范",
       "level": "standard",
       "publisher": "国家市场监督管理总局、国家标准化管理委员会(TC260 技术归口)",
@@ -705,6 +744,274 @@
       "verification": "confirmed",
       "evidence_quote": "2                       GB/T 35273-2020   推荐性国家标准",
       "conflict_note": "个保国标体系(2025版)定稿附件标注其状态为「修订中(草案)」,不宜作长期基线锁死。"
+    },
+    {
+      "id": "ai-generated-content-labeling-measures-2025",
+      "reg_id": "CN-NORM-CAC-2025-02",
+      "name": "人工智能生成合成内容标识办法",
+      "name_en": "Measures for Labeling Artificial Intelligence-Generated Synthetic Content",
+      "level": "normative_document",
+      "publisher": "国家互联网信息办公室、工业和信息化部、公安部、国家广播电视总局",
+      "document_number": "国信办通字〔2025〕2号",
+      "promulgated_date": "2025-03-07",
+      "effective_date": "2025-09-01",
+      "status": "in_force",
+      "topics": [
+        "ai",
+        "genai",
+        "labeling"
+      ],
+      "summary": "明确 AI 生成合成内容的显式标识与隐式元数据标识义务，配套强标 GB 45438-2025。",
+      "source_id": "cac-ai-labeling-measures-2025",
+      "source_url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
+      "verification": "confirmed",
+      "evidence_quote": "国信办通字〔2025〕2号 …… 第十四条 本办法自2025年9月1日起施行",
+      "conflict_note": "2025-03-07 落款印发，2025-03-14 公布，2025-09-01 施行。"
+    },
+    {
+      "id": "national-network-id-public-service-measures-2025",
+      "reg_id": "CN-ORDER-MPS-2025-173",
+      "name": "国家网络身份认证公共服务管理办法",
+      "name_en": "Administrative Measures for National Network Identity Authentication Public Services",
+      "level": "rule",
+      "publisher": "公安部、国家互联网信息办公室、民政部、文化和旅游部、国家卫生健康委员会、国家广播电视总局",
+      "document_number": "公安部等六部门令 第173号",
+      "promulgated_date": "2025-05-19",
+      "effective_date": "2025-07-15",
+      "status": "in_force",
+      "topics": [
+        "digital_identity",
+        "personal_information",
+        "minimization"
+      ],
+      "summary": "规范网号、网证公共服务自愿申领与使用，明确最小必要采集与数据安全保护要求。",
+      "source_id": "mps-network-id-measures-2025",
+      "source_url": "https://www.cac.gov.cn/2025-05/23/c_1749711107835487.htm",
+      "verification": "confirmed",
+      "evidence_quote": "第十六条 本办法自2025年7月15日起施行",
+      "conflict_note": "2025-05-19 落款，2025-05-23 公布，2025-07-15 施行。"
+    },
+    {
+      "id": "cii-commercial-crypto-provisions-2025",
+      "reg_id": "CN-ORDER-OSCCA-2025-05",
+      "name": "关键信息基础设施商用密码使用管理规定",
+      "name_en": "Provisions on Commercial Cryptography Management for Critical Information Infrastructure",
+      "level": "rule",
+      "publisher": "国家密码管理局、国家互联网信息办公室、公安部",
+      "document_number": "国家密码管理局、国家互联网信息办公室、公安部令 第5号",
+      "promulgated_date": "2025-06-11",
+      "effective_date": "2025-08-01",
+      "status": "in_force",
+      "topics": [
+        "cii",
+        "cryptography",
+        "cybersecurity"
+      ],
+      "summary": "明确 CII 运营者商用密码同步规划、建设、运行及年度商用密码应用安全性评估（密评）义务。",
+      "source_id": "oscca-cii-commercial-crypto-2025",
+      "source_url": "https://www.cac.gov.cn/2025-07/01/c_1753083518894995.htm",
+      "verification": "confirmed",
+      "evidence_quote": "现予公布，自2025年8月1日起施行",
+      "conflict_note": "2025-06-11 落款，2025-07-01 公布，2025-08-01 施行。"
+    },
+    {
+      "id": "cybersecurity-incident-reporting-measures-2025",
+      "reg_id": "CN-NORM-CAC-2025-IR",
+      "name": "国家网络安全事件报告管理办法",
+      "name_en": "Administrative Measures for National Cybersecurity Incident Reporting",
+      "level": "normative_document",
+      "publisher": "国家互联网信息办公室",
+      "promulgated_date": "2025-09-11",
+      "effective_date": "2025-11-01",
+      "status": "in_force",
+      "topics": [
+        "cybersecurity",
+        "incident_reporting",
+        "data_security"
+      ],
+      "summary": "确立分级分类网络安全事件 1 小时 / 4 小时 / 24 小时报告时限及事后 30 日总结报送机制。",
+      "source_id": "cac-incident-reporting-measures-2025",
+      "source_url": "https://www.cac.gov.cn/2025-09/15/c_1759583017717009.htm",
+      "verification": "confirmed",
+      "evidence_quote": "第十四条 本办法自2025年11月1日起施行",
+      "conflict_note": "2025-09-11 印发，2025-09-15 公布，2025-11-01 施行。"
+    },
+    {
+      "id": "minors-large-platform-id-measures-2026",
+      "reg_id": "CN-NORM-CAC-2026-02",
+      "name": "未成年人用户数量巨大和对未成年人群体具有显著影响的网络平台服务提供者认定办法",
+      "name_en": "Measures for Identifying Network Platforms with Large Minor User Bases or Significant Impact on Minors",
+      "level": "normative_document",
+      "publisher": "国家互联网信息办公室等八部门",
+      "document_number": "国信办发文〔2026〕2号",
+      "promulgated_date": "2026-02-11",
+      "effective_date": "2026-04-01",
+      "status": "in_force",
+      "topics": [
+        "minors",
+        "platforms",
+        "personal_information"
+      ],
+      "summary": "细化《未成年人网络保护条例》下重要平台认定标准与动态调整程序。",
+      "source_id": "cac-minors-large-platform-id-2026",
+      "source_url": "https://www.cac.gov.cn/2026-02/28/c_1774010730056867.htm",
+      "verification": "confirmed",
+      "evidence_quote": "国信办发文〔2026〕2号 …… 第十七条 本办法自2026年4月1日起施行",
+      "conflict_note": "2026-02-11 印发，2026-02-28 公布，2026-04-01 施行。"
+    },
+    {
+      "id": "cybersecurity-labeling-measures-2026",
+      "reg_id": "CN-NORM-CAC-2026-04",
+      "name": "网络安全标识管理办法",
+      "name_en": "Administrative Measures for Cybersecurity Labeling",
+      "level": "normative_document",
+      "publisher": "国家互联网信息办公室、工业和信息化部、公安部",
+      "document_number": "国信办发文〔2026〕4号",
+      "promulgated_date": "2026-04-02",
+      "status": "in_force",
+      "topics": [
+        "cybersecurity",
+        "labeling"
+      ],
+      "summary": "建立国家网络安全标识管理制度，推动联网产品安全能力分级标识与合规认证。",
+      "source_id": "cac-cyber-labeling-measures-2026",
+      "source_url": "https://www.miit.gov.cn/jgsj/waj/wjfb/art/2026/art_b269dcde9d9d4381b35119b0b1d88f83.html",
+      "verification": "confirmed",
+      "evidence_quote": "发文字号：国信办发文〔2026〕4号",
+      "conflict_note": "归档页面为工信部转发通知页，载明成文日期 2026-04-02 与文号国信办发文〔2026〕4号，不含附件全文中的施行日条款，故不在此表填 effective_date。"
+    },
+    {
+      "id": "anthropomorphic-ai-interim-measures-2026",
+      "reg_id": "CN-ORDER-CAC-2026-21",
+      "name": "人工智能拟人化互动服务管理暂行办法",
+      "name_en": "Interim Measures for Anthropomorphic Interactive AI Services",
+      "level": "rule",
+      "publisher": "国家互联网信息办公室、国家发展改革委、工业和信息化部、公安部、国家市场监督管理总局",
+      "document_number": "国家互联网信息办公室等五部门令 第21号",
+      "promulgated_date": "2026-04-10",
+      "effective_date": "2026-07-15",
+      "status": "in_force",
+      "topics": [
+        "ai",
+        "genai",
+        "minors",
+        "personal_information"
+      ],
+      "summary": "针对情感陪伴/拟人化交互 AI 服务确立防沉迷、未成年人保护、对话数据隔离与安全评估义务。",
+      "source_id": "cac-order-21-anthropomorphic-ai",
+      "source_url": "https://www.cac.gov.cn/2026-04/10/c_1777558395078289.htm",
+      "verification": "confirmed",
+      "evidence_quote": "第三十二条 本办法自2026年7月15日起施行"
+    },
+    {
+      "id": "mcn-content-distribution-provisions-2026",
+      "reg_id": "CN-ORDER-CAC-2026-23",
+      "name": "互联网信息内容多渠道分发服务管理规定",
+      "name_en": "Provisions on Multi-Channel Network (MCN) Content Distribution Services",
+      "level": "rule",
+      "publisher": "国家互联网信息办公室、公安部、文化和旅游部、国家市场监督管理总局、国家广播电视总局",
+      "document_number": "国家互联网信息办公室等五部门令 第23号",
+      "promulgated_date": "2026-05-29",
+      "effective_date": "2026-09-01",
+      "status": "in_force",
+      "topics": [
+        "platforms",
+        "content_governance"
+      ],
+      "summary": "规范 MCN 机构主体登记、账号矩阵管理、内容合规与数据安全责任。",
+      "source_id": "cac-order-23-mcn-distribution",
+      "source_url": "https://www.cac.gov.cn/2026-05/29/c_1781795864412597.htm",
+      "verification": "confirmed",
+      "evidence_quote": "现予公布，自2026年9月1日起施行"
+    },
+    {
+      "id": "small-pi-processors-simplified-provisions-2026",
+      "reg_id": "CN-ORDER-CAC-2026-25",
+      "name": "小型个人信息处理者个人信息保护简化措施规定",
+      "name_en": "Provisions on Simplified PI Protection Measures for Small-Scale Processors",
+      "level": "rule",
+      "publisher": "国家互联网信息办公室、公安部",
+      "document_number": "国家互联网信息办公室、公安部令 第25号",
+      "promulgated_date": "2026-07-22",
+      "effective_date": "2026-09-01",
+      "status": "in_force",
+      "topics": [
+        "personal_information",
+        "sme",
+        "audit"
+      ],
+      "summary": "落实 PIPL 第 62 条，为小型个人信息处理者提供告知、影响评估、审计与内部制度的简化合规路径。",
+      "source_id": "cac-order-25-small-pi-processors",
+      "source_url": "https://www.cac.gov.cn/2026-07/24/c_1786638889704872.htm",
+      "verification": "confirmed",
+      "evidence_quote": "第二十二条 本规定自2026年9月1日起施行",
+      "conflict_note": "2026-07-22 落款，2026-07-24 公布，2026-09-01 施行。"
+    },
+    {
+      "id": "did-interoperability-provisions-2026",
+      "reg_id": "CN-NORM-CAC-2026-09",
+      "name": "分布式数字身份互通互认应用规定",
+      "name_en": "Provisions on Interoperability of Decentralized Digital Identity (DID)",
+      "level": "normative_document",
+      "publisher": "国家互联网信息办公室等十一部门",
+      "document_number": "国信办发文〔2026〕9号",
+      "promulgated_date": "2026-11-13",
+      "effective_date": "2027-03-01",
+      "status": "adopted_not_yet_in_force",
+      "topics": [
+        "digital_identity",
+        "data_security",
+        "personal_information"
+      ],
+      "summary": "明确分布式数字身份（DID）凭证互认、最小披露、跨境互操作与密钥安全要求，自 2027-03-01 施行。",
+      "source_id": "cac-did-interoperability-2026",
+      "source_url": "https://www.cac.gov.cn/2026-11/27/c_1797537998148556.htm",
+      "verification": "confirmed",
+      "evidence_quote": "国信办发文〔2026〕9号 …… 第四十四条 本规定自2027年3月1日起施行",
+      "conflict_note": "2026-11-13 印发，2026-11-27 公布，2027-03-01 施行（尚未生效）。"
+    },
+    {
+      "id": "tc260-aigf-3-0-2026",
+      "reg_id": "CN-GUIDE-TC260-AIGF-3.0",
+      "name": "人工智能安全治理框架3.0",
+      "name_en": "AI Safety Governance Framework 3.0",
+      "level": "guide",
+      "publisher": "全国网络安全标准化技术委员会",
+      "promulgated_date": "2026-09-14",
+      "effective_date": "2026-09-14",
+      "status": "in_force",
+      "topics": [
+        "ai",
+        "agentic_ai",
+        "governance"
+      ],
+      "summary": "2026 年国家网络安全宣传周发布的第三版 AI 安全治理框架，扩展至智能体与具身智能风险治理。",
+      "source_id": "cac-aigf-3-0-2026-09",
+      "source_url": "https://www.cac.gov.cn/2026-09/14/c_1791137092283345.htm",
+      "verification": "confirmed",
+      "evidence_quote": "全国网络安全标准化技术委员会（以下简称“网安标委”）发布《人工智能安全治理框架3.0》"
+    },
+    {
+      "id": "tc260-pi-identification-guide-2026",
+      "reg_id": "CN-GUIDE-TC260-2026-139",
+      "name": "网络安全标准实践指南——个人信息保护 个人信息识别指南",
+      "name_en": "TC260 Practice Guide — Personal Information Identification Guide",
+      "level": "guide",
+      "publisher": "全国网络安全标准化技术委员会秘书处",
+      "document_number": "网安秘字〔2026〕139号",
+      "promulgated_date": "2026-12-10",
+      "effective_date": "2026-12-10",
+      "status": "in_force",
+      "topics": [
+        "personal_information",
+        "classification",
+        "guide"
+      ],
+      "summary": "给出个人信息识别方法、识别要素与场景示例，为数据处理者界定个人信息边界提供技术指引。",
+      "source_id": "tc260-pi-identification-guide-2026-12",
+      "source_url": "https://www.tc260.org.cn/tc260/tzgg/202612/1f38ae6dffab47f5b7b3e432f3ceaaaf.shtml",
+      "verification": "confirmed",
+      "evidence_quote": "网安秘字〔2026〕139号"
     }
   ]
 }
