@@ -1,14 +1,14 @@
-# 中国数据与隐私合规资料库 · China Data Compliance
+# 中国数据与隐私合规资料库 · China Data Compliance [![Validate](https://github.com/international-explore/china-data-compliance/actions/workflows/validate.yml/badge.svg)](https://github.com/international-explore/china-data-compliance/actions/workflows/validate.yml) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/) [![Last Commit](https://img.shields.io/github/last-commit/international-explore/china-data-compliance)](https://github.com/international-explore/china-data-compliance/commits/main)
 
-> **English Overview**: A machine-readable, SHA-256-verifiable corpus of China & global data security, privacy, and AI compliance instruments — **91 archived official primary sources**, **162 verbatim script-verified quotes**, **50 Chinese laws/rules/standards** (`data/regulations.json`), **40 cross-jurisdiction canonical Regulation Identifiers (`RegID v1.0`)** (`data/global_regid_catalog.json`), **62 live-verified active OSS privacy & security libraries** (`data/oss_libraries.json`), and a zero-dependency daily regulatory radar (`scripts/radar_crawl.py`). Designed as an auditable foundation for privacy/compliance-as-code engineering.
+> **English Overview**: A machine-readable, SHA-256-verifiable corpus of China & global data security, privacy, and AI compliance instruments — **91 archived official primary sources**, **168 verbatim script-verified quotes**, **50 Chinese laws/rules/standards** (`data/regulations.json`), **81 cross-jurisdiction canonical Regulation Identifiers (`RegID v1.0`)** (`data/global_regid_catalog.json`), **103 live-verified active OSS privacy, PETs, AI-security & SBOM libraries** (`data/oss_libraries.json`), and a zero-dependency daily regulatory radar covering **32 official Tier-1 feeds** (`scripts/radar_crawl.py`). Designed as an auditable foundation for privacy/compliance-as-code engineering.
 
 中国数据/隐私合规的**可核验**参考库:法律法规体系、国家标准、执法案例、数据跨境、生成式 AI 合规、全球法规标识库（RegID）与活跃开源隐私安全库。
 
 **这个库和别的整理有什么不同:进入 `data/` 的每一条事实都附一段来源原文的逐字引文,由脚本自动比对归档核验。**
 
 - **91 份官方来源全部归档在仓内**（覆盖 2016–2026 年底全国人大、国务院、网信办令第 11–25 号、公安部、国密局、工信部、TC260 实践指南等），每份记录来源 URL、取回时间与 **sha256**（原始字节与抽取文本各一份摘要）。clone 下来**离线**就能复核，也能验证归档没被改过。
-- **162 条引文 + 61 处数量口径由脚本逐字校验**，改一个字 CI 就红。
-- **跨法域统一法规标识体系（RegID v1.0）** + **62 个实测活跃的开源隐私/数据安全库**，可直接作为合规工程、策略引擎与 RAG 检索的机读底座。
+- **168 条引文 + 61 处数量口径由脚本逐字校验**，改一个字 CI 就红。
+- **81 条跨法域统一法规标识（RegID v1.0）** + **103 个实测活跃的开源隐私/数据安全/AI护栏/SBOM库** + **32 个官方一手数据源每日雷达**，可直接作为合规工程、策略引擎与 RAG 检索的机读底座。
 
 **脚本保证的是什么、不保证什么**(重要):脚本校验「引文确实逐字存在于归档原文」与「摘要里的数量与原文一致」;**引文与摘要的语义对应关系是人工核对的**。文档正文中尚未取得归档佐证的条目一律标 ⚠️,并写明「这条我能不能自己查」。
 
@@ -17,13 +17,13 @@
 ## 快速开始
 
 ```bash
-# 1) 离线复核(推荐先跑这个):不联网、不装依赖,秒级校验 91 份归档与 162 条引文
+# 1) 离线复核(推荐先跑这个):不联网、不装依赖,秒级校验 91 份归档与 168 条引文
 python3 scripts/validate.py
 
-# 2) 看国内监管又发了什么(联网,枚举 CAC 数据专栏/部门规章/规范性文件 + TC260 + 工信部)
+# 2) 看国内监管又发了什么(联网,枚举 CAC 数据专栏/政策法规(含法律与行政法规)/网信发布 + TC260 + 工信部)
 python3 scripts/discover_sources.py
 
-# 3) 运行每日全球+国内法规与开源库雷达(含未来 90 天法规生效里程碑预警)
+# 3) 运行每日全球+国内法规与开源库雷达(32 个官方 Tier-1 源 + 未来 90 天法规生效里程碑预警)
 python3 scripts/radar_crawl.py --out /tmp/radar.json
 python3 scripts/radar_crawl.py --milestones-only
 
@@ -50,8 +50,8 @@ python3 scripts/fetch_sources.py --only <source-id>
   其中 **70 条现行有效**、10 条征求意见稿(未生效)、3 条已被取代口径(保留以标明演进)、1 条待明确。
   按 `kind`(deadline/threshold/filing/…)与 `topic` 筛选可当合规日历骨架用;**具体到期日需按各条的触发事件自行推算**,本表不含日期列。
 - [`data/regulations.json`](data/regulations.json) — **50 部**中国法规、规章、国标与实践指南（全部附规范 `reg_id` 与逐字核验引文）
-- [`data/global_regid_catalog.json`](data/global_regid_catalog.json) — **40 条**跨法域规范法规标识（RegID v1.0），覆盖 CN / EU / UK / US / SG / IN / JP / KR / AU / ISO，含官方文号、施行/生效里程碑与抓取源映射
-- [`data/oss_libraries.json`](data/oss_libraries.json) — **62 个**实测活跃的开源隐私、脱敏、PETs、AI 安全护栏、合规即代码与机密扫描库（零归档、零僵尸仓，含有效许可证与最近活跃时间）
+- [`data/global_regid_catalog.json`](data/global_regid_catalog.json) — **81 条**跨法域规范法规标识（RegID v1.0），覆盖 CN / EU / UK / US（联邦 + 14 州隐私/AI 法）/ SG / VN / MY / IN / JP / KR / AU / ISO，含官方文号、施行/生效里程碑与抓取源映射
+- [`data/oss_libraries.json`](data/oss_libraries.json) — **103 个**实测活跃的开源隐私、脱敏、PETs（MPC/DP/FHE/TEE）、AI/Agent 安全护栏与红队、数据血缘治理、机密扫描与 SBOM/软件供应链合规库（零归档、零僵尸仓，含有效许可证与最近活跃时间）
 - [`data/enforcement_cases.csv`](data/enforcement_cases.csv) — 13 条执法记录
 - schema 见 [`data/schema/`](data/schema/)
 
@@ -94,7 +94,7 @@ python3 scripts/fetch_sources.py --only <source-id>
 | **2026-07-15** | **人工智能拟人化互动服务管理暂行办法(令第21号)** | **部门规章** |
 | **2026-08-20** | **网络数据安全风险评估办法(令第24号全文已归档)** | **部门规章** |
 | **2026-09-01** | **小型个人信息处理者简化措施规定(令第25号) / MCN 多渠道分发规定(令第23号)** | **部门规章** |
-| **2027-01-01** | **GB 46864-2025 电子产品信息清除技术要求（强标） / 加州 CPPA ADMT 全面合规** | **强标/海外** |
+| **2027-01-01** | **GB 46864-2025 电子产品信息清除技术要求（强标） / 加州 CPPA ADMT 全面合规 / 科罗拉多 ADMT 法案（SB26-189）** | **强标/海外** |
 | **2027-03-01** | **分布式数字身份互通互认应用规定(国信办发文〔2026〕9号，待施行)** | **规范性文件** |
 
 **每年固定死线**:1 月底前报送上一年度未成年人个保合规审计;12 月 15 日前报送年度汽车数据安全管理情况。
@@ -115,6 +115,8 @@ python3 scripts/fetch_sources.py --only <source-id>
 欢迎补充与勘误,规则见 [CONTRIBUTING.md](CONTRIBUTING.md)。**勘误请附官方原文的原句**——我们按引文改,不按印象改。
 
 ## 引用本库
+
+本库提供标准 [`CITATION.cff`](CITATION.cff) 引用元数据，也可按以下格式署名：
 
 ```
 中国数据与隐私合规资料库(china-data-compliance)

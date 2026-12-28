@@ -1,13 +1,13 @@
 # 国内隐私技术与数据合规交流 · Awesome Privacy Chinese [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re) [![License](https://img.shields.io/github/license/international-explore/awesome-privacy-chinese.svg?color=green)](https://github.com/international-explore/awesome-privacy-chinese/blob/main/LICENSE) ![](https://img.shields.io/github/last-commit/international-explore/awesome-privacy-chinese)
 
-> **English Overview**: Curated Chinese & global data privacy, data security, and AI compliance knowledge base — spanning a **SHA-256-verifiable primary law archive** (standalone repo: [`international-explore/china-data-compliance`](https://github.com/international-explore/china-data-compliance), mirrored in [`./compliance/`](./compliance/), 91 official archives & 162 verbatim script-verified quotes), a **cross-jurisdiction canonical Regulation Identifier (`RegID v1.0`) catalog**, **62 live-verified active open-source privacy/PETs/AI-guardrail libraries**, whitepapers, and engineering practices.
+> **English Overview**: Curated Chinese & global data privacy, data security, and AI compliance knowledge base — spanning a **SHA-256-verifiable primary law archive** (standalone repo: [`international-explore/china-data-compliance`](https://github.com/international-explore/china-data-compliance), mirrored in [`./compliance/`](./compliance/), 91 official archives & 168 verbatim script-verified quotes), a **cross-jurisdiction canonical Regulation Identifier (`RegID v1.0`) catalog (81 instruments)**, **103 live-verified active open-source privacy/PETs/AI-security/SBOM libraries**, a **32-source daily regulatory radar**, whitepapers, and engineering practices.
 
 > 旨在收集和分享隐私保护、数据安全与 AI 合规相关的一手法规、规范标识、活跃开源库、隐私计算技术、白皮书与落地实践（2026-12 更新）。
 
 ## 内容目录
 * 领域知识
-    * [📐 合规资料库(可核验)](./compliance/) - 91 份官方归档 + 162 条逐字核验引文 + 机读义务表（独立仓库：[`china-data-compliance`](https://github.com/international-explore/china-data-compliance)）
-    * [🆔 2024–2026 全球与国内核心法规标识表 (RegID v1.0)](#2024-2026-全球与国内核心法规标识表-regid-v10) - 跨法域规范法规编号、生效里程碑与官方主源
+    * [📐 合规资料库(可核验)](./compliance/) - 91 份官方归档 + 168 条逐字核验引文 + 机读义务表 + 32 源官方雷达（独立仓库：[`china-data-compliance`](https://github.com/international-explore/china-data-compliance)）
+    * [🆔 2024–2026 全球与国内核心法规标识表 (RegID v1.0)](#2024-2026-全球与国内核心法规标识表-regid-v10) - 81 部跨法域规范法规编号、生效里程碑与官方主源
     * [⚖️ 隐私法规](#隐私法规) - 全球及中国主要隐私与数据安全法规收集
     * [🏛️ 重要机构](#隐私组织) - 全球主要隐私相关重要机构和组织
     * [⭐ 隐私白皮书](#相关白皮书) - 隐私保护和数据安全相关白皮书
@@ -18,7 +18,7 @@
     * [🗞️ 历史新闻归档](./news/) - 隐私相关时事新闻按月归档
         * [2023年01月](./news/202301.md) · [02月](./news/202302.md) · [03月](./news/202303.md) · [04月](./news/202304.md) · [05月](./news/202305.md) · [06月](./news/202306.md) · [07月](./news/202307.md) · [08月](./news/202308.md) · [2022全年](./news/2022_ALL.md)
 * 技术工具与开源库
-    * [🧰 2026 开源隐私与数据安全工具库（62 个实测活跃）](#2026-开源隐私与数据安全工具库62-个实测活跃) - PII 脱敏、合规即代码、PETs、AI/LLM 安全护栏、数据治理、机密扫描与合规 Schema
+    * [🧰 2026 开源隐私与数据安全工具库（103 个实测活跃）](#2026-开源隐私与数据安全工具库103-个实测活跃) - PII 脱敏、合规即代码、PETs、AI/LLM/Agent 安全护栏、数据血缘治理、机密扫描与 SBOM/合规 Schema
     * [🚀 隐私新技术](#隐私新技术) - 隐私相关的新技术，隐私计算、隐私检测等
     * [🔨 工具收集](#相关工具) - 隐私相关的一些工具
     * [📘 相关书籍](#书籍) - 隐私相关书籍推荐
@@ -29,7 +29,7 @@
 <!-- REGID_TABLE_START -->
 ## 2024–2026 全球与国内核心法规标识表 (RegID v1.0)
 
-> 为支撑隐私合规工程与策略引擎，本表建立跨法域规范法规标识（`RegID v1.0`，机读全量见 [`compliance/data/global_regid_catalog.json`](./compliance/data/global_regid_catalog.json)，共 **40 部**，2026-12-27 逐条核验）。征求意见稿明确标明未生效，绝不混同现行义务。
+> 为支撑隐私合规工程与策略引擎，本表建立跨法域规范法规标识（`RegID v1.0`，机读全量见 [`compliance/data/global_regid_catalog.json`](./compliance/data/global_regid_catalog.json)，共 **81 部**，2026-12-28 逐条核验）。征求意见稿明确标明未生效，绝不混同现行义务。
 
 | RegID | 法域 | 法规名称 | 官方文号 / 编号 | 生效 / 关键里程碑 | 状态 |
 |---|---|---|---|---|---|
@@ -50,6 +50,18 @@
 | `CN-NORM-CAC-2026-09` | CN | [分布式数字身份互通互认应用规定](https://www.cac.gov.cn/2026-11/27/c_1797537998148556.htm) | 国信办发文〔2026〕9号 | 2027-03-01（下一节点: 2027-03-01） | 已公布待施行 |
 | `CN-GUIDE-TC260-2026-139` | CN | [网络安全标准实践指南——个人信息保护 个人信息识别指南](https://www.tc260.org.cn/tc260/tzgg/202612/1f38ae6dffab47f5b7b3e432f3ceaaaf.shtml) | 网安秘字〔2026〕139号 | 2026-12-10 | 现行有效 |
 | `CN-DRAFT-TC260-2026-142` | CN | [网络安全标准实践指南——人工智能生成合成内容标识方法 应用场景 终端智能助手等4项（征求意见稿）](https://www.tc260.org.cn/tc260/tzgg/202612/04ae3d2f4f764f3db3b5380b6ddd810f.shtml) | 网安秘字〔2026〕142号 | 2026-12-25 | 征求意见稿（未生效） |
+| `CN-STD-GB45438-2025` | CN | [网络安全技术 人工智能生成合成内容标识方法](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F32EA2A561F1886CD8D606513512D547) | GB 45438-2025 | 2025-09-01 | 现行有效 |
+| `CN-STD-GBT45654-2025` | CN | [网络安全技术 生成式人工智能服务安全基本要求](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F67D3F376E0A0A0FF5317FB36B32A30A) | GB/T 45654-2025 | 2025-11-01 | 现行有效 |
+| `CN-STD-GBT45577-2025` | CN | [数据安全技术 数据安全风险评估方法](https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=71923A8E691AC036E819300BEF9FD986) | GB/T 45577-2025 | 2025-11-01 | 现行有效 |
+| `CN-GUIDE-TC260-PG-20268A` | CN | [网络安全标准实践指南——人工智能应用安全指引 总则](https://www.tc260.org.cn/tc260/tzgg/202609/ec149159dcb246268eda751eee89967d.shtml) | TC260-PG-20268A / 网安秘字〔2026〕118号 | 2026-09-15 | 现行有效 |
+| `CN-GUIDE-TC260-PG-202615A` | CN | [网络安全标准实践指南——座舱数据处理安全要求](https://www.tc260.org.cn/tc260/tzgg/202609/4a537d5ca4d548ec9e2a000bad2e895d.shtml) | TC260-PG-202615A / 网安秘字〔2026〕112号 | 2026-09-15 | 现行有效 |
+| `CN-DRAFT-TC260-2026-119` | CN | [网络安全标准实践指南——智能体系统开发安全指南（征求意见稿）](https://www.tc260.org.cn/tc260/tzgg/202609/e5b82ae7aca244d19d36b39575cbb458.shtml) | 网安秘字〔2026〕119号 | 2026-09-18 | 征求意见稿（未生效） |
+| `CN-ORDER-CAC-2024-16` | CN | [促进和规范数据跨境流动规定](https://www.cac.gov.cn/2024-03/22/c_1712776611775634.htm) | 国家互联网信息办公室令 第16号 | 2024-03-22 | 现行有效 |
+| `CN-ORDER-CAC-2023-15` | CN | [生成式人工智能服务管理暂行办法](https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm) | 国家互联网信息办公室等七部门令 第15号 | 2023-08-15 | 现行有效 |
+| `CN-ORDER-MPS-2025-173` | CN | [国家网络身份认证公共服务管理办法](https://www.cac.gov.cn/2025-05/23/c_1749711107835487.htm) | 公安部等六部门令 第173号 | 2025-07-15 | 现行有效 |
+| `CN-ORDER-OSCCA-2025-05` | CN | [关键信息基础设施商用密码使用管理规定](https://www.cac.gov.cn/2025-07/01/c_1753083518894995.htm) | 国家密码管理局、国家互联网信息办公室、公安部令 第5号 | 2025-08-01 | 现行有效 |
+| `CN-NORM-CAC-2026-02` | CN | [未成年人用户数量巨大和对未成年人群体具有显著影响的网络平台服务提供者认定办法](https://www.cac.gov.cn/2026-02/28/c_1774010730056867.htm) | 国信办发文〔2026〕2号 | 2026-04-01 | 现行有效 |
+| `CN-GUIDE-TC260-AIGF-3.0` | CN | [人工智能安全治理框架3.0](https://www.cac.gov.cn/2026-09/14/c_1791137092283345.htm) | — | 2026-09-14 | 现行有效 |
 | `EU-REG-2016-0679` | EU | [欧盟通用数据保护条例 (GDPR)](https://eur-lex.europa.eu/eli/reg/2016/679/oj) | CELEX:32016R0679 / Regulation (EU) 2016/679 | 2018-05-25 | 现行有效 |
 | `EU-REG-2024-1689` | EU | [欧盟人工智能法案 (EU AI Act)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj) | CELEX:32024R1689 / Regulation (EU) 2024/1689 | 2024-08-01（下一节点: 2027-12-02） | 分阶段施行 |
 | `EU-REG-2026-1744` | EU | [欧盟人工智能数字综合修订条例 (Digital Omnibus on AI)](https://eur-lex.europa.eu/eli/reg/2026/1744/oj) | CELEX:32026R1744 / Regulation (EU) 2026/1744 | 2026-07-27（下一节点: 2027-08-02） | 现行有效 |
@@ -58,21 +70,50 @@
 | `EU-REG-2022-2554` | EU | [欧盟数字运营韧性法案 (DORA)](https://eur-lex.europa.eu/eli/reg/2022/2554/oj) | CELEX:32022R2554 / Regulation (EU) 2022/2554 | 2025-01-17 | 现行有效 |
 | `EU-REG-2024-2847` | EU | [欧盟网络韧性法案 (CRA)](https://eur-lex.europa.eu/eli/reg/2024/2847/oj) | CELEX:32024R2847 / Regulation (EU) 2024/2847 | 2024-12-10（下一节点: 2027-12-11） | 分阶段施行 |
 | `EU-DRAFT-EDPB-2026-03` | EU | [EDPB 匿名化指南 (02/2026) 与生成式 AI 网页抓取指南 (03/2026)（征求意见稿）](https://www.edpb.europa.eu/documents_en) | EDPB Guidelines 02/2026 & 03/2026 (Public Consultation v1.0) | 2026-07-07 | 征求意见稿（未生效） |
+| `EU-REG-2025-2518` | EU | [欧盟 GDPR 跨境执法补充程序条例](https://eur-lex.europa.eu/eli/reg/2025/2518/oj) | CELEX:32025R2518 / Regulation (EU) 2025/2518 | 2026-01-01（下一节点: 2027-04-02） | 已公布待施行 |
+| `EU-REG-2025-0327` | EU | [欧盟健康数据空间条例 (EHDS)](https://eur-lex.europa.eu/eli/reg/2025/327/oj) | CELEX:32025R0327 / Regulation (EU) 2025/327 | 2025-03-25（下一节点: 2027-03-26） | 分阶段施行 |
+| `EU-REG-2024-1183` | EU | [欧盟数字身份框架条例 (eIDAS 2.0)](https://eur-lex.europa.eu/eli/reg/2024/1183/oj) | CELEX:32024R1183 / Regulation (EU) 2024/1183 | 2024-05-20（下一节点: 2027-12-24） | 分阶段施行 |
+| `EU-REG-2022-0868` | EU | [欧盟数据治理法案 (DGA)](https://eur-lex.europa.eu/eli/reg/2022/868/oj) | CELEX:32022R0868 / Regulation (EU) 2022/868 | 2023-09-24 | 现行有效 |
+| `EU-REG-2022-2065` | EU | [欧盟数字服务法案 (DSA)](https://eur-lex.europa.eu/eli/reg/2022/2065/oj) | CELEX:32022R2065 / Regulation (EU) 2022/2065 | 2024-02-17 | 现行有效 |
 | `UK-ACT-2025-18` | UK | [英国数据（使用与访问）法 2025 (DUAA)](https://www.legislation.gov.uk/ukpga/2025/18/contents) | 2025 c. 18 | 2026-02-05 | 现行有效 |
+| `UK-ACT-2018-12` | UK | [英国数据保护法 2018 (DPA 2018)](https://www.legislation.gov.uk/ukpga/2018/12/contents) | 2018 c. 12 | 2018-05-25 | 已修订 |
 | `US-CFR-28-202-2025` | US | [美国司法部防止受关注国家获取美国敏感个人数据最终规则](https://www.federalregister.gov/documents/2025/01/08/2024-31486/preventing-access-to-us-sensitive-personal-data-and-government-related-data-by-countries-of-concern) | 28 CFR Part 202 / 90 FR 1636 / Doc 2024-31486 | 2025-04-08 | 现行有效 |
 | `US-CFR-16-312-2025` | US | [美国 FTC 儿童在线隐私保护规则 2025 修订版 (COPPA)](https://www.federalregister.gov/documents/2025/04/22/2025-05904/childrens-online-privacy-protection-rule) | 16 CFR Part 312 / 90 FR 16918 / Doc 2025-05904 | 2025-06-23 | 现行有效 |
-| `US-CA-CPPA-2026` | US-CA | [加州隐私保护局 CCPA 最终条例（ADMT、风险评估与网络安全审计）](https://cppa.ca.gov/regulations/) | 11 CCR Div. 6 (2025 Final Rulemaking: ADMT, Risk Assessments, Cybersecurity Audits) | 2026-01-01（下一节点: 2027-01-01） | 分阶段施行 |
 | `US-NIST-AI-100-1` | US | [NIST 人工智能风险管理框架 1.0 (AI RMF 1.0)](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf) | NIST AI 100-1 | 2023-01-26 | 现行有效 |
 | `US-NIST-AI-600-1` | US | [NIST 生成式人工智能风险轮廓](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf) | NIST AI 600-1 | 2024-07-26 | 现行有效 |
 | `US-NIST-CSWP-40` | US | [NIST 隐私框架 1.1 版](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.40.pdf) | NIST CSWP 40 | 2026-12-08 | 现行有效 |
+| `US-CA-CPPA-2026` | US-CA | [加州隐私保护局 CCPA 最终条例（ADMT、风险评估与网络安全审计）](https://cppa.ca.gov/regulations/) | 11 CCR Div. 6 (2025 Final Rulemaking: ADMT, Risk Assessments, Cybersecurity Audits) | 2026-01-01（下一节点: 2027-01-01） | 分阶段施行 |
+| `US-CA-ACT-SB362` | US-CA | [加州删除法案 (SB 362 / DROP 一站式数据经纪商删除平台)](https://cppa.ca.gov/data_broker_registry/) | SB 362 (Cal. Civ. Code § 1798.99.80 et seq.) — Delete Act & DROP | 2024-01-01（下一节点: 2028-01-01） | 现行有效 |
+| `US-CO-ACT-SB26-189` | US-CO | [科罗拉多州自动化决策技术法案 (SB26-189，替代 SB24-205)](https://leg.colorado.gov/bills/sb26-189) | SB26-189 (Ch. 131, 2026 Session Laws; repeals & reenacts SB24-205) | 2027-01-01（下一节点: 2027-01-01） | 已公布待施行 |
+| `US-DE-CODE-12D` | US-DE | [特拉华州个人数据隐私法 (DPDPA)](https://delcode.delaware.gov/title6/c012d/index.html) | Del. Code tit. 6, Ch. 12D (84 Del. Laws, c. 197 / HB 154) | 2025-01-01 | 现行有效 |
+| `US-FL-STAT-501` | US-FL | [佛罗里达州数字权利法案 (FDBR)](https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/0501PartVContentsIndex.html) | Fla. Stat. § 501.701 et seq. (Ch. 2023-201 / SB 262) | 2024-07-01 | 现行有效 |
+| `US-IA-CODE-715D` | US-IA | [爱荷华州消费者数据保护法 (ICDPA)](https://www.legis.iowa.gov/docs/code/715D.pdf) | Iowa Code Ch. 715D (SF 262) | 2025-01-01 | 现行有效 |
+| `US-IN-CODE-24-15` | US-IN | [印第安纳州消费者数据保护法 (INCDPA)](https://iga.in.gov/ic/2025/Title_24/Article_15/Chapter_1.pdf) | Ind. Code Art. 24-15 (SB 5, 2023) | 2026-01-01 | 现行有效 |
+| `US-KY-ACT-2024-72` | US-KY | [肯塔基州消费者数据保护法 (KCDPA)](https://apps.legislature.ky.gov/record/24rs/hb15.html) | Acts Ch. 72 (2024 HB 15) / KRS § 367.3611 et seq. | 2026-01-01 | 现行有效 |
+| `US-MD-CH-2024-455` | US-MD | [马里兰州在线数据隐私法 (MODPA)](https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0541?ys=2024RS) | Md. Code, Com. Law § 14-4701 et seq. (Ch. 455 / SB 541) | 2025-10-01 | 现行有效 |
+| `US-MN-STAT-325M` | US-MN | [明尼苏达州消费者数据隐私法 (MCDPA)](https://www.revisor.mn.gov/statutes/cite/325M.10) | Minn. Stat. §§ 325M.10–325M.21 (2024 c. 121 art. 5) | 2025-07-31 | 现行有效 |
+| `US-NE-STAT-87` | US-NE | [内布拉斯加州数据隐私法 (NDPA)](https://nebraskalegislature.gov/laws/statutes.php?statute=87-1101) | Neb. Rev. Stat. § 87-1101 et seq. (Laws 2024, LB1074) | 2025-01-01 | 现行有效 |
+| `US-NH-RSA-507H` | US-NH | [新罕布什尔州隐私法 (NHPA)](https://gc.nh.gov/rsa/html/NHTOC/NHTOC-LII-507-H.htm) | N.H. Rev. Stat. Ann. Ch. 507-H (SB 255) | 2025-01-01 | 现行有效 |
+| `US-NJ-PL-2023-266` | US-NJ | [新泽西州数据隐私法 (NJDPA)](https://pub.njleg.state.nj.us/Bills/2022/PL23/266_.PDF) | P.L. 2023, c. 266 / N.J. Stat. Ann. § 56:8-166.4 et seq. (S332) | 2025-01-15 | 现行有效 |
+| `US-RI-LAW-6-48.1` | US-RI | [罗德岛州数据透明度与隐私保护法 (RIDTPPA)](https://webserver.rilegislature.gov/Statutes/TITLE6/6-48.1/INDEX.htm) | R.I. Gen. Laws Ch. 6-48.1 (P.L. 2024, ch. 430 & 453) | 2026-01-01 | 现行有效 |
+| `US-TN-PC-2023-408` | US-TN | [田纳西州信息保护法 (TIPA)](https://publications.tnsosfiles.com/acts/113/pub/pc0408.pdf) | Public Chapter 408 (2023) / Tenn. Code Ann. § 47-18-3201 et seq. | 2025-07-01 | 现行有效 |
+| `US-TX-STAT-541` | US-TX | [德克萨斯州数据隐私与安全法 (TDPSA)](https://statutes.capitol.texas.gov/Docs/BC/htm/BC.541.htm) | Tex. Bus. & Com. Code Ch. 541 (88R HB 4) | 2024-07-01 | 现行有效 |
+| `US-TX-ACT-HB149` | US-TX | [德克萨斯州负责任人工智能治理法 (TRAIGA)](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB149) | 89th Leg. (R) HB 149 / Tex. Bus. & Com. Code Ch. 552 | 2026-01-01 | 现行有效 |
 | `SG-IMDA-AIGF-AGENTIC-2026` | SG | [新加坡智能体人工智能治理示范框架](https://www.imda.gov.sg/about-imda/emerging-technologies-and-research/artificial-intelligence) | Model AI Governance Framework for Agentic AI (2026) | 2026-01-22 | 现行有效 |
-| `IN-RULE-DPDP-2025` | IN | [印度数字个人数据保护法 2023 及实施细则 2025](https://www.meity.gov.in/data-protection-framework) | DPDP Act, 2023 (Act No. 22 of 2023) & DPDP Rules, 2025 | 2025-11-14 | 分阶段施行 |
-| `JP-ACT-AI-2025` | JP | [日本人工智能相关技术研发及利用促进法](https://www.ppc.go.jp/en/legal/) | AI Promotion Act (2025) | 2025-09-01 | 现行有效 |
-| `KR-ACT-AI-2025` | KR | [韩国人工智能基本法](https://pipc.go.kr/eng/) | Framework Act on the Development of AI and Establishment of Trust (2025) | 2026-01-22 | 现行有效 |
+| `SG-ACT-PDPA-2012` | SG | [新加坡个人数据保护法 (PDPA)](https://sso.agc.gov.sg/Act/PDPA2012) | Act 26 of 2012 (2020 Revised Edition) | 2014-07-02 | 现行有效 |
+| `VN-LAW-91-2025` | VN | [越南个人数据保护法 (91/2025/QH15)](https://vanban.bocongan.gov.vn/co-so-du-lieu-van-ban/luat-bao-ve-du-lieu-ca-nhan-1753688803) | Law No. 91/2025/QH15 (Luật Bảo vệ dữ liệu cá nhân) | 2026-01-01 | 现行有效 |
+| `VN-LAW-71-2025` | VN | [越南数字技术产业法 (71/2025/QH15，含 AI 治理框架)](https://stp.dienbien.gov.vn/THONG_BAO_AND/View/?UserKey=Nhung-noi-dung-co-ban-cua-Luat-Cong-nghiep-cong-nghe-so-2025) | Law No. 71/2025/QH15 (Luật Công nghiệp công nghệ số) | 2026-01-01 | 现行有效 |
+| `MY-ACT-PDPA-A1727` | MY | [马来西亚个人数据保护（修正）法 2024 (Act A1727)](https://www.pdp.gov.my/wp-content/uploads/2024/11/Act-A1727.pdf) | Act A1727 — Personal Data Protection (Amendment) Act 2024 | 2025-01-01 | 现行有效 |
+| `IN-RULE-DPDP-2025` | IN | [印度数字个人数据保护法 2023 及实施细则 2025](https://www.meity.gov.in/data-protection-framework) | DPDP Act, 2023 (Act No. 22 of 2023) & DPDP Rules, 2025 | 2025-11-14（下一节点: 2027-05-14） | 分阶段施行 |
+| `JP-ACT-AI-2025` | JP | [日本人工智能相关技术研发及利用促进法](https://www8.cao.go.jp/cstp/ai/ai_act/ai_act.html) | Act No. 53 of 2025 (令和7年法律第53号) | 2025-09-01 | 现行有效 |
+| `JP-ACT-APPI-2026` | JP | [日本 2026 年修订个人信息保护法 (令和8年法律第56号)](https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou/) | Act No. 56 of 2026 (令和8年法律第56号) | 2026-07-17（下一节点: 2028-07-17） | 已公布待施行 |
+| `KR-ACT-AI-2025` | KR | [韩国人工智能基本法](https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=268543) | Act No. 20676 (법률 제20676호, 2025.1.21.) | 2026-01-22 | 现行有效 |
+| `KR-ACT-PIPA-2023` | KR | [韩国个人信息保护法 2023 修订版 (含自动化决策权与数据可携带权)](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029334889) | Act No. 19234 (개인정보 보호법, Art. 37-2 Automated Decisions) | 2024-03-15 | 现行有效 |
 | `AU-ACT-PRIVACY-2024` | AU | [澳大利亚隐私及其他立法修正案 2024](https://www.legislation.gov.au/C2024A00128/asmade/text) | No. 128, 2024 (C2024A00128) | 2024-12-10 | 现行有效 |
 | `ISO-IEC-27701-2025` | ISO | [隐私信息管理体系——要求与指南（2025 独立版）](https://www.iso.org/standard/85819.html) | ISO/IEC 27701:2025 | 2025-10 | 现行有效 |
 | `ISO-IEC-42001-2023` | ISO | [信息技术 人工智能 管理体系 (AIMS)](https://www.iso.org/standard/81230.html) | ISO/IEC 42001:2023 | 2023-12 | 现行有效 |
 | `ISO-IEC-27018-2025` | ISO | [公有云 PII 处理者保护实践指南（2025 第三版）](https://www.iso.org/standard/27018) | ISO/IEC 27018:2025 | 2025-08-26 | 现行有效 |
+| `ISO-IEC-42005-2025` | ISO | [信息技术 人工智能 人工智能系统影响评估](https://www.iso.org/standard/42005) | ISO/IEC 42005:2025 | 2025-05 | 现行有效 |
 <!-- REGID_TABLE_END -->
 
 
@@ -95,7 +136,7 @@
 * [PDL](http://publication.pravo.gov.ru/Document/View/0001202012300044) | 俄罗斯的隐私保护法，2020年更新
 * [DPDP Act 2023 & Rules 2025](https://www.meity.gov.in/data-protection-framework) | 印度数字个人数据保护法（2023 年生效，2025-11-14 发布实施细则，取代早期 PDPB 草案）
 * [PDPA](https://www.pdpc.gov.sg/Overview-of-PDPA/The-Legislation/Personal-Data-Protection-Act) - 新加坡的个人隐私保护法
-* [PoPIA](https://www.justice.gov.za/inforeg/legal/InfoRegSA-act-2013-004.pdf) - 南非的隐私保护法，颁布于2013年
+* [PoPIA](https://inforegulator.org.za/) - 南非的隐私保护法（Information Regulator 官方门户）
 * [HIPAA](https://www.hhs.gov/hipaa/index.html)- 美国针对医疗和保险行业的隐私保障法规，于1996颁布 | [developers guide](https://github.com/truevault/hipaa-compliance-developers-guide)
 * [ADPPA](https://thehill.com/policy/technology/3522026-why-a-bipartisan-data-privacy-proposal-faces-an-uphill-battle/)- 美国数据隐私和保护法案，20220606发布草案
 * [FERPA](https://www2.ed.gov/policy/gen/guid/fpco/ferpa/index.html) - 家庭教育隐私保护的法案
@@ -108,7 +149,7 @@
 
 **法律**
 * [《中华人民共和国个人信息保护法》- 2021/11/01 施行](http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html) | [个保法十大亮点](https://mp.weixin.qq.com/s/EOEYNAeG5Cxq3e3G4Mk87g) | [个保法专家解读](https://mp.weixin.qq.com/s/8-CTTz2Iv4bOlCbPbvNl5w)
-* [《中华人民共和国数据安全法》- 2021/09/01 施行](https://www.gov.cn/xinwen/2021-06/11/content_5616919.htm) | [数据安全法解读](http://www.cac.gov.cn/2021-06/15/c_1625341228851523.htm)
+* [《中华人民共和国数据安全法》- 2021/09/01 施行](http://www.npc.gov.cn/npc/c2/c30834/202106/t20210610_311888.html) | [数据安全法解读](http://www.cac.gov.cn/2021-06/15/c_1625341228851523.htm)
 * [《中华人民共和国网络安全法》- 2017/06/01 施行](http://www.cac.gov.cn/2016-11/07/c_1119867116.htm) | [网信办解读](http://www.cac.gov.cn/2020-05/03/c_1590051734208776.htm)
   * ⚠️ **已首次修订,修订后自 2026/01/01 起施行**:[全国人大常委会关于修改《网络安全法》的决定(2025/10/28 通过)](http://www.npc.gov.cn/npc/c2/c30834/202510/t20251028_449048.html) —— 大幅提高罚则并新增人工智能条款。引用条文前请确认用的是修订后版本。
 
@@ -175,7 +216,7 @@
    * [新加坡 PDPA](https://www.pdpc.gov.sg/Overview-of-PDPA/The-Legislation/Personal-Data-Protection-Act) | 出境到第三国需要签订合同
    * [日本 APPI](https://www.cas.go.jp/jp/seisaku/hourei/data/APPI.pdf) | 提出了“基于信任的数据自由流通-DFFT”机制
    * [俄罗斯 PDL](http://publication.pravo.gov.ru/Document/View/0001202012300044) | 公民个人数据必须本地化存储
-   * [印度 PDPB](https://www.meity.gov.in/writereaddata/files/Personal_Data_Protection_Bill,2018.pdf) | 本地化政策收美国阻拦，目前仅支付数据本地化
+   * [印度 DPDP Act 2023 & Rules 2025](https://www.meity.gov.in/data-protection-framework) | 取代早期 2018 PDPB 草案，2025-11-14 发布实施细则，确立跨境负面清单机制
    * [巴西 LGDP + 《中央银行条例》](https://www.gov.br/cidadania/pt-br/acesso-a-informacao/lgpd) | 推行本地化，但技术条件不满足，推荐金融机构使用境内数据库
 
 
@@ -222,8 +263,8 @@
   * [《互联网信息服务深度合成管理规定》 - 2022/12/11](https://mp.weixin.qq.com/s/smtBcuXZzC6K1QYp90lCCA) | [官方答记者问](https://mp.weixin.qq.com/s/qFWNV52YoiVYqQSecOEyCQ)
 
   #### 推荐数字广告相关
-  * [欧洲《数字市场法案》(DMA) - 2022/10](https://digital-strategy.ec.europa.eu/en/policies/digital-services-act-package)
-  * [欧洲《数字服务法案》(DSA) - 2022/10](https://competition-policy.ec.europa.eu/sectors/ict/dma_en)
+  * [欧洲《数字市场法案》(DMA) - Regulation (EU) 2022/1925](https://eur-lex.europa.eu/eli/reg/2022/1925/oj)
+  * [欧洲《数字服务法案》(DSA) - Regulation (EU) 2022/2065](https://eur-lex.europa.eu/eli/reg/2022/2065/oj)
   * [英国《Privacy and Electronic Communications Regulations PECR》](https://ico.org.uk/for-organisations/guide-to-pecr/what-are-pecr/) | [ICO direct-marketing-guidance](https://ico.org.uk/media/1555/direct-marketing-guidance.pdf)
 
   #### 隐私计算相关
@@ -259,7 +300,7 @@
     * [EDPB- European Data Protection Board](https://edpb.europa.eu/edpb_en)
     * [EDPS- European Data Protection Supervisor](https://edps.europa.eu/_en)
     * [DPC- Data Protection Commission](https://dataprotection.ie/)
-    * [ENISA - European Union Agency for Network and Information Security](https://www.enisa.europa.eu/topics/data-protection)
+    * [ENISA - European Union Agency for Cybersecurity](https://www.enisa.europa.eu/)
     * [CNIL - 法国： Commission Nationale de l'Informatique et des Libertés ](https://www.cnil.fr/en/home)
     * [ICO - UK Information Commissioner's Office ](https://ico.org.uk/)
     * [OAIC - Office of the Australian Information Commissioner ](https://www.oaic.gov.au/)
@@ -431,9 +472,9 @@
     * [美团安全中心](https://security.meituan.com/)
 
 <!-- OSS_LIBS_START -->
-## 2026 开源隐私与数据安全工具库（62 个实测活跃）
+## 2026 开源隐私与数据安全工具库（103 个实测活跃）
 
-> 全部 **62** 个开源仓库均于 `2026-12-27` 经 GitHub API 实测核验（**零归档、零僵尸仓**，剔除 `protectai/llm-guard`、`ethyca/fides`、`bytedance/godlp` 等已归档/停更项目；机读清单见 [`compliance/data/oss_libraries.json`](./compliance/data/oss_libraries.json)，支持每日雷达自动发现增量新库）。
+> 全部 **103** 个开源仓库均于 `2026-12-28` 经 GitHub API 实测核验（**零归档、零僵尸仓**，剔除 `protectai/llm-guard`、`ethyca/fides`、`bytedance/godlp` 等已归档/停更项目；机读清单见 [`compliance/data/oss_libraries.json`](./compliance/data/oss_libraries.json)，支持每日雷达自动发现增量新库）。
 
 ### 1. PII 识别、脱敏、合成数据与保险库
 
@@ -444,27 +485,38 @@
 | [maziyarpanahi/openmed](https://github.com/maziyarpanahi/openmed) | Python | Apache-2.0 | 6,319 | 2026-12-25 | 本地优先医疗与多语种 PII 去标识化 SDK，内置 35 种语言模型与 HIPAA 脱敏能力。 |
 | [urchade/GLiNER](https://github.com/urchade/GLiNER) | Python | Apache-2.0 | 4,406 | 2026-12-24 | 轻量级零样本命名实体识别模型，无需大模型成本即可按需提取自定义 PII/敏感实体。 |
 | [sdv-dev/SDV](https://github.com/sdv-dev/SDV) | Python | BSL-1.1 (API: NOASSERTION) | 3,622 | 2026-12-24 | 标杆级合成数据框架（SDV），支持单表、多表关联与时序数据隐私合成及保真度评估。 |
+| [synthetichealth/synthea](https://github.com/synthetichealth/synthea) | Java | Apache-2.0 | 3,540 | 2026-12-18 | 开源医疗合成患者与 FHIR 电子病历生成器（Java/Apache-2.0），在医疗研发测试中彻底替代真实 PHI。 |
 | [GreenmaskIO/greenmask](https://github.com/GreenmaskIO/greenmask) | Go | Apache-2.0 | 1,831 | 2026-12-23 | Go 编写的高性能 PostgreSQL 匿名化与脱敏备份工具，支持确定性变换与子集采样。 |
 | [Data-Centric-AI-Community/fg-data-synthetic](https://github.com/Data-Centric-AI-Community/fg-data-synthetic) | Jupyter Notebook | MIT | 1,661 | 2026-09-03 | 开源表格与时序合成数据生成库（原 ydataai/ydata-synthetic），降低真实样本暴露风险。 |
 | [securitybunker/databunker](https://github.com/securitybunker/databunker) | Go | MIT | 1,503 | 2026-12-24 | 开源客户敏感数据保险库，隔离加密并令牌化 PII/PHI/KYC 记录以支撑遗忘权与审计。 |
 | [mostly-ai/mostlyai](https://github.com/mostly-ai/mostlyai) | Python | Apache-2.0 | 808 | 2026-12-03 | MOSTLY AI 开源合成数据 SDK（Apache-2.0），支持本地合成、差分隐私训练与重识别风险度量。 |
+| [arx-deidentifier/arx](https://github.com/arx-deidentifier/arx) | Java | Apache-2.0 | 742 | 2026-12-25 | 经典开源结构化数据匿名化工具库（Java/Apache-2.0），完整支持 k-匿名、l-多样性、t-相近性与重识别风险评估。 |
+| [datanymizer/datanymizer](https://github.com/datanymizer/datanymizer) | Rust | MIT | 571 | 2026-03-11 | Rust 编写的高性能数据库脱敏工具（MIT），支持 PostgreSQL/MySQL 流式匿名化与可复现脱敏规则。 |
 | [DataFog/datafog-python](https://github.com/DataFog/datafog-python) | Python | MIT | 84 | 2026-11-16 | 零联网本地 AI Agent PII 防火墙（MIT），支持 Claude Code Hook 与 LiteLLM 护栏集成。 |
 
 ### 2. 隐私即代码（Privacy-as-Code）、GRC 与同意管理
 
 | 仓库 | 语言 | 许可 | Stars | 最近更新 | 工程定位 |
 |---|---|---|---:|---|---|
+| [apache/casbin](https://github.com/apache/casbin) | Go | Apache-2.0 | 20,570 | 2026-12-15 | Apache 顶级多语言访问控制框架（Go/Apache-2.0），统一支持 ACL/RBAC/ABAC/ReBAC 权限与合规边界执行。 |
 | [prowler-cloud/prowler](https://github.com/prowler-cloud/prowler) | Python | Apache-2.0 | 15,522 | 2026-12-27 | 主流开源云安全与合规巡检平台，覆盖多云与 K8s 的 GDPR、HIPAA、ISO 27001、SOC 2 自动检查。 |
 | [open-policy-agent/opa](https://github.com/open-policy-agent/opa) | Go | Apache-2.0 | 12,647 | 2026-12-24 | CNCF 毕业级通用策略即代码引擎（Rego），跨微服务与数据平面统一执行隐私访问与驻留策略。 |
+| [kubescape/kubescape](https://github.com/kubescape/kubescape) | Go | Apache-2.0 | 12,086 | 2026-12-27 | CNCF 开源 K8s 合规与安全基线平台（Go/Apache-2.0），支持集群合规评估、运行时监控与镜像 SBOM 分析。 |
+| [bridgecrewio/checkov](https://github.com/bridgecrewio/checkov) | Python | Apache-2.0 | 9,254 | 2026-12-27 | 主流基础设施即代码（IaC）合规静态扫描器（Python/Apache-2.0），在部署前拦截违反加密与访问基线的云配置。 |
 | [kyverno/kyverno](https://github.com/kyverno/kyverno) | Go | Apache-2.0 | 8,475 | 2026-12-26 | Kubernetes 原生策略即代码引擎，用 YAML 强制执行集群合规准入、数据驻留标签与安全基线。 |
+| [cloud-custodian/cloud-custodian](https://github.com/cloud-custodian/cloud-custodian) | Python | Apache-2.0 | 6,132 | 2026-12-22 | CNCF 开源云治理与合规即代码引擎（Python/Apache-2.0），跨多云实时强制执行加密、留存与数据驻留策略。 |
 | [orestbida/cookieconsent](https://github.com/orestbida/cookieconsent) | JavaScript | MIT | 5,829 | 2026-12-05 | 轻量零依赖原生 JS Cookie 同意管理插件（MIT），支持 GDPR/ePrivacy 分级授权与脚本阻断。 |
 | [intuitem/ciso-assistant-community](https://github.com/intuitem/ciso-assistant-community) | Python | AGPL-3.0 + EE Commercial (API: NOASSERTION) | 4,823 | 2026-12-27 | 一站式开源 GRC 合规治理平台，内置 200+ 全球法规框架映射（含 GDPR、EU AI Act、ISO 27001）。 |
+| [cavi-au/Consent-O-Matic](https://github.com/cavi-au/Consent-O-Matic) | JavaScript | MIT (API: NOASSERTION) | 4,383 | 2026-02-07 | 奥胡斯大学开源同意弹窗自动应答与暗黑模式审计工具（JS/MIT），支持 IAB TCF 与主流 CMP 规则检测。 |
+| [osano/cookieconsent](https://github.com/osano/cookieconsent) | JavaScript | MIT | 3,590 | 2026-12-02 | 广泛部署的开源前端 Cookie 同意横幅组件（JS/MIT），适配 EU GDPR、ePrivacy 与加州 CCPA 告知要求。 |
 | [ComplianceAsCode/content](https://github.com/ComplianceAsCode/content) | Shell | BSD-3-Clause (API: NOASSERTION) | 2,886 | 2026-12-26 | 机器可读系统合规基线库（SCAP/Ansible/Bash），覆盖 CIS、HIPAA、PCI-DSS 与 NIST 800-53。 |
 | [c15t/c15t](https://github.com/c15t/c15t) | TypeScript | Apache-2.0 | 2,086 | 2026-12-23 | 新一代开发者友好开源同意管理框架（TS/Apache-2.0），适配 React/Next.js/Vue 与 IAB TCF。 |
+| [cedar-policy/cedar](https://github.com/cedar-policy/cedar) | Rust | Apache-2.0 | 1,992 | 2026-12-23 | AWS 开源可形式化验证的策略语言引擎（Rust/Apache-2.0），用于声明式编写与数学校验细粒度隐私与访问控制策略。 |
 | [kiprotect/klaro](https://github.com/kiprotect/klaro) | JavaScript | BSD-3-Clause (API: NOASSERTION) | 1,537 | 2025-03-27 | 开源隐私友好型网站同意管理平台（原 klaro-org/klaro，BSD-3-Clause），轻量可控自托管。 |
+| [AmauriC/tarteaucitron.js](https://github.com/AmauriC/tarteaucitron.js) | JavaScript | MIT | 1,065 | 2026-12-26 | 契合法国 CNIL 口径的开源 GDPR Cookie 与追踪器同意管理脚本（JS/MIT），在明确授权前阻断第三方脚本。 |
 | [Privado-Inc/privado](https://github.com/Privado-Inc/privado) | Python | LGPL-3.0 | 670 | 2026-12-22 | 开源隐私静态代码扫描器（LGPL-3.0），自动追踪源码中 PII 采集存储与第三方流出路径。 |
 
-### 3. 隐私增强计算（PETs：联邦学习 / 同态加密 / 差分隐私 / TEE）
+### 3. 隐私增强计算（PETs：联邦学习 / MPC / 同态加密 / 差分隐私 / TEE）
 
 | 仓库 | 语言 | 许可 | Stars | 最近更新 | 工程定位 |
 |---|---|---|---:|---|---|
@@ -476,12 +528,22 @@
 | [secretflow/secretflow](https://github.com/secretflow/secretflow) | Python | Apache-2.0 | 2,721 | 2026-12-11 | 蚂蚁集团开源统一隐私计算框架「隐语」，原生融合 MPC、联邦学习、同态加密与 TEE。 |
 | [meta-pytorch/opacus](https://github.com/meta-pytorch/opacus) | Python | Apache-2.0 | 1,977 | 2026-09-24 | Meta/PyTorch 开源深度学习差分隐私训练库（原 pytorch/opacus），支持高效 DP-SGD 与预算追踪。 |
 | [zama-ai/tfhe-rs](https://github.com/zama-ai/tfhe-rs) | Rust | BSD-3-Clause-Clear (API: NOASSERTION) | 1,695 | 2026-12-27 | Zama 开源纯 Rust TFHE 全同态加密库，支持密文态布尔/整数运算与硬件加速。 |
+| [tuneinsight/lattigo](https://github.com/tuneinsight/lattigo) | Go | Apache-2.0 | 1,463 | 2026-12-23 | Go 语言实现的生产级格密码多方同态加密库（Apache-2.0），支持 BFV/BGV/CKKS 与门限分布式同态计算。 |
 | [zama-ai/concrete-ml](https://github.com/zama-ai/concrete-ml) | Python | BSD-3-Clause-Clear (API: NOASSERTION) | 1,459 | 2026-11-04 | 基于全同态加密的隐私机器学习框架，将 scikit-learn/PyTorch 模型自动编译为密文推理电路。 |
+| [primihub/primihub](https://github.com/primihub/primihub) | C++ | Apache-2.0 | 1,413 | 2025-10-22 | 原语科技开源隐私计算平台 PrimiHub（C++/Apache-2.0），支持隐私求交（PSI）、匿踪查询（PIR）、MPC 与联邦学习。 |
 | [openfheorg/openfhe-development](https://github.com/openfheorg/openfhe-development) | C++ | BSD-2-Clause | 1,246 | 2026-12-26 | 社区联合维护的标准开源 C++ 全同态加密库（BSD-2-Clause），覆盖主流 FHE 与门限多方同态加密。 |
+| [data61/MP-SPDZ](https://github.com/data61/MP-SPDZ) | C++ | BSD-3-Clause (API: NOASSERTION) | 1,206 | 2026-12-23 | CSIRO Data61 开源旗舰多方安全计算框架（C++/BSD-3-Clause），内置 40+ 主流 MPC 协议与 Python 级 DSL。 |
+| [NVIDIA/NVFlare](https://github.com/NVIDIA/NVFlare) | Python | Apache-2.0 | 1,034 | 2026-12-27 | NVIDIA 开源企业级联邦学习运行环境（Python/Apache-2.0），原生结合差分隐私与同态加密支撑医疗/金融多方协同训练。 |
+| [google/heir](https://github.com/google/heir) | MLIR | Apache-2.0 | 965 | 2026-12-28 | Google 开源基于 MLIR 的全同态加密编译器（Apache-2.0），自动将高级程序与计算图编译优化为 FHE 密文电路。 |
+| [IBM/differential-privacy-library](https://github.com/IBM/differential-privacy-library) | Python | MIT | 922 | 2026-12-21 | IBM 开源差分隐私机器学习库 Diffprivlib（Python/MIT），提供与 scikit-learn 兼容的差分隐私分类/聚类与统计工具。 |
+| [google/private-join-and-compute](https://github.com/google/private-join-and-compute) | C++ | Apache-2.0 | 864 | 2026-12-25 | Google 开源隐私求交聚合协议库（C++/Apache-2.0），在不暴露双方原始用户 ID 前提下完成跨组织联合统计。 |
+| [gramineproject/gramine](https://github.com/gramineproject/gramine) | C | LGPL-3.0 | 777 | 2026-12-27 | Linux Foundation 机密计算库操作系统（C/LGPL-3.0），支持未修改 Linux 应用直接运行于 Intel SGX/TDX 硬件可信区。 |
+| [Dstack-TEE/dstack](https://github.com/Dstack-TEE/dstack) | Rust | Apache-2.0 | 610 | 2026-12-28 | 开源机密 AI 硬件可信执行环境框架（Rust/Apache-2.0），面向 Intel TDX 与机密 GPU 实现可验证隐私 AI 推理。 |
+| [OpenMined/PyDP](https://github.com/OpenMined/PyDP) | Python | Apache-2.0 | 550 | 2026-05-11 | OpenMined 维护的 Google 差分隐私库 Python 封装（Apache-2.0），便于数据团队在 Python 中落地可审计差分隐私统计。 |
 | [opendp/opendp](https://github.com/opendp/opendp) | Rust | MIT | 458 | 2026-12-27 | 哈佛 OpenDP 计划开源模块化差分隐私库（Rust+Python，MIT），每个算子均附严谨数学证明。 |
 | [confidential-containers/confidential-containers](https://github.com/confidential-containers/confidential-containers) | D2 | Apache-2.0 | 428 | 2026-11-25 | CNCF 机密计算容器项目，将 Intel TDX/AMD SEV-SNP 硬件 TEE 隔离原生融入 K8s 容器调度。 |
 
-### 4. AI / LLM / Agent 安全护栏与红队评测
+### 4. AI / LLM / Agent 安全护栏、红队评测与出口 DLP
 
 | 仓库 | 语言 | 许可 | Stars | 最近更新 | 工程定位 |
 |---|---|---|---:|---|---|
@@ -491,8 +553,16 @@
 | [Tencent/AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) | Python | Apache-2.0 | 8,095 | 2026-12-11 | 腾讯开源全栈 AI 红队平台（Apache-2.0），覆盖 AI 基础设施、Agent/MCP 扫描与越狱评测。 |
 | [NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | Python | Apache-2.0 (API: NOASSERTION) | 7,870 | 2026-12-22 | NVIDIA 开源可编程 LLM/Agent 运行时安全护栏（原 NVIDIA/NeMo-Guardrails），支持 PII 拦截与主题约束。 |
 | [guardrails-ai/guardrails](https://github.com/guardrails-ai/guardrails) | Python | Apache-2.0 | 7,725 | 2026-12-22 | 可组合 LLM 输入输出安全校验框架（Apache-2.0），通过验证器生态拦截敏感数据外泄与违规输出。 |
+| [Trusted-AI/adversarial-robustness-toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox) | Python | MIT | 6,368 | 2026-12-28 | LF AI & Data 旗舰对抗机器学习与隐私攻防库（Python/MIT），覆盖投毒、模型窃取与成员推理隐私泄露评估。 |
+| [Giskard-AI/giskard-oss](https://github.com/Giskard-AI/giskard-oss) | Python | Apache-2.0 | 6,034 | 2026-12-28 | 开源 LLM 与智能体评测与漏洞扫描库（Python/Apache-2.0），自动检测 PII 泄露、提示词注入、幻觉与算法偏见。 |
 | [microsoft/PyRIT](https://github.com/microsoft/PyRIT) | Python | MIT | 5,460 | 2026-12-27 | 微软开源生成式 AI 自动化红队框架（已从 Azure/PyRIT 迁至 microsoft/PyRIT，MIT），支持多轮自适应攻击。 |
 | [meta-llama/PurpleLlama](https://github.com/meta-llama/PurpleLlama) | Python | Llama-3.2-Community (API: NOASSERTION) | 4,542 | 2026-12-23 | Meta 开源大模型安全套件，涵盖 CyberSecEval 基准、Llama Guard 分类器与 Prompt Guard 注入检测。 |
+| [UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) | Python | MIT | 3,691 | 2026-12-28 | 英国 AI 安全研究所（AISI）官方开源大模型安全评测框架（Python/MIT），支持智能体风险与合规基准复现。 |
+| [snyk/agent-scan](https://github.com/snyk/agent-scan) | Python | Apache-2.0 | 3,403 | 2026-12-24 | AI Agent 与 MCP 安全扫描器（原 invariantlabs-ai/mcp-scan，Python/Apache-2.0），检测工具投毒、提示词注入与凭证窃取。 |
+| [confident-ai/deepteam](https://github.com/confident-ai/deepteam) | Python | Apache-2.0 | 3,182 | 2026-12-10 | 开源大模型与 AI Agent 红队评测框架（Python/Apache-2.0），覆盖 40+ 漏洞类型与 PII 泄露、提示词注入及 OWASP 合规测试。 |
+| [cisco-ai-defense/skill-scanner](https://github.com/cisco-ai-defense/skill-scanner) | Python | Apache-2.0 (API: NOASSERTION) | 2,932 | 2026-12-23 | 思科 AI Defense 开源 Agent Skill 安全扫描器（Python/Apache-2.0），识别隐蔽指令注入与数据外泄风险。 |
+| [fairlearn/fairlearn](https://github.com/fairlearn/fairlearn) | Python | MIT | 2,322 | 2026-12-26 | 开源算法公平性与偏见审计工具包（Python/MIT），支持自动化决策模型的群体公平度量化与偏差缓解。 |
+| [pipelab-org/pipelock](https://github.com/pipelab-org/pipelock) | Go | Apache-2.0 | 1,071 | 2026-12-28 | Go 编写的开源 AI Agent 防火墙（Apache-2.0），在 MCP 与网络出口侧实时拦截密钥/PII 外泄与提示词注入，并输出可验证审计回执。 |
 
 ### 5. 数据分类分级、元数据血缘与细粒度访问控制
 
@@ -500,37 +570,49 @@
 |---|---|---|---:|---|---|
 | [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata) | Java | Apache-2.0 | 16,181 | 2026-12-27 | 一体化开源元数据治理平台（Apache-2.0），内置自动 PII 分类打标、字段血缘与 AI 资产治理。 |
 | [datahub-project/datahub](https://github.com/datahub-project/datahub) | Python | Apache-2.0 | 13,152 | 2026-12-27 | 现代数据与 AI 元数据平台（Apache-2.0），支持实时端到端血缘、PII 标签传播与合规管控。 |
+| [authzed/spicedb](https://github.com/authzed/spicedb) | Go | Apache-2.0 | 7,307 | 2026-12-23 | 高性能开源 Zanzibar 架构细粒度权限数据库（Go/Apache-2.0），为多租户应用与 RAG 系统提供可审计文档级授权。 |
 | [openfga/openfga](https://github.com/openfga/openfga) | Go | Apache-2.0 | 6,336 | 2026-12-27 | CNCF 孵化细粒度关系型权限引擎（Go/Apache-2.0），基于 Zanzibar 模型实现可审计访问控制。 |
+| [permitio/opal](https://github.com/permitio/opal) | Python | Apache-2.0 | 5,531 | 2026-12-28 | 开源实时策略分发层 OPAL（Python/Apache-2.0），将权限数据与合规策略变更实时同步至分布式 OPA/Cedar 节点。 |
+| [unitycatalog/unitycatalog](https://github.com/unitycatalog/unitycatalog) | Java | Apache-2.0 | 4,472 | 2026-12-28 | LF AI & Data 开源多模态数据与 AI 治理目录（Java/Apache-2.0），统一管控数据表、非结构化文件与 AI 模型权限审计。 |
 | [apache/gravitino](https://github.com/apache/gravitino) | Java | Apache-2.0 | 3,526 | 2026-12-26 | Apache 开源跨地域联邦元数据湖，统一管理多云多引擎数据目录、合规标签与数据主权边界。 |
+| [OpenLineage/OpenLineage](https://github.com/OpenLineage/OpenLineage) | Java | Apache-2.0 | 2,839 | 2026-12-28 | LF AI & Data 开源数据血缘开放标准与集成套件（Java/Apache-2.0），自动采集 Spark/Airflow/dbt 全链路字段血缘。 |
 | [MarquezProject/marquez](https://github.com/MarquezProject/marquez) | Java | Apache-2.0 | 2,329 | 2026-12-20 | OpenLineage 官方参考元数据服务（Apache-2.0），聚合版本化并可视化全链路数据血缘与加工审计。 |
 | [apache/polaris](https://github.com/apache/polaris) | Java | Apache-2.0 | 2,158 | 2026-12-27 | Apache 开源 Iceberg 互操作目录，提供细粒度 RBAC 管控与临时凭证签发，杜绝静态密钥滥用。 |
 | [apache/ranger](https://github.com/apache/ranger) | Java | Apache-2.0 | 1,097 | 2026-12-26 | 企业级集中式数据授权框架（Apache-2.0），支持敏感标签驱动的列脱敏、行过滤与全链路审计。 |
 
-### 6. 机密扫描、DLP 与防泄漏
+### 6. 机密扫描、配置加密与防泄漏
 
 | 仓库 | 语言 | 许可 | Stars | 最近更新 | 工程定位 |
 |---|---|---|---:|---|---|
 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Go | Apache-2.0 | 41,424 | 2026-12-25 | 一站式开源安全扫描器（Go/Apache-2.0），覆盖源码/镜像/云配置密钥泄露检测、合规审计与 SBOM。 |
 | [gitleaks/gitleaks](https://github.com/gitleaks/gitleaks) | Go | MIT | 32,176 | 2026-12-09 | 业界标杆开源 Git 密钥泄露扫描工具（Go/MIT），毫秒级拦截源码与提交历史中的 API Key 与私钥。 |
 | [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) | Go | AGPL-3.0 | 30,375 | 2026-12-24 | 支持实时有效态验证的密钥扫描引擎（Go/AGPL-3.0），覆盖 Git、对象存储、Slack 与镜像。 |
+| [getsops/sops](https://github.com/getsops/sops) | Go | MPL-2.0 | 24,166 | 2026-12-27 | CNCF 开源配置文件加密工具 SOPS（Go/MPL-2.0），基于 KMS/age/PGP 仅加密敏感键值，杜绝明文密钥入库。 |
 | [semgrep/semgrep](https://github.com/semgrep/semgrep) | C | LGPL-2.1 | 18,537 | 2026-12-25 | 轻量多语言静态分析引擎，广泛用于编写自定义 PII 防打印日志、污点追踪与 CI 防泄露门禁。 |
 | [openbao/openbao](https://github.com/openbao/openbao) | Go | MPL-2.0 | 9,856 | 2026-12-24 | Linux Foundation 托管 HashiCorp Vault 社区开源分支（MPL-2.0），提供企业级密钥管理与传输加密。 |
 | [Yelp/detect-secrets](https://github.com/Yelp/detect-secrets) | Python | Apache-2.0 | 4,703 | 2026-04-02 | Yelp 开源企业级密钥检测框架（Apache-2.0），通过基线审计在大型存量代码库中精准阻断新增泄露。 |
+| [GitGuardian/ggshield](https://github.com/GitGuardian/ggshield) | Python | MIT | 2,041 | 2026-12-28 | GitGuardian 开源密钥防泄漏 CLI（Python/MIT），覆盖 500+ 凭证类型，支持 Git 提交、镜像与 IaC 扫描。 |
 | [mongodb/kingfisher](https://github.com/mongodb/kingfisher) | Rust | Apache-2.0 | 1,378 | 2026-12-22 | MongoDB 开源高性能 Rust 密钥扫描与实时验证引擎（Apache-2.0），支持爆炸半径映射与多语言嵌入。 |
 
-### 7. 合规 Schema、OSCAL 与法律文本工程
+### 7. 合规 Schema、OSCAL、SBOM 与软件供应链合规
 
 | 仓库 | 语言 | 许可 | Stars | 最近更新 | 工程定位 |
 |---|---|---|---:|---|---|
+| [anchore/syft](https://github.com/anchore/syft) | Go | Apache-2.0 | 10,135 | 2026-12-28 | 旗舰开源 SBOM 生成引擎 Syft（Go/Apache-2.0），面向容器镜像与代码库自动产出 CycloneDX 与 SPDX 物料清单。 |
+| [sigstore/cosign](https://github.com/sigstore/cosign) | Go | Apache-2.0 | 6,572 | 2026-12-21 | Linux Foundation Sigstore 开源制品签名与溯源验证工具（Go/Apache-2.0），为容器镜像、SBOM 与 AI 模型提供可验证签名。 |
 | [ossf/scorecard](https://github.com/ossf/scorecard) | Go | Apache-2.0 | 5,970 | 2026-12-25 | OpenSSF 开源软件供应链安全健康度自动评分工具（Go/Apache-2.0），量化评估第三方开源依赖风险。 |
+| [DependencyTrack/dependency-track](https://github.com/DependencyTrack/dependency-track) | Java | Apache-2.0 | 4,673 | 2026-12-28 | OWASP 旗舰开源 SBOM 持续监控与软件供应链风险分析平台（Java/Apache-2.0），支持 VEX 与许可证合规治理。 |
+| [oss-review-toolkit/ort](https://github.com/oss-review-toolkit/ort) | Kotlin | Apache-2.0 | 2,133 | 2026-12-27 | 企业级开源许可证与软件供应链合规自动化套件 ORT（Kotlin/Apache-2.0），自动生成审计报告与 SBOM。 |
+| [guacsec/guac](https://github.com/guacsec/guac) | Go | Apache-2.0 | 1,599 | 2026-12-25 | OpenSSF 开源软件供应链知识图谱 GUAC（Go/Apache-2.0），聚合 SBOM、VEX 与 Scorecard 元数据实现秒级影响面追溯。 |
 | [OWASP/www-project-top-10-for-large-language-model-applications](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications) | Python | CC-BY-SA-4.0 (API: NOASSERTION) | 1,566 | 2026-08-05 | OWASP 大模型与生成式 AI 十大安全风险标准，权威定义敏感数据泄露、提示词注入与代理越权分类。 |
+| [cdxgen/cdxgen](https://github.com/cdxgen/cdxgen) | JavaScript | Apache-2.0 | 1,168 | 2026-12-28 | 多语言 CycloneDX 全栈物料清单生成器（JS/Apache-2.0），覆盖 SBOM、AI 模型清单（ML-BOM）与密码清单（CBOM）。 |
 | [usnistgov/OSCAL](https://github.com/usnistgov/OSCAL) | XSLT | NIST Public Domain (API: NOASSERTION) | 995 | 2026-12-25 | NIST 开放安全控制评估语言（OSCAL），以标准化 JSON/YAML/XML 模型实现合规控制与证据机读化。 |
 | [CycloneDX/specification](https://github.com/CycloneDX/specification) | XSLT | Apache-2.0 | 597 | 2026-12-23 | OWASP CycloneDX 全栈物料清单标准（Apache-2.0），涵盖 SBOM、AI 模型清单（ML-BOM）与密码清单（CBOM）。 |
 | [usnistgov/oscal-content](https://github.com/usnistgov/oscal-content) | XSLT | NIST Public Domain (API: NOASSERTION) | 488 | 2026-12-23 | NIST 官方发布的机读 OSCAL 合规控制目录，收录 SP 800-53（含隐私控制族 PT）与 SP 800-171。 |
 | [oscal-compass/compliance-trestle](https://github.com/oscal-compass/compliance-trestle) | Python | Apache-2.0 | 301 | 2026-12-22 | Linux Foundation OSCAL Compass 合规即代码工具链（Python/Apache-2.0），支持 GitOps 校验 OSCAL 文档。 |
 | [w3c/gpc](https://github.com/w3c/gpc) | HTML | W3C Software & Document (API: NOASSERTION) | 254 | 2026-12-17 | W3C 官方全球隐私控制（Sec-GPC）浏览器退订信号规范，已获加州 CCPA/CPRA 等隐私法强制效力。 |
-| [w3c-cg/dpv](https://github.com/w3c-cg/dpv) | HTML | W3C Software & Document (API: NOASSERTION) | 88 | 2026-12-09 | W3C 数据隐私词表（DPV），提供覆盖 GDPR、EU AI Act 与全球隐私法律依据与数据类别的机读本体。 |
 | [gemaraproj/gemara](https://github.com/gemaraproj/gemara) | Go | Apache-2.0 | 88 | 2026-12-22 | OpenSSF 托管 Gemara 机读治理框架（Go/Apache-2.0），打通监管条款、控制目录与策略自动评估。 |
+| [w3c-cg/dpv](https://github.com/w3c-cg/dpv) | HTML | W3C Software & Document (API: NOASSERTION) | 88 | 2026-12-09 | W3C 数据隐私词表（DPV），提供覆盖 GDPR、EU AI Act 与全球隐私法律依据与数据类别的机读本体。 |
 
 <!-- OSS_LIBS_END -->
 
@@ -538,7 +620,6 @@
 * 隐私
     * [Android 隐私沙盒](https://developer.android.google.cn/design-for-safety/privacy-sandbox) - 保护隐私同时为移动应用打造高效的个性化广告体验，[当前进度](https://developer.android.google.cn/design-for-safety/privacy-sandbox/progress-updates/latest)
     * [GDPR-checklist](https://github.com/privacyradius/gdpr-checklist) - GDPR的一个检查工具，目前看相对简单
-    * [website-evidence-collector](https://github.com/EU-EDPS/website-evidence-collector) - EDPS的网页收集和隐私分析服务
     * [European web analytics services](https://european-alternatives.eu/category/web-analytics-services) - 隐私一个网页分析服务
     * [privacy tools](https://www.privacytools.io/) - 隐私相关工具合集
     * [CNIL GDPR tools](https://www.cnil.fr/en/gdpr-toolkit) - 主要是PIA相关的一些工具
@@ -604,7 +685,6 @@
         * [mindspore](https://github.com/mindspore-ai/mindspore) 华为开源的一个适用于云边端的新型开源学习训练和联邦学习的框架，比较活跃
         * [PyVertical](https://github.com/OpenMined/PyVertical) OpenMined 用于隐私保护、纵向联邦学习的框架
         * [openfl](https://github.com/intel/openfl) intel维护的一个联邦学习框架
-        * [OpenHealth](https://github.com/QibingLee/OpenHealth) openmined开源的一个联邦学习框架
     * 可信执行环境（TEE - Trusted Execution Environment）
         * [asylo](https://github.com/google/asylo) google发起的TEE框架
         * [kubeTEE](https://github.com/SOFAEnclave/KubeTEE) 蚂蚁开源的TEE框架

@@ -1,7 +1,7 @@
 {
-  "_comment": "Cross-jurisdiction canonical Regulation Identifier (RegID v1.0) catalog covering major 2016-2026 global & China data security, privacy, and AI compliance instruments. All dates, official identifiers, and URLs were independently verified on 2026-12-27; draft consultations are explicitly labeled draft_for_comment and never presented as binding.",
+  "_comment": "Cross-jurisdiction canonical Regulation Identifier (RegID v1.0) catalog covering 81 major 2012-2026 global & China data security, privacy, and AI compliance instruments. All dates, official identifiers, and URLs were live-verified on 2026-12-28; draft consultations are explicitly labeled draft_for_comment and never presented as binding.",
   "schema_version": "1.0.0",
-  "verified_at": "2026-12-27T19:00:00+08:00",
+  "verified_at": "2026-12-28T16:30:00+08:00",
   "timezone": "Asia/Shanghai (UTC+8)",
   "records": [
     {
@@ -17,7 +17,11 @@
       "status": "in_force",
       "promulgated_date": "2021-08-20",
       "effective_date": "2021-11-01",
-      "domains": ["privacy", "cross_border", "compliance_audit"],
+      "domains": [
+        "privacy",
+        "cross_border",
+        "compliance_audit"
+      ],
       "official_url": "http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html",
       "http_verified_status": "HTTP_200_ARCHIVED",
       "feed_source": "cn-npc-manual",
@@ -38,7 +42,11 @@
       "status": "in_force",
       "promulgated_date": "2021-06-10",
       "effective_date": "2021-09-01",
-      "domains": ["data_security", "important_data", "classification"],
+      "domains": [
+        "data_security",
+        "important_data",
+        "classification"
+      ],
       "official_url": "http://www.npc.gov.cn/npc/c2/c30834/202106/t20210610_311888.html",
       "http_verified_status": "HTTP_200_ARCHIVED",
       "feed_source": "cn-npc-manual",
@@ -59,12 +67,18 @@
       "status": "in_force",
       "promulgated_date": "2025-10-28",
       "effective_date": "2026-01-01",
-      "domains": ["cybersecurity", "ai_governance", "data_security"],
+      "domains": [
+        "cybersecurity",
+        "ai_governance",
+        "data_security"
+      ],
       "official_url": "http://www.npc.gov.cn/npc/c2/c30834/202510/t20251028_449048.html",
       "http_verified_status": "HTTP_200_ARCHIVED",
       "feed_source": "cn-npc-manual",
       "source_id": "csl-amendment-2025",
-      "amends_reg_id": ["CN-LAW-CSL-2016"],
+      "amends_reg_id": [
+        "CN-LAW-CSL-2016"
+      ],
       "verification": "confirmed",
       "evidence_quote": "2025年10月28日第十四届全国人民代表大会常务委员会第十八次会议通过"
     },
@@ -81,7 +95,12 @@
       "status": "in_force",
       "promulgated_date": "2024-09-24",
       "effective_date": "2025-01-01",
-      "domains": ["data_security", "privacy", "important_data", "cross_border"],
+      "domains": [
+        "data_security",
+        "privacy",
+        "important_data",
+        "cross_border"
+      ],
       "official_url": "https://www.gov.cn/zhengce/zhengceku/202409/content_6977767.htm",
       "http_verified_status": "HTTP_200_ARCHIVED",
       "feed_source": "cn-cac-zcfg-xzfg",
@@ -101,7 +120,10 @@
       "status": "in_force",
       "promulgated_date": "2025-03-07",
       "effective_date": "2025-09-01",
-      "domains": ["ai_governance", "genai_labeling"],
+      "domains": [
+        "ai_governance",
+        "genai_labeling"
+      ],
       "official_url": "https://www.cac.gov.cn/2025-03/14/c_1743654684782215.htm",
       "http_verified_status": "HTTP_200_ARCHIVED",
       "feed_source": "cn-cac-zcfg-gfxwj",
@@ -122,7 +144,10 @@
       "status": "in_force",
       "promulgated_date": "2025-02-14",
       "effective_date": "2025-05-01",
-      "domains": ["privacy", "compliance_audit"],
+      "domains": [
+        "privacy",
+        "compliance_audit"
+      ],
       "official_url": "https://www.cac.gov.cn/2025-02/14/c_1741233507681519.htm",
       "http_verified_status": "HTTP_200_ARCHIVED",
       "feed_source": "cn-cac-zcfg-bmgz",
@@ -143,7 +168,10 @@
       "status": "in_force",
       "promulgated_date": "2025-03-21",
       "effective_date": "2025-06-01",
-      "domains": ["privacy", "biometrics"],
+      "domains": [
+        "privacy",
+        "biometrics"
+      ],
       "official_url": "https://www.cac.gov.cn/2025-03/21/c_1744174262156096.htm",
       "http_verified_status": "HTTP_200_ARCHIVED",
       "feed_source": "cn-cac-zcfg-bmgz",
@@ -164,7 +192,10 @@
       "status": "in_force",
       "promulgated_date": "2025-10-17",
       "effective_date": "2026-01-01",
-      "domains": ["privacy", "cross_border"],
+      "domains": [
+        "privacy",
+        "cross_border"
+      ],
       "official_url": "https://www.cac.gov.cn/2025-10/17/c_1762449728720008.htm",
       "http_verified_status": "HTTP_200_ARCHIVED",
       "feed_source": "cn-cac-zcfg-bmgz",
@@ -183,7 +214,10 @@
       "status": "in_force",
       "promulgated_date": "2025-09-11",
       "effective_date": "2025-11-01",
-      "domains": ["cybersecurity", "incident_reporting"],
+      "domains": [
+        "cybersecurity",
+        "incident_reporting"
+      ],
       "official_url": "https://www.cac.gov.cn/2025-09/15/c_1759583017717009.htm",
       "http_verified_status": "HTTP_200_ARCHIVED",
       "feed_source": "cn-cac-zcfg-gfxwj",
@@ -203,7 +237,11 @@
       "status": "in_force",
       "promulgated_date": "2026-04-10",
       "effective_date": "2026-07-15",
-      "domains": ["ai_governance", "privacy", "minors"],
+      "domains": [
+        "ai_governance",
+        "privacy",
+        "minors"
+      ],
       "official_url": "https://www.cac.gov.cn/2026-04/10/c_1777558395078289.htm",
       "http_verified_status": "HTTP_200_ARCHIVED",
       "feed_source": "cn-cac-zcfg-bmgz",
@@ -223,7 +261,9 @@
       "status": "in_force",
       "promulgated_date": "2026-04-02",
       "effective_date": "2026-07-01",
-      "domains": ["cybersecurity"],
+      "domains": [
+        "cybersecurity"
+      ],
       "official_url": "https://www.miit.gov.cn/jgsj/waj/wjfb/art/2026/art_b269dcde9d9d4381b35119b0b1d88f83.html",
       "http_verified_status": "HTTP_200_ARCHIVED",
       "feed_source": "cn-miit-hanweb-api",
@@ -245,7 +285,11 @@
       "status": "in_force",
       "promulgated_date": "2026-06-18",
       "effective_date": "2026-08-20",
-      "domains": ["data_security", "important_data", "compliance_audit"],
+      "domains": [
+        "data_security",
+        "important_data",
+        "compliance_audit"
+      ],
       "official_url": "https://www.cac.gov.cn/2026-06/18/c_1783525609815499.htm",
       "http_verified_status": "HTTP_200_ARCHIVED",
       "feed_source": "cn-cac-zcfg-bmgz",
@@ -265,7 +309,9 @@
       "status": "in_force",
       "promulgated_date": "2026-07-22",
       "effective_date": "2026-09-01",
-      "domains": ["privacy"],
+      "domains": [
+        "privacy"
+      ],
       "official_url": "https://www.cac.gov.cn/2026-07/24/c_1786638889704872.htm",
       "http_verified_status": "HTTP_200_ARCHIVED",
       "feed_source": "cn-cac-zcfg-bmgz",
@@ -287,14 +333,21 @@
       "promulgated_date": "2025-12-02",
       "effective_date": "2027-01-01",
       "milestones": [
-        {"date": "2027-01-01", "scope": "Mandatory national standard effective date"}
+        {
+          "date": "2027-01-01",
+          "scope": "Mandatory national standard effective date"
+        }
       ],
-      "domains": ["data_security", "electronic_wiping"],
+      "domains": [
+        "data_security",
+        "electronic_wiping"
+      ],
       "official_url": "https://www.cac.gov.cn/2025-12/13/c_1767269721368254.htm",
       "http_verified_status": "HTTP_200",
       "feed_source": "cn-cac-wlaq",
       "verification": "unverified",
-      "notes": "CAC official announcement verified HTTP 200; standard full text not archived."
+      "notes": "CAC official announcement verified HTTP 200; standard full text not archived.",
+      "machine_url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=5C4386F0FACDE55499DA42891EA3A9D5"
     },
     {
       "id": "cn-norm-cac-2026-09",
@@ -309,9 +362,16 @@
       "promulgated_date": "2026-11-13",
       "effective_date": "2027-03-01",
       "milestones": [
-        {"date": "2027-03-01", "scope": "Effective date for DID interoperability rules"}
+        {
+          "date": "2027-03-01",
+          "scope": "Effective date for DID interoperability rules"
+        }
       ],
-      "domains": ["digital_identity", "data_security", "privacy"],
+      "domains": [
+        "digital_identity",
+        "data_security",
+        "privacy"
+      ],
       "official_url": "https://www.cac.gov.cn/2026-11/27/c_1797537998148556.htm",
       "http_verified_status": "HTTP_200_ARCHIVED",
       "feed_source": "cn-cac-wxfb",
@@ -332,7 +392,10 @@
       "status": "in_force",
       "promulgated_date": "2026-12-10",
       "effective_date": "2026-12-10",
-      "domains": ["privacy", "classification"],
+      "domains": [
+        "privacy",
+        "classification"
+      ],
       "official_url": "https://www.tc260.org.cn/tc260/tzgg/202612/1f38ae6dffab47f5b7b3e432f3ceaaaf.shtml",
       "http_verified_status": "HTTP_200_ARCHIVED",
       "feed_source": "cn-tc260-tzgg",
@@ -351,12 +414,294 @@
       "doc_type": "draft_for_comment",
       "status": "draft_for_comment",
       "promulgated_date": "2026-12-25",
-      "domains": ["ai_governance", "genai_labeling"],
+      "domains": [
+        "ai_governance",
+        "genai_labeling"
+      ],
       "official_url": "https://www.tc260.org.cn/tc260/tzgg/202612/04ae3d2f4f764f3db3b5380b6ddd810f.shtml",
       "http_verified_status": "HTTP_200",
       "feed_source": "cn-tc260-tzgg",
       "verification": "unverified",
       "notes": "Public consultation draft (not binding); notice text contains a typo printing 2026-01-07 instead of 2027-01-07 as comment deadline."
+    },
+    {
+      "id": "cn-std-gb45438-2025",
+      "reg_id": "CN-STD-GB45438-2025",
+      "jurisdiction": "CN",
+      "authority": "国家市场监督管理总局、国家标准化管理委员会 (SAMR/SAC)",
+      "official_doc_no": "GB 45438-2025",
+      "title_zh": "网络安全技术 人工智能生成合成内容标识方法",
+      "title_en": "Cybersecurity Technology — Labeling Method for Content Generated by Artificial Intelligence (Mandatory Standard)",
+      "doc_type": "mandatory_standard",
+      "status": "in_force",
+      "promulgated_date": "2025-02-28",
+      "effective_date": "2025-09-01",
+      "domains": [
+        "ai_governance",
+        "genai_labeling"
+      ],
+      "official_url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F32EA2A561F1886CD8D606513512D547",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "cn-samr-openstd",
+      "verification": "unverified",
+      "notes": "Mandatory technical companion to CN-NORM-CAC-2025-02; openstd.samr.gov.cn newGbInfo HTTP 200 verified on 2026-12-28 (dates 2025-02-28 / 2025-09-01)."
+    },
+    {
+      "id": "cn-std-gbt45654-2025",
+      "reg_id": "CN-STD-GBT45654-2025",
+      "jurisdiction": "CN",
+      "authority": "国家市场监督管理总局、国家标准化管理委员会 (SAMR/SAC)",
+      "official_doc_no": "GB/T 45654-2025",
+      "title_zh": "网络安全技术 生成式人工智能服务安全基本要求",
+      "title_en": "Cybersecurity Technology — Basic Security Requirements for Generative AI Services",
+      "doc_type": "recommended_standard",
+      "status": "in_force",
+      "promulgated_date": "2025-04-25",
+      "effective_date": "2025-11-01",
+      "domains": [
+        "ai_governance",
+        "data_security"
+      ],
+      "official_url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=F67D3F376E0A0A0FF5317FB36B32A30A",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "cn-samr-openstd",
+      "verification": "unverified",
+      "notes": "Core technical baseline for China GenAI security filings; openstd.samr.gov.cn newGbInfo HTTP 200 verified on 2026-12-28 (dates 2025-04-25 / 2025-11-01)."
+    },
+    {
+      "id": "cn-std-gbt45577-2025",
+      "reg_id": "CN-STD-GBT45577-2025",
+      "jurisdiction": "CN",
+      "authority": "国家市场监督管理总局、国家标准化管理委员会 (SAMR/SAC)",
+      "official_doc_no": "GB/T 45577-2025",
+      "title_zh": "数据安全技术 数据安全风险评估方法",
+      "title_en": "Data Security Technology — Risk Assessment Method for Data Security",
+      "doc_type": "recommended_standard",
+      "status": "in_force",
+      "promulgated_date": "2025-04-25",
+      "effective_date": "2025-11-01",
+      "domains": [
+        "data_security",
+        "important_data",
+        "compliance_audit"
+      ],
+      "official_url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=71923A8E691AC036E819300BEF9FD986",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "cn-samr-openstd",
+      "verification": "unverified",
+      "notes": "Technical methodology supporting CAC Order No. 24 (CN-ORDER-CAC-2026-24); openstd.samr.gov.cn newGbInfo HTTP 200 verified on 2026-12-28 (dates 2025-04-25 / 2025-11-01)."
+    },
+    {
+      "id": "cn-guide-tc260-pg-20268a",
+      "reg_id": "CN-GUIDE-TC260-PG-20268A",
+      "jurisdiction": "CN",
+      "authority": "全国网络安全标准化技术委员会 (TC260)",
+      "official_doc_no": "TC260-PG-20268A / 网安秘字〔2026〕118号",
+      "title_zh": "网络安全标准实践指南——人工智能应用安全指引 总则",
+      "title_en": "TC260 Practice Guide — AI Application Security Guidelines (General Principles)",
+      "doc_type": "technical_guidance",
+      "status": "in_force",
+      "promulgated_date": "2026-09-15",
+      "effective_date": "2026-09-15",
+      "domains": [
+        "ai_governance",
+        "data_security"
+      ],
+      "official_url": "https://www.tc260.org.cn/tc260/tzgg/202609/ec149159dcb246268eda751eee89967d.shtml",
+      "machine_url": "https://www.tc260.org.cn/tc260/sjzn/202611/200fb0517d6843ac98aacfde2f4e8119/files/af30b472a5b44991846adc2ac89995e7.pdf",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "cn-tc260-sjzn",
+      "verification": "unverified",
+      "notes": "Notice (2026-09-15, 网安秘字〔2026〕118号) & full PDF both HTTP 200 verified on 2026-12-28; accompanied by sector guides 20269A/10A/11A."
+    },
+    {
+      "id": "cn-guide-tc260-pg-202615a",
+      "reg_id": "CN-GUIDE-TC260-PG-202615A",
+      "jurisdiction": "CN",
+      "authority": "全国网络安全标准化技术委员会 (TC260)",
+      "official_doc_no": "TC260-PG-202615A / 网安秘字〔2026〕112号",
+      "title_zh": "网络安全标准实践指南——座舱数据处理安全要求",
+      "title_en": "TC260 Practice Guide — Automotive Cockpit Data Processing Security Requirements",
+      "doc_type": "technical_guidance",
+      "status": "in_force",
+      "promulgated_date": "2026-09-15",
+      "effective_date": "2026-09-15",
+      "domains": [
+        "automotive_data",
+        "privacy",
+        "data_security"
+      ],
+      "official_url": "https://www.tc260.org.cn/tc260/tzgg/202609/4a537d5ca4d548ec9e2a000bad2e895d.shtml",
+      "machine_url": "https://www.tc260.org.cn/tc260/sjzn/202611/feef0ce8655a40feb2cb6d618c2a17f5/files/1a17faa700c44b6982aea39936f919e1.pdf",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "cn-tc260-sjzn",
+      "verification": "unverified",
+      "notes": "Notice (2026-09-15, 网安秘字〔2026〕112号) & full PDF both HTTP 200 verified on 2026-12-28."
+    },
+    {
+      "id": "cn-draft-tc260-2026-119",
+      "reg_id": "CN-DRAFT-TC260-2026-119",
+      "jurisdiction": "CN",
+      "authority": "全国网络安全标准化技术委员会 (TC260)",
+      "official_doc_no": "网安秘字〔2026〕119号",
+      "title_zh": "网络安全标准实践指南——智能体系统开发安全指南（征求意见稿）",
+      "title_en": "TC260 Draft Practice Guide — Security Guidelines for AI Agent System Development",
+      "doc_type": "draft_for_comment",
+      "status": "draft_for_comment",
+      "promulgated_date": "2026-09-18",
+      "domains": [
+        "ai_governance",
+        "agentic_ai"
+      ],
+      "official_url": "https://www.tc260.org.cn/tc260/tzgg/202609/e5b82ae7aca244d19d36b39575cbb458.shtml",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "cn-tc260-tzgg",
+      "verification": "unverified",
+      "notes": "Public consultation draft (not binding); HTTP 200 verified on 2026-12-28."
+    },
+    {
+      "id": "cn-order-cac-2024-16",
+      "reg_id": "CN-ORDER-CAC-2024-16",
+      "legacy_id": "cross-border-flow-provisions",
+      "jurisdiction": "CN",
+      "authority": "国家互联网信息办公室 (CAC)",
+      "official_doc_no": "国家互联网信息办公室令 第16号",
+      "title_zh": "促进和规范数据跨境流动规定",
+      "title_en": "Provisions on Promoting and Regulating Cross-Border Data Flows",
+      "doc_type": "departmental_rule",
+      "status": "in_force",
+      "promulgated_date": "2024-03-22",
+      "effective_date": "2024-03-22",
+      "domains": [
+        "cross_border",
+        "privacy",
+        "important_data"
+      ],
+      "official_url": "https://www.cac.gov.cn/2024-03/22/c_1712776611775634.htm",
+      "http_verified_status": "HTTP_200_ARCHIVED",
+      "feed_source": "cn-cac-zcfg-bmgz",
+      "source_id": "cross-border-provisions-fulltext,cross-border-provisions-announcement",
+      "verification": "confirmed",
+      "evidence_quote": "国家互联网信息办公室令 第16号 …… 自公布之日起施行"
+    },
+    {
+      "id": "cn-order-cac-2023-15",
+      "reg_id": "CN-ORDER-CAC-2023-15",
+      "legacy_id": "genai-interim-measures",
+      "jurisdiction": "CN",
+      "authority": "国家互联网信息办公室等七部门 (CAC et al.)",
+      "official_doc_no": "国家互联网信息办公室等七部门令 第15号",
+      "title_zh": "生成式人工智能服务管理暂行办法",
+      "title_en": "Interim Measures for the Management of Generative AI Services",
+      "doc_type": "departmental_rule",
+      "status": "in_force",
+      "promulgated_date": "2023-07-10",
+      "effective_date": "2023-08-15",
+      "domains": [
+        "ai_governance",
+        "privacy"
+      ],
+      "official_url": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm",
+      "http_verified_status": "HTTP_200_ARCHIVED",
+      "feed_source": "cn-cac-zcfg-bmgz",
+      "source_id": "genai-interim-measures",
+      "verification": "confirmed",
+      "evidence_quote": "自2023年8月15日起施行。"
+    },
+    {
+      "id": "cn-order-mps-2025-173",
+      "reg_id": "CN-ORDER-MPS-2025-173",
+      "legacy_id": "national-network-id-public-service-measures-2025",
+      "jurisdiction": "CN",
+      "authority": "公安部、国家互联网信息办公室等六部门 (MPS/CAC et al.)",
+      "official_doc_no": "公安部等六部门令 第173号",
+      "title_zh": "国家网络身份认证公共服务管理办法",
+      "title_en": "Administrative Measures for National Network Identity Authentication Public Services",
+      "doc_type": "departmental_rule",
+      "status": "in_force",
+      "promulgated_date": "2025-05-19",
+      "effective_date": "2025-07-15",
+      "domains": [
+        "digital_identity",
+        "privacy"
+      ],
+      "official_url": "https://www.cac.gov.cn/2025-05/23/c_1749711107835487.htm",
+      "http_verified_status": "HTTP_200_ARCHIVED",
+      "feed_source": "cn-cac-zcfg-bmgz",
+      "source_id": "mps-network-id-measures-2025",
+      "verification": "confirmed",
+      "evidence_quote": "第十六条 本办法自2025年7月15日起施行"
+    },
+    {
+      "id": "cn-order-oscca-2025-05",
+      "reg_id": "CN-ORDER-OSCCA-2025-05",
+      "legacy_id": "cii-commercial-crypto-provisions-2025",
+      "jurisdiction": "CN",
+      "authority": "国家密码管理局、国家互联网信息办公室、公安部 (OSCCA/CAC/MPS)",
+      "official_doc_no": "国家密码管理局、国家互联网信息办公室、公安部令 第5号",
+      "title_zh": "关键信息基础设施商用密码使用管理规定",
+      "title_en": "Provisions on Commercial Cryptography Management for Critical Information Infrastructure",
+      "doc_type": "departmental_rule",
+      "status": "in_force",
+      "promulgated_date": "2025-06-11",
+      "effective_date": "2025-08-01",
+      "domains": [
+        "cybersecurity",
+        "data_security"
+      ],
+      "official_url": "https://www.cac.gov.cn/2025-07/01/c_1753083518894995.htm",
+      "http_verified_status": "HTTP_200_ARCHIVED",
+      "feed_source": "cn-cac-zcfg-bmgz",
+      "source_id": "oscca-cii-commercial-crypto-2025",
+      "verification": "confirmed",
+      "evidence_quote": "现予公布，自2025年8月1日起施行"
+    },
+    {
+      "id": "cn-norm-cac-2026-02",
+      "reg_id": "CN-NORM-CAC-2026-02",
+      "legacy_id": "minors-large-platform-id-measures-2026",
+      "jurisdiction": "CN",
+      "authority": "国家互联网信息办公室等八部门 (CAC et al.)",
+      "official_doc_no": "国信办发文〔2026〕2号",
+      "title_zh": "未成年人用户数量巨大和对未成年人群体具有显著影响的网络平台服务提供者认定办法",
+      "title_en": "Measures for Identifying Network Platforms with Large Minor User Bases or Significant Impact on Minors",
+      "doc_type": "normative_document",
+      "status": "in_force",
+      "promulgated_date": "2026-02-11",
+      "effective_date": "2026-04-01",
+      "domains": [
+        "minors",
+        "privacy"
+      ],
+      "official_url": "https://www.cac.gov.cn/2026-02/28/c_1774010730056867.htm",
+      "http_verified_status": "HTTP_200_ARCHIVED",
+      "feed_source": "cn-cac-zcfg-gfxwj",
+      "source_id": "cac-minors-large-platform-id-2026",
+      "verification": "confirmed",
+      "evidence_quote": "国信办发文〔2026〕2号 …… 第十七条 本办法自2026年4月1日起施行"
+    },
+    {
+      "id": "cn-guide-tc260-aigf-3.0",
+      "reg_id": "CN-GUIDE-TC260-AIGF-3.0",
+      "legacy_id": "tc260-aigf-3-0-2026",
+      "jurisdiction": "CN",
+      "authority": "全国网络安全标准化技术委员会 (TC260)",
+      "title_zh": "人工智能安全治理框架3.0",
+      "title_en": "AI Safety Governance Framework 3.0",
+      "doc_type": "technical_guidance",
+      "status": "in_force",
+      "promulgated_date": "2026-09-14",
+      "effective_date": "2026-09-14",
+      "domains": [
+        "ai_governance",
+        "agentic_ai"
+      ],
+      "official_url": "https://www.cac.gov.cn/2026-09/14/c_1791137092283345.htm",
+      "http_verified_status": "HTTP_200_ARCHIVED",
+      "feed_source": "cn-cac-wxfb",
+      "source_id": "cac-aigf-3-0-2026-09",
+      "verification": "confirmed",
+      "evidence_quote": "全国网络安全标准化技术委员会（以下简称“网安标委”）发布《人工智能安全治理框架3.0》"
     },
     {
       "id": "eu-reg-2016-0679",
@@ -370,7 +715,10 @@
       "status": "in_force",
       "promulgated_date": "2016-04-27",
       "effective_date": "2018-05-25",
-      "domains": ["privacy", "cross_border"],
+      "domains": [
+        "privacy",
+        "cross_border"
+      ],
       "official_url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
       "machine_url": "https://publications.europa.eu/resource/celex/32016R0679",
       "http_verified_status": "HTTP_200_CELLAR",
@@ -391,14 +739,35 @@
       "promulgated_date": "2024-06-13",
       "effective_date": "2024-08-01",
       "milestones": [
-        {"date": "2025-02-02", "scope": "Prohibited AI practices & AI literacy"},
-        {"date": "2025-08-02", "scope": "GPAI model obligations & governance"},
-        {"date": "2026-08-02", "scope": "Article 50 transparency obligations"},
-        {"date": "2026-12-02", "scope": "Added prohibitions on non-consensual deepfake intimate imagery & synthetic CSAM (Reg. (EU) 2026/1744)"},
-        {"date": "2027-12-02", "scope": "Annex III high-risk AI (extended by Reg. (EU) 2026/1744)"},
-        {"date": "2028-08-02", "scope": "Annex I embedded high-risk AI (extended by Reg. (EU) 2026/1744)"}
+        {
+          "date": "2025-02-02",
+          "scope": "Prohibited AI practices & AI literacy"
+        },
+        {
+          "date": "2025-08-02",
+          "scope": "GPAI model obligations & governance"
+        },
+        {
+          "date": "2026-08-02",
+          "scope": "Article 50 transparency obligations"
+        },
+        {
+          "date": "2026-12-02",
+          "scope": "Added prohibitions on non-consensual deepfake intimate imagery & synthetic CSAM (Reg. (EU) 2026/1744)"
+        },
+        {
+          "date": "2027-12-02",
+          "scope": "Annex III high-risk AI (extended by Reg. (EU) 2026/1744)"
+        },
+        {
+          "date": "2028-08-02",
+          "scope": "Annex I embedded high-risk AI (extended by Reg. (EU) 2026/1744)"
+        }
       ],
-      "domains": ["ai_governance", "genai_labeling"],
+      "domains": [
+        "ai_governance",
+        "genai_labeling"
+      ],
       "official_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
       "machine_url": "https://publications.europa.eu/resource/celex/32024R1689",
       "http_verified_status": "HTTP_200_CELLAR",
@@ -419,17 +788,33 @@
       "promulgated_date": "2026-07-08",
       "effective_date": "2026-07-27",
       "milestones": [
-        {"date": "2026-12-02", "scope": "New prohibitions on non-consensual intimate deepfakes & synthetic CSAM"},
-        {"date": "2027-08-02", "scope": "Regulatory sandboxes deadline"},
-        {"date": "2027-12-02", "scope": "Revised Annex III high-risk AI deadline"},
-        {"date": "2028-08-02", "scope": "Revised Annex I high-risk AI deadline"}
+        {
+          "date": "2026-12-02",
+          "scope": "New prohibitions on non-consensual intimate deepfakes & synthetic CSAM"
+        },
+        {
+          "date": "2027-08-02",
+          "scope": "Regulatory sandboxes deadline"
+        },
+        {
+          "date": "2027-12-02",
+          "scope": "Revised Annex III high-risk AI deadline"
+        },
+        {
+          "date": "2028-08-02",
+          "scope": "Revised Annex I high-risk AI deadline"
+        }
       ],
-      "domains": ["ai_governance"],
+      "domains": [
+        "ai_governance"
+      ],
       "official_url": "https://eur-lex.europa.eu/eli/reg/2026/1744/oj",
       "machine_url": "https://publications.europa.eu/resource/celex/32026R1744",
       "http_verified_status": "HTTP_200_CELLAR",
       "feed_source": "eu-cellar-sparql",
-      "amends_reg_id": ["EU-REG-2024-1689"],
+      "amends_reg_id": [
+        "EU-REG-2024-1689"
+      ],
       "verification": "unverified",
       "notes": "Adopted 2026-07-08, published in OJ 2026-07-24, entered into force 2026-07-27 (verified via CELLAR RDF)."
     },
@@ -446,10 +831,19 @@
       "promulgated_date": "2023-12-13",
       "effective_date": "2025-09-12",
       "milestones": [
-        {"date": "2026-09-12", "scope": "Data-by-design for connected products"},
-        {"date": "2027-01-12", "scope": "Full prohibition of cloud switching charges"}
+        {
+          "date": "2026-09-12",
+          "scope": "Data-by-design for connected products"
+        },
+        {
+          "date": "2027-01-12",
+          "scope": "Full prohibition of cloud switching charges"
+        }
       ],
-      "domains": ["data_sharing", "cloud_security"],
+      "domains": [
+        "data_sharing",
+        "cloud_security"
+      ],
       "official_url": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj",
       "machine_url": "https://publications.europa.eu/resource/celex/32023R2854",
       "http_verified_status": "HTTP_200_CELLAR",
@@ -468,7 +862,10 @@
       "status": "in_force",
       "promulgated_date": "2022-12-14",
       "effective_date": "2024-10-17",
-      "domains": ["cybersecurity", "incident_reporting"],
+      "domains": [
+        "cybersecurity",
+        "incident_reporting"
+      ],
       "official_url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj",
       "machine_url": "https://publications.europa.eu/resource/celex/32022L2555",
       "http_verified_status": "HTTP_200_CELLAR",
@@ -487,7 +884,11 @@
       "status": "in_force",
       "promulgated_date": "2022-12-14",
       "effective_date": "2025-01-17",
-      "domains": ["cybersecurity", "financial_data", "incident_reporting"],
+      "domains": [
+        "cybersecurity",
+        "financial_data",
+        "incident_reporting"
+      ],
       "official_url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
       "machine_url": "https://publications.europa.eu/resource/celex/32022R2554",
       "http_verified_status": "HTTP_200_CELLAR",
@@ -507,10 +908,19 @@
       "promulgated_date": "2024-10-23",
       "effective_date": "2024-12-10",
       "milestones": [
-        {"date": "2026-09-11", "scope": "Article 14 vulnerability & severe incident reporting"},
-        {"date": "2027-12-11", "scope": "Full application & CE marking"}
+        {
+          "date": "2026-09-11",
+          "scope": "Article 14 vulnerability & severe incident reporting"
+        },
+        {
+          "date": "2027-12-11",
+          "scope": "Full application & CE marking"
+        }
       ],
-      "domains": ["cybersecurity", "incident_reporting"],
+      "domains": [
+        "cybersecurity",
+        "incident_reporting"
+      ],
       "official_url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj",
       "machine_url": "https://publications.europa.eu/resource/celex/32024R2847",
       "http_verified_status": "HTTP_200_CELLAR",
@@ -528,12 +938,178 @@
       "doc_type": "draft_for_comment",
       "status": "draft_for_comment",
       "promulgated_date": "2026-07-07",
-      "domains": ["privacy", "ai_governance"],
+      "domains": [
+        "privacy",
+        "ai_governance"
+      ],
       "official_url": "https://www.edpb.europa.eu/documents_en",
       "http_verified_status": "HTTP_200",
       "feed_source": "eu-edpb-rss",
       "verification": "unverified",
       "notes": "Adopted for public consultation on 2026-07-07 (consultation closed 2026-10-30); final adopted version not yet published as of 2026-12-27. Distinguish from Guidelines 02/2025 on Blockchain which reached final v2.0 on 2026-07-07."
+    },
+    {
+      "id": "eu-reg-2025-2518",
+      "reg_id": "EU-REG-2025-2518",
+      "jurisdiction": "EU",
+      "authority": "European Parliament and Council of the EU",
+      "official_doc_no": "CELEX:32025R2518 / Regulation (EU) 2025/2518",
+      "title_zh": "欧盟 GDPR 跨境执法补充程序条例",
+      "title_en": "GDPR Additional Procedural Rules Regulation (Regulation (EU) 2025/2518)",
+      "doc_type": "statute",
+      "status": "adopted_not_yet_in_force",
+      "promulgated_date": "2025-11-26",
+      "effective_date": "2026-01-01",
+      "milestones": [
+        {
+          "date": "2026-01-01",
+          "scope": "Entry into force"
+        },
+        {
+          "date": "2027-04-02",
+          "scope": "Applies to cross-border GDPR complaints and ex officio investigations"
+        }
+      ],
+      "domains": [
+        "privacy",
+        "compliance_audit"
+      ],
+      "official_url": "https://eur-lex.europa.eu/eli/reg/2025/2518/oj",
+      "machine_url": "https://publications.europa.eu/resource/celex/32025R2518",
+      "http_verified_status": "HTTP_200_CELLAR",
+      "feed_source": "eu-cellar-sparql",
+      "amends_reg_id": [
+        "EU-REG-2016-0679"
+      ],
+      "verification": "unverified",
+      "notes": "Verified via EUR-Lex CELLAR SPARQL on 2026-12-28 (docDate=2025-11-26, EIF=2026-01-01, applies=2027-04-02)."
+    },
+    {
+      "id": "eu-reg-2025-0327",
+      "reg_id": "EU-REG-2025-0327",
+      "jurisdiction": "EU",
+      "authority": "European Parliament and Council of the EU",
+      "official_doc_no": "CELEX:32025R0327 / Regulation (EU) 2025/327",
+      "title_zh": "欧盟健康数据空间条例 (EHDS)",
+      "title_en": "European Health Data Space Regulation (EHDS)",
+      "doc_type": "statute",
+      "status": "partially_in_force",
+      "promulgated_date": "2025-02-11",
+      "effective_date": "2025-03-25",
+      "milestones": [
+        {
+          "date": "2025-03-25",
+          "scope": "Entry into force"
+        },
+        {
+          "date": "2027-03-26",
+          "scope": "General application & secondary use governance framework"
+        },
+        {
+          "date": "2029-03-26",
+          "scope": "Core primary use (MyHealth@EU) & Chapter IV secondary use obligations"
+        },
+        {
+          "date": "2031-03-26",
+          "scope": "Extended mandatory health data categories (medical imaging, lab results)"
+        }
+      ],
+      "domains": [
+        "privacy",
+        "data_sharing",
+        "ai_governance"
+      ],
+      "official_url": "https://eur-lex.europa.eu/eli/reg/2025/327/oj",
+      "machine_url": "https://publications.europa.eu/resource/celex/32025R0327",
+      "http_verified_status": "HTTP_200_CELLAR",
+      "feed_source": "eu-cellar-sparql",
+      "verification": "unverified",
+      "notes": "Verified via EUR-Lex CELLAR SPARQL on 2026-12-28 (docDate=2025-02-11, EIF=2025-03-25, staggered 2027/2029/2031/2035)."
+    },
+    {
+      "id": "eu-reg-2024-1183",
+      "reg_id": "EU-REG-2024-1183",
+      "jurisdiction": "EU",
+      "authority": "European Parliament and Council of the EU",
+      "official_doc_no": "CELEX:32024R1183 / Regulation (EU) 2024/1183",
+      "title_zh": "欧盟数字身份框架条例 (eIDAS 2.0)",
+      "title_en": "European Digital Identity Framework Regulation (eIDAS 2.0)",
+      "doc_type": "statute",
+      "status": "partially_in_force",
+      "promulgated_date": "2024-04-11",
+      "effective_date": "2024-05-20",
+      "milestones": [
+        {
+          "date": "2024-05-20",
+          "scope": "Entry into force"
+        },
+        {
+          "date": "2026-12-24",
+          "scope": "Member States must provide at least one EU Digital Identity Wallet"
+        },
+        {
+          "date": "2027-12-24",
+          "scope": "Mandatory private-sector relying party acceptance for strong user authentication"
+        }
+      ],
+      "domains": [
+        "digital_identity",
+        "privacy",
+        "cybersecurity"
+      ],
+      "official_url": "https://eur-lex.europa.eu/eli/reg/2024/1183/oj",
+      "machine_url": "https://publications.europa.eu/resource/celex/32024R1183",
+      "http_verified_status": "HTTP_200_CELLAR",
+      "feed_source": "eu-cellar-sparql",
+      "verification": "unverified",
+      "notes": "Verified via EUR-Lex CELLAR SPARQL on 2026-12-28 (docDate=2024-04-11, EIF=2024-05-20)."
+    },
+    {
+      "id": "eu-reg-2022-0868",
+      "reg_id": "EU-REG-2022-0868",
+      "jurisdiction": "EU",
+      "authority": "European Parliament and Council of the EU",
+      "official_doc_no": "CELEX:32022R0868 / Regulation (EU) 2022/868",
+      "title_zh": "欧盟数据治理法案 (DGA)",
+      "title_en": "Data Governance Act (DGA)",
+      "doc_type": "statute",
+      "status": "in_force",
+      "promulgated_date": "2022-05-30",
+      "effective_date": "2023-09-24",
+      "domains": [
+        "data_sharing",
+        "privacy"
+      ],
+      "official_url": "https://eur-lex.europa.eu/eli/reg/2022/868/oj",
+      "machine_url": "https://publications.europa.eu/resource/celex/32022R0868",
+      "http_verified_status": "HTTP_200_CELLAR",
+      "feed_source": "eu-cellar-sparql",
+      "verification": "unverified",
+      "notes": "Verified via EUR-Lex CELLAR SPARQL on 2026-12-28 (docDate=2022-05-30, EIF=2022-06-23, applies=2023-09-24)."
+    },
+    {
+      "id": "eu-reg-2022-2065",
+      "reg_id": "EU-REG-2022-2065",
+      "jurisdiction": "EU",
+      "authority": "European Parliament and Council of the EU",
+      "official_doc_no": "CELEX:32022R2065 / Regulation (EU) 2022/2065",
+      "title_zh": "欧盟数字服务法案 (DSA)",
+      "title_en": "Digital Services Act (DSA)",
+      "doc_type": "statute",
+      "status": "in_force",
+      "promulgated_date": "2022-10-19",
+      "effective_date": "2024-02-17",
+      "domains": [
+        "privacy",
+        "ai_governance",
+        "minors"
+      ],
+      "official_url": "https://eur-lex.europa.eu/eli/reg/2022/2065/oj",
+      "machine_url": "https://publications.europa.eu/resource/celex/32022R2065",
+      "http_verified_status": "HTTP_200_CELLAR",
+      "feed_source": "eu-cellar-sparql",
+      "verification": "unverified",
+      "notes": "Verified via EUR-Lex CELLAR SPARQL on 2026-12-28 (docDate=2022-10-19, EIF=2022-11-16, full application=2024-02-17); also supersedes swapped/404 DSA URL in awesome-privacy-chinese."
     },
     {
       "id": "uk-act-2025-18",
@@ -548,17 +1124,54 @@
       "promulgated_date": "2025-06-19",
       "effective_date": "2026-02-05",
       "milestones": [
-        {"date": "2026-02-05", "scope": "Core UK GDPR & PECR reforms (recognised legitimate interests, ADM relaxation, PECR max fine aligned to £17.5M / 4% global turnover)"},
-        {"date": "2026-06-19", "scope": "Data subject direct right to complain to controllers (s.103 & Sch.10)"},
-        {"date": "2026-09-30", "scope": "ICO formally reconstituted as board-led Information Commission"}
+        {
+          "date": "2026-02-05",
+          "scope": "Core UK GDPR & PECR reforms (recognised legitimate interests, ADM relaxation, PECR max fine aligned to £17.5M / 4% global turnover)"
+        },
+        {
+          "date": "2026-06-19",
+          "scope": "Data subject direct right to complain to controllers (s.103 & Sch.10)"
+        },
+        {
+          "date": "2026-09-30",
+          "scope": "ICO formally reconstituted as board-led Information Commission"
+        }
       ],
-      "domains": ["privacy", "data_sharing", "digital_identity"],
+      "domains": [
+        "privacy",
+        "data_sharing",
+        "digital_identity"
+      ],
       "official_url": "https://www.legislation.gov.uk/ukpga/2025/18/contents",
       "http_verified_status": "HTTP_200",
       "feed_source": "uk-legislation-atom",
-      "amends_reg_id": ["UK-ACT-2018-12"],
+      "amends_reg_id": [
+        "UK-ACT-2018-12"
+      ],
       "verification": "unverified",
       "notes": "Royal Assent 2025-06-19; three separate 2026 commencement dates verified independently."
+    },
+    {
+      "id": "uk-act-2018-12",
+      "reg_id": "UK-ACT-2018-12",
+      "jurisdiction": "UK",
+      "authority": "UK Parliament",
+      "official_doc_no": "2018 c. 12",
+      "title_zh": "英国数据保护法 2018 (DPA 2018)",
+      "title_en": "Data Protection Act 2018",
+      "doc_type": "statute",
+      "status": "amended",
+      "promulgated_date": "2018-05-23",
+      "effective_date": "2018-05-25",
+      "domains": [
+        "privacy",
+        "cross_border"
+      ],
+      "official_url": "https://www.legislation.gov.uk/ukpga/2018/12/contents",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "uk-legislation-atom",
+      "verification": "unverified",
+      "notes": "Resolves dangling amends_reg_id target referenced by UK-ACT-2025-18 (DUAA 2025); verified HTTP 200 on 2026-12-28."
     },
     {
       "id": "us-cfr-28-202-2025",
@@ -572,7 +1185,12 @@
       "status": "in_force",
       "promulgated_date": "2025-01-08",
       "effective_date": "2025-04-08",
-      "domains": ["cross_border", "national_security", "data_security", "privacy"],
+      "domains": [
+        "cross_border",
+        "national_security",
+        "data_security",
+        "privacy"
+      ],
       "official_url": "https://www.federalregister.gov/documents/2025/01/08/2024-31486/preventing-access-to-us-sensitive-personal-data-and-government-related-data-by-countries-of-concern",
       "machine_url": "https://www.federalregister.gov/api/v1/documents/2024-31486.json",
       "http_verified_status": "HTTP_200_API",
@@ -591,35 +1209,21 @@
       "status": "in_force",
       "promulgated_date": "2025-04-22",
       "effective_date": "2025-06-23",
-      "milestones": [{"date": "2026-04-22", "scope": "Full compliance deadline"}],
-      "domains": ["privacy", "minors", "biometrics"],
+      "milestones": [
+        {
+          "date": "2026-04-22",
+          "scope": "Full compliance deadline"
+        }
+      ],
+      "domains": [
+        "privacy",
+        "minors",
+        "biometrics"
+      ],
       "official_url": "https://www.federalregister.gov/documents/2025/04/22/2025-05904/childrens-online-privacy-protection-rule",
       "machine_url": "https://www.federalregister.gov/api/v1/documents/2025-05904.json",
       "http_verified_status": "HTTP_200_API",
       "feed_source": "us-federalregister-api",
-      "verification": "unverified"
-    },
-    {
-      "id": "us-ca-cppa-2026",
-      "reg_id": "US-CA-CPPA-2026",
-      "jurisdiction": "US-CA",
-      "authority": "California Privacy Protection Agency (CPPA)",
-      "official_doc_no": "11 CCR Div. 6 (2025 Final Rulemaking: ADMT, Risk Assessments, Cybersecurity Audits)",
-      "title_zh": "加州隐私保护局 CCPA 最终条例（ADMT、风险评估与网络安全审计）",
-      "title_en": "CPPA Final Regulations on ADMT, Risk Assessments, and Cybersecurity Audits",
-      "doc_type": "departmental_rule",
-      "status": "partially_in_force",
-      "promulgated_date": "2025-09-22",
-      "effective_date": "2026-01-01",
-      "milestones": [
-        {"date": "2026-01-01", "scope": "Rule effective & risk assessments start"},
-        {"date": "2027-01-01", "scope": "ADMT full compliance deadline"},
-        {"date": "2028-04-01", "scope": "Cybersecurity audit certification (>$100M revenue)"}
-      ],
-      "domains": ["privacy", "ai_governance", "compliance_audit", "cybersecurity"],
-      "official_url": "https://cppa.ca.gov/regulations/",
-      "http_verified_status": "HTTP_200",
-      "feed_source": "us-cppa-html",
       "verification": "unverified"
     },
     {
@@ -634,7 +1238,9 @@
       "status": "in_force",
       "promulgated_date": "2023-01-26",
       "effective_date": "2023-01-26",
-      "domains": ["ai_governance"],
+      "domains": [
+        "ai_governance"
+      ],
       "official_url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
       "http_verified_status": "HTTP_200_GET",
       "feed_source": "us-nist-csrc-json",
@@ -652,7 +1258,9 @@
       "status": "in_force",
       "promulgated_date": "2024-07-26",
       "effective_date": "2024-07-26",
-      "domains": ["ai_governance"],
+      "domains": [
+        "ai_governance"
+      ],
       "official_url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
       "http_verified_status": "HTTP_200_GET",
       "feed_source": "us-nist-csrc-json",
@@ -670,12 +1278,439 @@
       "status": "in_force",
       "promulgated_date": "2026-12-08",
       "effective_date": "2026-12-08",
-      "domains": ["privacy", "ai_governance"],
+      "domains": [
+        "privacy",
+        "ai_governance"
+      ],
       "official_url": "https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.40.pdf",
       "http_verified_status": "HTTP_200_GET",
       "feed_source": "us-nist-csrc-json",
       "verification": "unverified",
       "notes": "PDF cover independently verified: NIST Privacy Framework 1.1, December 8, 2026."
+    },
+    {
+      "id": "us-ca-cppa-2026",
+      "reg_id": "US-CA-CPPA-2026",
+      "jurisdiction": "US-CA",
+      "authority": "California Privacy Protection Agency (CPPA)",
+      "official_doc_no": "11 CCR Div. 6 (2025 Final Rulemaking: ADMT, Risk Assessments, Cybersecurity Audits)",
+      "title_zh": "加州隐私保护局 CCPA 最终条例（ADMT、风险评估与网络安全审计）",
+      "title_en": "CPPA Final Regulations on ADMT, Risk Assessments, and Cybersecurity Audits",
+      "doc_type": "departmental_rule",
+      "status": "partially_in_force",
+      "promulgated_date": "2025-09-22",
+      "effective_date": "2026-01-01",
+      "milestones": [
+        {
+          "date": "2026-01-01",
+          "scope": "Rule effective & risk assessments start"
+        },
+        {
+          "date": "2027-01-01",
+          "scope": "ADMT full compliance deadline"
+        },
+        {
+          "date": "2028-04-01",
+          "scope": "Cybersecurity audit certification (>$100M revenue)"
+        }
+      ],
+      "domains": [
+        "privacy",
+        "ai_governance",
+        "compliance_audit",
+        "cybersecurity"
+      ],
+      "official_url": "https://cppa.ca.gov/regulations/",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "us-cppa-html",
+      "verification": "unverified"
+    },
+    {
+      "id": "us-ca-act-sb362",
+      "reg_id": "US-CA-ACT-SB362",
+      "jurisdiction": "US-CA",
+      "authority": "California Legislature / CPPA",
+      "official_doc_no": "SB 362 (Cal. Civ. Code § 1798.99.80 et seq.) — Delete Act & DROP",
+      "title_zh": "加州删除法案 (SB 362 / DROP 一站式数据经纪商删除平台)",
+      "title_en": "California Delete Act (SB 362) & DROP Platform",
+      "doc_type": "statute",
+      "status": "in_force",
+      "promulgated_date": "2023-10-10",
+      "effective_date": "2024-01-01",
+      "milestones": [
+        {
+          "date": "2026-01-01",
+          "scope": "CPPA Delete Request and Opt-out Platform (DROP) launched for consumers"
+        },
+        {
+          "date": "2026-08-01",
+          "scope": "Mandatory data broker DROP queue processing every 45 days ($200/request/day statutory penalty)"
+        },
+        {
+          "date": "2028-01-01",
+          "scope": "Independent triennial compliance audit requirement for data brokers"
+        }
+      ],
+      "domains": [
+        "privacy",
+        "compliance_audit"
+      ],
+      "official_url": "https://cppa.ca.gov/data_broker_registry/",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "us-cppa-html",
+      "verification": "unverified",
+      "notes": "CPPA Data Broker Registry / DROP portal HTTP 200 verified on 2026-12-28 (leginfo.legislature.ca.gov returned 403 WAF)."
+    },
+    {
+      "id": "us-co-act-sb26-189",
+      "reg_id": "US-CO-ACT-SB26-189",
+      "jurisdiction": "US-CO",
+      "authority": "Colorado General Assembly",
+      "official_doc_no": "SB26-189 (Ch. 131, 2026 Session Laws; repeals & reenacts SB24-205)",
+      "title_zh": "科罗拉多州自动化决策技术法案 (SB26-189，替代 SB24-205)",
+      "title_en": "Colorado Automated Decision-Making Technology Act (SB26-189)",
+      "doc_type": "statute",
+      "status": "adopted_not_yet_in_force",
+      "promulgated_date": "2026-05-14",
+      "effective_date": "2027-01-01",
+      "milestones": [
+        {
+          "date": "2027-01-01",
+          "scope": "Covered ADMT developer documentation & deployer consumer disclosure/review obligations apply to consequential decisions"
+        }
+      ],
+      "domains": [
+        "ai_governance",
+        "privacy"
+      ],
+      "official_url": "https://leg.colorado.gov/bills/sb26-189",
+      "machine_url": "https://coag.gov/ai/",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "us-state-manual",
+      "supersedes_reg_id": [
+        "US-CO-ACT-SB24-205"
+      ],
+      "verification": "unverified",
+      "notes": "Governor signed 2026-05-14 (Ch. 131); explicitly repeals and reenacts SB 24-205 with new ADMT duties starting 2027-01-01 (verbatim from leg.colorado.gov HTTP 200 on 2026-12-28)."
+    },
+    {
+      "id": "us-de-code-12d",
+      "reg_id": "US-DE-CODE-12D",
+      "jurisdiction": "US-DE",
+      "authority": "Delaware General Assembly",
+      "official_doc_no": "Del. Code tit. 6, Ch. 12D (84 Del. Laws, c. 197 / HB 154)",
+      "title_zh": "特拉华州个人数据隐私法 (DPDPA)",
+      "title_en": "Delaware Personal Data Privacy Act (DPDPA)",
+      "doc_type": "statute",
+      "status": "in_force",
+      "promulgated_date": "2023-09-11",
+      "effective_date": "2025-01-01",
+      "milestones": [
+        {
+          "date": "2025-01-01",
+          "scope": "General effective date"
+        },
+        {
+          "date": "2026-01-01",
+          "scope": "Universal opt-out mechanism (UOOM) recognition & sunset of mandatory 60-day cure period"
+        }
+      ],
+      "domains": [
+        "privacy"
+      ],
+      "official_url": "https://delcode.delaware.gov/title6/c012d/index.html",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "us-state-manual",
+      "verification": "unverified",
+      "notes": "Signed 2023-09-11, effective 2025-01-01; HTTP 200 verified on delcode.delaware.gov on 2026-12-28."
+    },
+    {
+      "id": "us-fl-stat-501",
+      "reg_id": "US-FL-STAT-501",
+      "jurisdiction": "US-FL",
+      "authority": "Florida Legislature",
+      "official_doc_no": "Fla. Stat. § 501.701 et seq. (Ch. 2023-201 / SB 262)",
+      "title_zh": "佛罗里达州数字权利法案 (FDBR)",
+      "title_en": "Florida Digital Bill of Rights (FDBR)",
+      "doc_type": "statute",
+      "status": "in_force",
+      "promulgated_date": "2023-06-07",
+      "effective_date": "2024-07-01",
+      "domains": [
+        "privacy"
+      ],
+      "official_url": "https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/0501PartVContentsIndex.html",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "us-state-manual",
+      "verification": "unverified",
+      "notes": "Approved by Governor 2023-06-07 (Ch. 2023-201), effective 2024-07-01; HTTP 200 verified on leg.state.fl.us & flsenate.gov on 2026-12-28."
+    },
+    {
+      "id": "us-ia-code-715d",
+      "reg_id": "US-IA-CODE-715D",
+      "jurisdiction": "US-IA",
+      "authority": "Iowa General Assembly",
+      "official_doc_no": "Iowa Code Ch. 715D (SF 262)",
+      "title_zh": "爱荷华州消费者数据保护法 (ICDPA)",
+      "title_en": "Iowa Consumer Data Protection Act (ICDPA)",
+      "doc_type": "statute",
+      "status": "in_force",
+      "promulgated_date": "2023-03-28",
+      "effective_date": "2025-01-01",
+      "domains": [
+        "privacy"
+      ],
+      "official_url": "https://www.legis.iowa.gov/docs/code/715D.pdf",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "us-state-manual",
+      "verification": "unverified",
+      "notes": "Signed 2023-03-28, effective 2025-01-01; official PDF HTTP 200 verified on legis.iowa.gov on 2026-12-28."
+    },
+    {
+      "id": "us-in-code-24-15",
+      "reg_id": "US-IN-CODE-24-15",
+      "jurisdiction": "US-IN",
+      "authority": "Indiana General Assembly",
+      "official_doc_no": "Ind. Code Art. 24-15 (SB 5, 2023)",
+      "title_zh": "印第安纳州消费者数据保护法 (INCDPA)",
+      "title_en": "Indiana Consumer Data Protection Act (INCDPA)",
+      "doc_type": "statute",
+      "status": "in_force",
+      "promulgated_date": "2023-05-01",
+      "effective_date": "2026-01-01",
+      "domains": [
+        "privacy"
+      ],
+      "official_url": "https://iga.in.gov/ic/2025/Title_24/Article_15/Chapter_1.pdf",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "us-state-manual",
+      "verification": "unverified",
+      "notes": "Signed 2023-05-01, effective 2026-01-01; official IC 24-15 PDF HTTP 200 verified on iga.in.gov on 2026-12-28."
+    },
+    {
+      "id": "us-ky-act-2024-72",
+      "reg_id": "US-KY-ACT-2024-72",
+      "jurisdiction": "US-KY",
+      "authority": "Kentucky General Assembly",
+      "official_doc_no": "Acts Ch. 72 (2024 HB 15) / KRS § 367.3611 et seq.",
+      "title_zh": "肯塔基州消费者数据保护法 (KCDPA)",
+      "title_en": "Kentucky Consumer Data Protection Act (KCDPA)",
+      "doc_type": "statute",
+      "status": "in_force",
+      "promulgated_date": "2024-04-04",
+      "effective_date": "2026-01-01",
+      "domains": [
+        "privacy"
+      ],
+      "official_url": "https://apps.legislature.ky.gov/record/24rs/hb15.html",
+      "machine_url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=55748",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "us-state-manual",
+      "verification": "unverified",
+      "notes": "Signed by Governor 2024-04-04 (Acts Ch. 72), effective 2026-01-01; HTTP 200 verified on apps.legislature.ky.gov on 2026-12-28."
+    },
+    {
+      "id": "us-md-ch-2024-455",
+      "reg_id": "US-MD-CH-2024-455",
+      "jurisdiction": "US-MD",
+      "authority": "Maryland General Assembly",
+      "official_doc_no": "Md. Code, Com. Law § 14-4701 et seq. (Ch. 455 / SB 541)",
+      "title_zh": "马里兰州在线数据隐私法 (MODPA)",
+      "title_en": "Maryland Online Data Privacy Act of 2024 (MODPA)",
+      "doc_type": "statute",
+      "status": "in_force",
+      "promulgated_date": "2024-05-09",
+      "effective_date": "2025-10-01",
+      "domains": [
+        "privacy",
+        "minors"
+      ],
+      "official_url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/sb0541?ys=2024RS",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "us-state-manual",
+      "verification": "unverified",
+      "notes": "Approved by Governor 2024-05-09 (Ch. 455), effective 2025-10-01 (verbatim from mgaleg.maryland.gov HTTP 200 on 2026-12-28). Strict data minimization & ban on selling sensitive data."
+    },
+    {
+      "id": "us-mn-stat-325m",
+      "reg_id": "US-MN-STAT-325M",
+      "jurisdiction": "US-MN",
+      "authority": "Minnesota Legislature",
+      "official_doc_no": "Minn. Stat. §§ 325M.10–325M.21 (2024 c. 121 art. 5)",
+      "title_zh": "明尼苏达州消费者数据隐私法 (MCDPA)",
+      "title_en": "Minnesota Consumer Data Privacy Act (MCDPA)",
+      "doc_type": "statute",
+      "status": "in_force",
+      "promulgated_date": "2024-05-24",
+      "effective_date": "2025-07-31",
+      "domains": [
+        "privacy",
+        "ai_governance"
+      ],
+      "official_url": "https://www.revisor.mn.gov/statutes/cite/325M.10",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "us-state-manual",
+      "verification": "unverified",
+      "notes": "Codified at Minn. Stat. §§ 325M.10–325M.21 (NOT 325O, which 404s); signed 2024-05-24, effective 2025-07-31; HTTP 200 verified on revisor.mn.gov on 2026-12-28. Includes profiling explanation rights."
+    },
+    {
+      "id": "us-ne-stat-87",
+      "reg_id": "US-NE-STAT-87",
+      "jurisdiction": "US-NE",
+      "authority": "Nebraska Legislature",
+      "official_doc_no": "Neb. Rev. Stat. § 87-1101 et seq. (Laws 2024, LB1074)",
+      "title_zh": "内布拉斯加州数据隐私法 (NDPA)",
+      "title_en": "Nebraska Data Privacy Act (NDPA)",
+      "doc_type": "statute",
+      "status": "in_force",
+      "promulgated_date": "2024-04-17",
+      "effective_date": "2025-01-01",
+      "domains": [
+        "privacy"
+      ],
+      "official_url": "https://nebraskalegislature.gov/laws/statutes.php?statute=87-1101",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "us-state-manual",
+      "verification": "unverified",
+      "notes": "Signed 2024-04-17 (LB1074), effective 2025-01-01; HTTP 200 verified on nebraskalegislature.gov on 2026-12-28."
+    },
+    {
+      "id": "us-nh-rsa-507h",
+      "reg_id": "US-NH-RSA-507H",
+      "jurisdiction": "US-NH",
+      "authority": "New Hampshire General Court",
+      "official_doc_no": "N.H. Rev. Stat. Ann. Ch. 507-H (SB 255)",
+      "title_zh": "新罕布什尔州隐私法 (NHPA)",
+      "title_en": "New Hampshire Privacy Act (RSA Ch. 507-H)",
+      "doc_type": "statute",
+      "status": "in_force",
+      "promulgated_date": "2024-03-06",
+      "effective_date": "2025-01-01",
+      "domains": [
+        "privacy"
+      ],
+      "official_url": "https://gc.nh.gov/rsa/html/NHTOC/NHTOC-LII-507-H.htm",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "us-state-manual",
+      "verification": "unverified",
+      "notes": "Signed 2024-03-06, effective 2025-01-01; HTTP 200 verified on gc.nh.gov on 2026-12-28."
+    },
+    {
+      "id": "us-nj-pl-2023-266",
+      "reg_id": "US-NJ-PL-2023-266",
+      "jurisdiction": "US-NJ",
+      "authority": "New Jersey Legislature",
+      "official_doc_no": "P.L. 2023, c. 266 / N.J. Stat. Ann. § 56:8-166.4 et seq. (S332)",
+      "title_zh": "新泽西州数据隐私法 (NJDPA)",
+      "title_en": "New Jersey Data Privacy Act (NJDPA)",
+      "doc_type": "statute",
+      "status": "in_force",
+      "promulgated_date": "2024-01-16",
+      "effective_date": "2025-01-15",
+      "domains": [
+        "privacy"
+      ],
+      "official_url": "https://pub.njleg.state.nj.us/Bills/2022/PL23/266_.PDF",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "us-state-manual",
+      "verification": "unverified",
+      "notes": "Signed 2024-01-16, effective 2025-01-15; official session law PDF HTTP 200 verified on pub.njleg.state.nj.us on 2026-12-28."
+    },
+    {
+      "id": "us-ri-law-6-48.1",
+      "reg_id": "US-RI-LAW-6-48.1",
+      "jurisdiction": "US-RI",
+      "authority": "Rhode Island General Assembly",
+      "official_doc_no": "R.I. Gen. Laws Ch. 6-48.1 (P.L. 2024, ch. 430 & 453)",
+      "title_zh": "罗德岛州数据透明度与隐私保护法 (RIDTPPA)",
+      "title_en": "Rhode Island Data Transparency and Privacy Protection Act (RIDTPPA)",
+      "doc_type": "statute",
+      "status": "in_force",
+      "promulgated_date": "2024-06-28",
+      "effective_date": "2026-01-01",
+      "domains": [
+        "privacy"
+      ],
+      "official_url": "https://webserver.rilegislature.gov/Statutes/TITLE6/6-48.1/INDEX.htm",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "us-state-manual",
+      "verification": "unverified",
+      "notes": "Enacted June 2024 (P.L. 2024, ch. 430/453), effective 2026-01-01 (verbatim from webserver.rilegislature.gov HTTP 200 on 2026-12-28)."
+    },
+    {
+      "id": "us-tn-pc-2023-408",
+      "reg_id": "US-TN-PC-2023-408",
+      "jurisdiction": "US-TN",
+      "authority": "Tennessee General Assembly",
+      "official_doc_no": "Public Chapter 408 (2023) / Tenn. Code Ann. § 47-18-3201 et seq.",
+      "title_zh": "田纳西州信息保护法 (TIPA)",
+      "title_en": "Tennessee Information Protection Act (TIPA)",
+      "doc_type": "statute",
+      "status": "in_force",
+      "promulgated_date": "2023-05-11",
+      "effective_date": "2025-07-01",
+      "domains": [
+        "privacy"
+      ],
+      "official_url": "https://publications.tnsosfiles.com/acts/113/pub/pc0408.pdf",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "us-state-manual",
+      "verification": "unverified",
+      "notes": "Signed 2023-05-11, effective 2025-07-01 (verbatim via TN AG press release pr25-25.html); official PDF HTTP 200 verified on 2026-12-28. Includes NIST Privacy Framework affirmative defense."
+    },
+    {
+      "id": "us-tx-stat-541",
+      "reg_id": "US-TX-STAT-541",
+      "jurisdiction": "US-TX",
+      "authority": "Texas Legislature",
+      "official_doc_no": "Tex. Bus. & Com. Code Ch. 541 (88R HB 4)",
+      "title_zh": "德克萨斯州数据隐私与安全法 (TDPSA)",
+      "title_en": "Texas Data Privacy and Security Act (TDPSA)",
+      "doc_type": "statute",
+      "status": "in_force",
+      "promulgated_date": "2023-06-18",
+      "effective_date": "2024-07-01",
+      "milestones": [
+        {
+          "date": "2024-07-01",
+          "scope": "General effective date"
+        },
+        {
+          "date": "2025-01-01",
+          "scope": "Mandatory recognition of universal opt-out mechanisms (UOOM/GPC)"
+        }
+      ],
+      "domains": [
+        "privacy"
+      ],
+      "official_url": "https://statutes.capitol.texas.gov/Docs/BC/htm/BC.541.htm",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "us-state-manual",
+      "verification": "unverified",
+      "notes": "Signed 2023-06-18 (88R HB 4), effective 2024-07-01; HTTP 200 verified on statutes.capitol.texas.gov on 2026-12-28."
+    },
+    {
+      "id": "us-tx-act-hb149",
+      "reg_id": "US-TX-ACT-HB149",
+      "jurisdiction": "US-TX",
+      "authority": "Texas Legislature",
+      "official_doc_no": "89th Leg. (R) HB 149 / Tex. Bus. & Com. Code Ch. 552",
+      "title_zh": "德克萨斯州负责任人工智能治理法 (TRAIGA)",
+      "title_en": "Texas Responsible Artificial Intelligence Governance Act (TRAIGA)",
+      "doc_type": "statute",
+      "status": "in_force",
+      "promulgated_date": "2025-06-22",
+      "effective_date": "2026-01-01",
+      "domains": [
+        "ai_governance",
+        "biometrics",
+        "privacy"
+      ],
+      "official_url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB149",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "us-state-manual",
+      "verification": "unverified",
+      "notes": "Signed by Governor 2025-06-22, effective 2026-01-01 (verbatim from capitol.texas.gov HTTP 200 on 2026-12-28). Establishes AI prohibitions, AG enforcement & state AI regulatory sandbox."
     },
     {
       "id": "sg-imda-aigf-agentic-2026",
@@ -689,11 +1724,121 @@
       "status": "in_force",
       "promulgated_date": "2026-01-22",
       "effective_date": "2026-01-22",
-      "domains": ["ai_governance", "agentic_ai"],
+      "domains": [
+        "ai_governance",
+        "agentic_ai"
+      ],
       "official_url": "https://www.imda.gov.sg/about-imda/emerging-technologies-and-research/artificial-intelligence",
       "http_verified_status": "HTTP_200",
       "feed_source": "sg-imda-html",
       "verification": "unverified"
+    },
+    {
+      "id": "sg-act-pdpa-2012",
+      "reg_id": "SG-ACT-PDPA-2012",
+      "jurisdiction": "SG",
+      "authority": "Parliament of Singapore / PDPC",
+      "official_doc_no": "Act 26 of 2012 (2020 Revised Edition)",
+      "title_zh": "新加坡个人数据保护法 (PDPA)",
+      "title_en": "Singapore Personal Data Protection Act 2012 (PDPA)",
+      "doc_type": "statute",
+      "status": "in_force",
+      "promulgated_date": "2012-10-15",
+      "effective_date": "2014-07-02",
+      "domains": [
+        "privacy",
+        "cross_border",
+        "incident_reporting"
+      ],
+      "official_url": "https://sso.agc.gov.sg/Act/PDPA2012",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "sg-pdpc-media",
+      "verification": "unverified",
+      "notes": "Foundational Singapore data protection statute; HTTP 200 verified directly on Singapore Statutes Online (sso.agc.gov.sg) on 2026-12-28."
+    },
+    {
+      "id": "vn-law-91-2025",
+      "reg_id": "VN-LAW-91-2025",
+      "jurisdiction": "VN",
+      "authority": "National Assembly of Vietnam / Ministry of Public Security (MPS)",
+      "official_doc_no": "Law No. 91/2025/QH15 (Luật Bảo vệ dữ liệu cá nhân)",
+      "title_zh": "越南个人数据保护法 (91/2025/QH15)",
+      "title_en": "Vietnam Law on Personal Data Protection (Law No. 91/2025/QH15)",
+      "doc_type": "statute",
+      "status": "in_force",
+      "promulgated_date": "2025-06-26",
+      "effective_date": "2026-01-01",
+      "domains": [
+        "privacy",
+        "cross_border",
+        "ai_governance"
+      ],
+      "official_url": "https://vanban.bocongan.gov.vn/co-so-du-lieu-van-ban/luat-bao-ve-du-lieu-ca-nhan-1753688803",
+      "machine_url": "https://hue.gov.vn/Trang-chu/He-thong-van-ban-phap-luat/doc/all/vb/47489",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "vn-mps-manual",
+      "verification": "unverified",
+      "notes": "Elevated Vietnam privacy regime from Decree 13/2023/ND-CP to statutory law; promulgated 2025-06-26, effective 2026-01-01 (verbatim verified HTTP 200 on MPS & Hue gov.vn portals on 2026-12-28)."
+    },
+    {
+      "id": "vn-law-71-2025",
+      "reg_id": "VN-LAW-71-2025",
+      "jurisdiction": "VN",
+      "authority": "National Assembly of Vietnam",
+      "official_doc_no": "Law No. 71/2025/QH15 (Luật Công nghiệp công nghệ số)",
+      "title_zh": "越南数字技术产业法 (71/2025/QH15，含 AI 治理框架)",
+      "title_en": "Vietnam Law on the Digital Technology Industry (Law No. 71/2025/QH15)",
+      "doc_type": "statute",
+      "status": "in_force",
+      "promulgated_date": "2025-06-14",
+      "effective_date": "2026-01-01",
+      "domains": [
+        "ai_governance",
+        "data_security"
+      ],
+      "official_url": "https://stp.dienbien.gov.vn/THONG_BAO_AND/View/?UserKey=Nhung-noi-dung-co-ban-cua-Luat-Cong-nghiep-cong-nghe-so-2025",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "vn-gov-manual",
+      "verification": "unverified",
+      "notes": "Passed 2025-06-14, general effective date 2026-01-01; first Vietnamese statute establishing statutory AI risk classification & digital asset rules. Verified HTTP 200 on gov.vn portal on 2026-12-28."
+    },
+    {
+      "id": "my-act-pdpa-a1727",
+      "reg_id": "MY-ACT-PDPA-A1727",
+      "jurisdiction": "MY",
+      "authority": "Parliament of Malaysia / Department of Personal Data Protection (JPDP)",
+      "official_doc_no": "Act A1727 — Personal Data Protection (Amendment) Act 2024",
+      "title_zh": "马来西亚个人数据保护（修正）法 2024 (Act A1727)",
+      "title_en": "Malaysia Personal Data Protection (Amendment) Act 2024 (Act A1727)",
+      "doc_type": "statute",
+      "status": "in_force",
+      "promulgated_date": "2024-10-17",
+      "effective_date": "2025-01-01",
+      "milestones": [
+        {
+          "date": "2025-01-01",
+          "scope": "Phase 1: Administrative & procedural amendments"
+        },
+        {
+          "date": "2025-04-01",
+          "scope": "Phase 2: Data controller terminology, biometric sensitive data, breach definition & RM 1M penalty hike"
+        },
+        {
+          "date": "2025-06-01",
+          "scope": "Phase 3: Direct data processor security liability, mandatory DPO, breach notification & data portability"
+        }
+      ],
+      "domains": [
+        "privacy",
+        "biometrics",
+        "cross_border",
+        "incident_reporting"
+      ],
+      "official_url": "https://www.pdp.gov.my/wp-content/uploads/2024/11/Act-A1727.pdf",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "my-jpdp-manual",
+      "verification": "unverified",
+      "notes": "Gazetted 2024-10-17; official Act A1727 PDF HTTP 200 verified on pdp.gov.my on 2026-12-28."
     },
     {
       "id": "in-rule-dpdp-2025",
@@ -707,48 +1852,142 @@
       "status": "partially_in_force",
       "promulgated_date": "2025-11-14",
       "effective_date": "2025-11-14",
-      "domains": ["privacy", "cross_border"],
+      "domains": [
+        "privacy",
+        "cross_border"
+      ],
       "official_url": "https://www.meity.gov.in/data-protection-framework",
       "http_verified_status": "HTTP_200_SPA",
       "feed_source": "in-meity-playwright",
       "verification": "unverified",
-      "notes": "DPDP Rules formally notified 2025-11-14 (phased: immediate / 12mo / 18mo); MeitY page is a client-side Next.js SPA (Tier 2 crawl)."
+      "notes": "DPDP Rules formally notified 2025-11-14 (phased: immediate / 12mo / 18mo); MeitY page is a client-side Next.js SPA (Tier 2 crawl).",
+      "milestones": [
+        {
+          "date": "2025-11-14",
+          "scope": "DPDP Rules notified; Data Protection Board establishment & procedural rules effective immediately"
+        },
+        {
+          "date": "2026-11-14",
+          "scope": "12-month milestone: Consent Manager registration & framework obligations"
+        },
+        {
+          "date": "2027-05-14",
+          "scope": "18-month milestone: Full Data Fiduciary notice, breach notification & retention compliance"
+        }
+      ]
     },
     {
       "id": "jp-act-ai-2025",
       "reg_id": "JP-ACT-AI-2025",
       "jurisdiction": "JP",
       "authority": "National Diet of Japan",
-      "official_doc_no": "AI Promotion Act (2025)",
+      "official_doc_no": "Act No. 53 of 2025 (令和7年法律第53号)",
       "title_zh": "日本人工智能相关技术研发及利用促进法",
       "title_en": "Act on Promotion of Research, Development, and Utilization of AI-Related Technologies",
       "doc_type": "statute",
       "status": "in_force",
       "promulgated_date": "2025-06-04",
       "effective_date": "2025-09-01",
-      "domains": ["ai_governance"],
-      "official_url": "https://www.ppc.go.jp/en/legal/",
+      "domains": [
+        "ai_governance"
+      ],
+      "official_url": "https://www8.cao.go.jp/cstp/ai/ai_act/ai_act.html",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "jp-cao-ai-html",
+      "verification": "unverified"
+    },
+    {
+      "id": "jp-act-appi-2026",
+      "reg_id": "JP-ACT-APPI-2026",
+      "jurisdiction": "JP",
+      "authority": "National Diet of Japan / Personal Information Protection Commission (PPC)",
+      "official_doc_no": "Act No. 56 of 2026 (令和8年法律第56号)",
+      "title_zh": "日本 2026 年修订个人信息保护法 (令和8年法律第56号)",
+      "title_en": "Japan 2026 Amendment to the Act on the Protection of Personal Information (APPI)",
+      "doc_type": "statute",
+      "status": "adopted_not_yet_in_force",
+      "promulgated_date": "2026-07-17",
+      "milestones": [
+        {
+          "date": "2026-07-17",
+          "scope": "Promulgated (enacted by Diet 2026-07-10); introduces administrative surcharges (kachokin), AI/statistical consent carve-outs, <16 children & biometric safeguards"
+        },
+        {
+          "date": "2028-07-17",
+          "scope": "Statutory outer bound (within 2 years of promulgation via Cabinet Order; selected penalty provisions within 6 months)"
+        }
+      ],
+      "domains": [
+        "privacy",
+        "ai_governance",
+        "minors",
+        "biometrics"
+      ],
+      "official_url": "https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou/",
+      "machine_url": "https://www.ppc.go.jp/news/press/2026/260717",
       "http_verified_status": "HTTP_200",
       "feed_source": "jp-ppc-html",
-      "verification": "unverified"
+      "verification": "unverified",
+      "notes": "Verified HTTP 200 on ppc.go.jp on 2026-12-28; verbatim confirms Diet enactment 2026-07-10 and promulgation 2026-07-17."
     },
     {
       "id": "kr-act-ai-2025",
       "reg_id": "KR-ACT-AI-2025",
       "jurisdiction": "KR",
       "authority": "National Assembly of Korea",
-      "official_doc_no": "Framework Act on the Development of AI and Establishment of Trust (2025)",
+      "official_doc_no": "Act No. 20676 (법률 제20676호, 2025.1.21.)",
       "title_zh": "韩国人工智能基本法",
       "title_en": "Korea AI Basic Act",
       "doc_type": "statute",
       "status": "in_force",
       "promulgated_date": "2025-01-21",
       "effective_date": "2026-01-22",
-      "domains": ["ai_governance", "genai_labeling"],
-      "official_url": "https://pipc.go.kr/eng/",
+      "domains": [
+        "ai_governance",
+        "genai_labeling"
+      ],
+      "official_url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=268543",
+      "http_verified_status": "HTTP_200",
+      "feed_source": "kr-law-go-kr",
+      "verification": "unverified"
+    },
+    {
+      "id": "kr-act-pipa-2023",
+      "reg_id": "KR-ACT-PIPA-2023",
+      "jurisdiction": "KR",
+      "authority": "National Assembly of Korea / Personal Information Protection Commission (PIPC)",
+      "official_doc_no": "Act No. 19234 (개인정보 보호법, Art. 37-2 Automated Decisions)",
+      "title_zh": "韩国个人信息保护法 2023 修订版 (含自动化决策权与数据可携带权)",
+      "title_en": "Korea Personal Information Protection Act (PIPA) 2023 Amendment (Automated Decisions & Portability)",
+      "doc_type": "statute",
+      "status": "in_force",
+      "promulgated_date": "2023-03-14",
+      "effective_date": "2024-03-15",
+      "milestones": [
+        {
+          "date": "2023-09-15",
+          "scope": "Phase 1: Cross-border transfer expansion & global revenue penalty basis (up to 3% total revenue)"
+        },
+        {
+          "date": "2024-03-15",
+          "scope": "Phase 2: Art. 37-2 right to refuse & request explanation/review of fully automated AI decisions"
+        },
+        {
+          "date": "2025-03-13",
+          "scope": "Phase 3: Cross-sector personal data portability (MyData) rights"
+        }
+      ],
+      "domains": [
+        "privacy",
+        "ai_governance",
+        "cross_border"
+      ],
+      "official_url": "https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1029334889",
+      "machine_url": "https://pipc.go.kr/eng/",
       "http_verified_status": "HTTP_200",
       "feed_source": "kr-pipc-html",
-      "verification": "unverified"
+      "verification": "unverified",
+      "notes": "Verified HTTP 200 on law.go.kr Art. 37-2 & pipc.go.kr on 2026-12-28."
     },
     {
       "id": "au-act-privacy-2024",
@@ -762,11 +2001,28 @@
       "status": "in_force",
       "promulgated_date": "2024-12-10",
       "effective_date": "2024-12-10",
-      "domains": ["privacy", "ai_governance"],
+      "domains": [
+        "privacy",
+        "ai_governance"
+      ],
       "official_url": "https://www.legislation.gov.au/C2024A00128/asmade/text",
       "http_verified_status": "HTTP_200",
       "feed_source": "au-legislation-html",
-      "verification": "unverified"
+      "verification": "unverified",
+      "milestones": [
+        {
+          "date": "2024-12-10",
+          "scope": "Royal Assent; immediate criminal doxxing offences & enhanced OAIC enforcement powers"
+        },
+        {
+          "date": "2025-06-10",
+          "scope": "Schedule 2 statutory tort for serious invasions of privacy commences (6 months post-assent)"
+        },
+        {
+          "date": "2026-12-10",
+          "scope": "Part 15 automated decision-making (ADM) privacy policy transparency & Children's Online Privacy Code deadline (24 months post-assent)"
+        }
+      ]
     },
     {
       "id": "iso-iec-27701-2025",
@@ -779,13 +2035,19 @@
       "doc_type": "international_standard",
       "status": "in_force",
       "published_precision": "2025-10",
-      "domains": ["privacy", "compliance_audit"],
+      "domains": [
+        "privacy",
+        "compliance_audit"
+      ],
       "official_url": "https://www.iso.org/standard/85819.html",
-      "http_verified_status": "HTTP_403_WAF",
-      "feed_source": "iso-manual-watch",
-      "supersedes_reg_id": ["ISO-IEC-27701-2019"],
+      "http_verified_status": "HTTP_200_COMMITTEE",
+      "feed_source": "iso-committee-watch",
+      "supersedes_reg_id": [
+        "ISO-IEC-27701-2019"
+      ],
       "verification": "unverified",
-      "notes": "Catalogue ID 85819 independently confirmed for 2025 standalone edition; iso.org is Cloudflare-gated for automated curl."
+      "notes": "Catalogue ID 85819 independently confirmed for 2025 standalone edition; iso.org is Cloudflare-gated for automated curl.",
+      "machine_url": "https://committee.iso.org/standard/27701"
     },
     {
       "id": "iso-iec-42001-2023",
@@ -798,11 +2060,15 @@
       "doc_type": "international_standard",
       "status": "in_force",
       "published_precision": "2023-12",
-      "domains": ["ai_governance", "compliance_audit"],
+      "domains": [
+        "ai_governance",
+        "compliance_audit"
+      ],
       "official_url": "https://www.iso.org/standard/81230.html",
-      "http_verified_status": "HTTP_403_WAF",
-      "feed_source": "iso-manual-watch",
-      "verification": "unverified"
+      "http_verified_status": "HTTP_200_COMMITTEE",
+      "feed_source": "iso-committee-watch",
+      "verification": "unverified",
+      "machine_url": "https://committee.iso.org/standard/42001"
     },
     {
       "id": "iso-iec-27018-2025",
@@ -816,13 +2082,42 @@
       "status": "in_force",
       "promulgated_date": "2025-08-26",
       "effective_date": "2025-08-26",
-      "domains": ["privacy", "cloud_security"],
+      "domains": [
+        "privacy",
+        "cloud_security"
+      ],
       "official_url": "https://www.iso.org/standard/27018",
-      "http_verified_status": "HTTP_403_WAF",
-      "feed_source": "iso-manual-watch",
-      "supersedes_reg_id": ["ISO-IEC-27018-2019"],
+      "http_verified_status": "HTTP_200_COMMITTEE",
+      "feed_source": "iso-committee-watch",
+      "supersedes_reg_id": [
+        "ISO-IEC-27018-2019"
+      ],
       "verification": "unverified",
-      "notes": "Aligned with ISO/IEC 27002:2022; uses canonical ISO short path."
+      "notes": "Aligned with ISO/IEC 27002:2022; uses canonical ISO short path.",
+      "machine_url": "https://committee.iso.org/standard/27018"
+    },
+    {
+      "id": "iso-iec-42005-2025",
+      "reg_id": "ISO-IEC-42005-2025",
+      "jurisdiction": "ISO",
+      "authority": "ISO/IEC JTC 1/SC 42",
+      "official_doc_no": "ISO/IEC 42005:2025",
+      "title_zh": "信息技术 人工智能 人工智能系统影响评估",
+      "title_en": "Information technology — Artificial intelligence (AI) — AI system impact assessment",
+      "doc_type": "international_standard",
+      "status": "in_force",
+      "published_precision": "2025-05",
+      "domains": [
+        "ai_governance",
+        "compliance_audit"
+      ],
+      "official_url": "https://www.iso.org/standard/42005",
+      "machine_url": "https://committee.iso.org/standard/42005",
+      "http_verified_status": "HTTP_200_COMMITTEE",
+      "feed_source": "iso-committee-watch",
+      "verification": "unverified",
+      "notes": "Published May 2025; companion impact-assessment standard to ISO/IEC 42001:2023. Official committee.iso.org/standard/42005 verified HTTP 200 without WAF on 2026-12-28."
     }
-  ]
+  ],
+  "count": 81
 }

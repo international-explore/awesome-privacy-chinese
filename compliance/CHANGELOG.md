@@ -2,6 +2,26 @@
 
 本库的数据(归档来源)由 `scripts/fetch_sources.py` 维护;本文件记录内容与结构性变更。
 
+## 2026-12-28(第四轮)— RegID 扩容至 81 条 + 开源库扩容至 103 个 + 32 源官方雷达
+
+### 修正：9 处实测核验勘误与归档升级
+- 修正 `JP-ACT-AI-2025`（日本内阁府 `cao.go.jp`，补 `Act No. 53 of 2025`）与 `KR-ACT-AI-2025`（韩国国家法令信息中心 `law.go.kr`，补 `Act No. 20676`）主源链接；
+- 补齐 `AU-ACT-PRIVACY-2024`（2025-06-10 / 2026-12-10）与 `IN-RULE-DPDP-2025`（2025-11-14 / 2026-11-14 / 2027-05-14）分阶段施行里程碑；
+- 为 `CN-STD-GB46864-2025` 补入 SAMR `openstd.samr.gov.cn` `newGbInfo` 精确 `machine_url`，为 `ISO-IEC-27701-2025` / `42001-2023` / `27018-2025` 补入无 Cloudflare WAF 阻拦的 `committee.iso.org/standard/<num>` `machine_url`；
+- 将 `scripts/sources.json` 中 `gbt-45654-2025-openstd` 从检索表单页升级为精确 `newGbInfo` 详情页并重新归档（消除 `validate.py` 标题偏离告警）。
+
+### 扩容：RegID 40 → 81 条，活跃开源库 62 → 103 个
+- `data/global_regid_catalog.json` 新增 **41 条**实测验证法规（`40 → 81`，引文校验 `162 → 168`）：
+  - **美国州级隐私与 AI 矩阵（16 条）**：补齐 13 部 2024–2026 已生效州综合隐私法（TX/FL/DE/IA/NE/NH/NJ/TN/MN/MD/IN/KY/RI）、德州 TRAIGA（HB 149）、加州 Delete Act（SB 362 / DROP）及科罗拉多 ADMT 法案（SB26-189，2027-01-01 生效）；
+  - **欧盟与英国（6 条）**：GDPR 跨境程序条例 `32025R2518`、健康数据空间 EHDS `32025R0327`、eIDAS 2.0 `32024R1183`、DGA、DSA、英国 DPA 2018（消解 `UK-ACT-2025-18` 悬空引用）；
+  - **亚太与 ISO（7 条）**：越南《个人数据保护法》91/2025/QH15 与《数字技术产业法》71/2025/QH15、日本 2026 修订 APPI（令和8年法律第56号）、韩国 PIPA 2023（Art. 37-2）、马来西亚 PDPA Act A1727、新加坡 PDPA、ISO/IEC 42005:2025；
+  - **中国强标/国标/TC260 与双表同步（12 条）**：GB 45438-2025、GB/T 45654-2025、GB/T 45577-2025、TC260 `20268A` / `202615A` / `119号(智能体安全征求意见稿)`，以及 6 部已在 `regulations.json` 归档核验的规章/指南。
+- `data/oss_libraries.json` 新增 **41 个**实测活跃仓库（`62 → 103`，零归档、零僵尸仓），重点补齐 SBOM/供应链合规（Syft、Dependency-Track、cdxgen、Cosign、GUAC、ORT）、OpenLineage 上游标准、PETs（Lattigo、MP-SPDZ、Diffprivlib、NVFlare、HEIR、Dstack）及 AI/Agent 红队与出口 DLP（ART、Giskard、Inspect AI、DeepTeam、agent-scan、skill-scanner、Pipelock、Fairlearn）。
+
+### 升级：多源雷达 18 → 32 个官方 Tier-1 源 & 学术引用元数据
+- `scripts/radar_crawl.py` 实装 14 个 HTTP 200 官方新源（`eu-ec-digital-rss`、`eu-edps-rss`、`eu-cellar-sparql`、`uk-legislation-uksi`、`us-nist-cyber-blog-rss`、`us-cisa-news-rss`、`us-federalregister-api-expanded`、`cn-cac-zcfg-fl`/`xzfg`、`sg-imda-press`、`jp-ppc-news`、`kr-pipc-bbs`、`ca-opc-news`、`iso-committee-watch`），彻底对齐 docstring 与实现；
+- 新增 `CITATION.cff` 及 README CI/许可徽章。
+
 ## 2026-12-27(第三轮)— 2025–2026 年底补全 + 跨法域 RegID 体系 + 开源库目录 + 每日法规雷达
 
 ### 新增：16 份一手官方归档（75 → 91 份，全部 SHA-256 校验通过）

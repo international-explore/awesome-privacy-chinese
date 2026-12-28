@@ -34,7 +34,7 @@ TIMEOUT = 30
 DELAY_SECONDS = 0.6
 MAX_PAGES = 12
 
-# Expanded CAC hubs: 数据专栏 (sjzl) + 政策法规 (bmgz/gfxwj) + 网信发布 (wxfb) + 网络安全 (wlaq).
+# Expanded CAC hubs: 数据专栏 (sjzl) + 政策法规 (fl/xzfg/bmgz/gfxwj) + 网信发布 (wxfb) + 网络安全 (wlaq).
 # Single-page hubs (bmgz, wxfb) stop automatically when index_2 returns 404 or empty.
 CAC_HUBS = {
     "CAC·数据专栏总入口": "https://www.cac.gov.cn/wxzw/sjzl/A093708index_1.htm",
@@ -45,6 +45,8 @@ CAC_HUBS = {
     "CAC·个人信息保护": "https://www.cac.gov.cn/wxzw/sjzl/grxxbh/A09370804index_1.htm",
     "CAC·数据出境负面清单": "https://www.cac.gov.cn/wxzw/sjzl/sjcjfmqd/A09370806index_1.htm",
     "CAC·数据专栏工作动态": "https://www.cac.gov.cn/wxzw/sjzl/gzdt/A09370807index_1.htm",
+    "CAC·法律": "https://www.cac.gov.cn/wxzw/zcfg/fl/A09370301index_1.htm",
+    "CAC·行政法规": "https://www.cac.gov.cn/wxzw/zcfg/xzfg/A09370302index_1.htm",
     "CAC·部门规章": "https://www.cac.gov.cn/wxzw/zcfg/bmgz/A09370303index_1.htm",
     "CAC·规范性文件": "https://www.cac.gov.cn/wxzw/zcfg/gfxwj/A09370305index_1.htm",
     "CAC·网信发布": "https://www.cac.gov.cn/wxzw/wxfb/A093702index_1.htm",

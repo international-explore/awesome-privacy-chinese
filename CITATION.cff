@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this directory, canonical RegID catalog, or curated open-source privacy library index in research or engineering work, please cite it using the metadata below."
+type: dataset
+title: "Awesome Privacy Chinese: Curated Global & China Privacy, Data Security, and AI Compliance Directory"
+version: "2026.12.28"
+date-released: "2026-12-28"
+license: CC0-1.0
+repository-code: "https://github.com/international-explore/awesome-privacy-chinese"
+url: "https://github.com/international-explore/awesome-privacy-chinese"
+authors:
+  - family-names: Cui
+    given-names: Huan
+    alias: cuihuan
+  - name: "International Explore Contributors"
+keywords:
+  - awesome-list
+  - data-privacy
+  - data-security
+  - china-data-compliance
+  - pipl
+  - gdpr
+  - pets
+  - ai-governance
+  - compliance-as-code
+abstract: >-
+  A curated Chinese and global engineering directory for data privacy, data
+  security, and AI compliance, mirroring the SHA-256-verifiable china-data-compliance
+  corpus (91 official primary archives, 168 verbatim script-verified quotes, 81
+  cross-jurisdiction canonical RegID v1.0 instruments, and 103 live-verified active
+  open-source privacy, PETs, AI-security, and SBOM libraries).

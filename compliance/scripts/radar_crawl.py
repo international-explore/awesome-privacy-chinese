@@ -8,12 +8,14 @@ Designed for daily unattended execution by ~/svc/privacy-reg-radar/ and manual C
     python3 scripts/radar_crawl.py --out /tmp/radar.json --include-oss
     python3 scripts/radar_crawl.py --milestones-only
 
-Collects verified Tier-1 official feeds across:
-  - CN: CAC (sjzl/bmgz/gfxwj/wxfb/wlaq), TC260 static lists, MIIT Hanweb JSON API
-  - EU: EDPB RSS (news + publications), CNIL RSS, EUR-Lex CELLAR SPARQL recent acts
-  - UK: legislation.gov.uk Atom feeds (filtered for data/privacy/AI/cyber)
-  - US: Federal Register API v1 (FTC/DOJ/NIST/CISA), NIST News RSS, NIST CSRC drafts JSON (utf-8-sig), CPPA HTML
-  - APAC/Global: SG IMDA press, JP PPC legal, KR PIPC notices
+Collects 32 verified Tier-1 official feeds across:
+  - CN (11): CAC (sjzl/zcfg-fl/zcfg-xzfg/bmgz/gfxwj/wxfb/wlaq), TC260 static lists (tzgg/sjzn/xwdt), MIIT Hanweb JSON API
+  - EU (6): EDPB RSS (news + publications), CNIL RSS, EC Digital Strategy RSS, EDPS News RSS, EUR-Lex CELLAR SPARQL recent acts
+  - UK (3): legislation.gov.uk Atom feeds (ukpga, uksi Statutory Instruments, new)
+  - US (7): Federal Register API v1 (FTC/DOJ/NIST + DHS/HHS/SEC/CFPB), NIST News RSS, NIST Cyber Insights Blog RSS,
+            NIST CSRC drafts JSON (utf-8-sig), CISA News RSS, California CPPA HTML
+  - APAC & Canada (4): SG IMDA press, JP PPC press notices, KR PIPC board notices, CA OPC news
+  - ISO (1): committee.iso.org standard edition watcher (ISO/IEC 27701, 42001, 27018, 42005 — no Cloudflare WAF)
   - Upcoming Regulatory Effective-Date Milestone Watchdog (next 90 days from global_regid_catalog.json)
 """
 
@@ -22,6 +24,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import hashlib
+import html as html_lib
 import json
 import re
 import subprocess
@@ -47,7 +50,8 @@ TIMEOUT = 25
 
 PRIVACY_AI_KW = re.compile(
     r"\b(privacy|personal data|data protection|data security|gdpr|ai act|artificial intelligence|"
-    r"cyber|biometric|children|coppa|cross[- ]border|security|encryption|digital identity|algorithm|model)\b",
+    r"cyber|biometric|children|coppa|cross[- ]border|security|encryption|digital identity|algorithm|"
+    r"model|sbom|hipaa|circia|agentic|deepfake|automated decision|data broker|breach|ransomware)\b",
     re.I,
 )
 DOC_ID_RE = re.compile(
@@ -57,6 +61,8 @@ DOC_ID_RE = re.compile(
     r"ISO/IEC\s*\d+(?::\d{4})?)",
     re.I,
 )
+
+ISO_COMMITTEE_TARGETS = ("27701", "42001", "27018", "42005")
 
 # Verified single-topic GitHub search queries (never use parenthesized topic OR syntax!)
 GITHUB_OSS_QUERIES = [
@@ -77,13 +83,18 @@ GITHUB_OSS_QUERIES = [
 ]
 
 
-def http_get(url: str, headers: dict[str, str] | None = None, decode_sig: bool = False) -> tuple[str | None, str | None]:
+def http_get(
+    url: str,
+    headers: dict[str, str] | None = None,
+    decode_sig: bool = False,
+    timeout: int = TIMEOUT,
+) -> tuple[str | None, str | None]:
     hdrs = {"User-Agent": USER_AGENT}
     if headers:
         hdrs.update(headers)
     try:
         req = urllib.request.Request(url, headers=hdrs)
-        with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
             raw = resp.read()
             enc = "utf-8-sig" if decode_sig else (resp.headers.get_content_charset() or "utf-8")
             return raw.decode(enc, errors="replace"), None
@@ -104,8 +115,9 @@ def make_item(
     published: str = "",
     summary: str = "",
 ) -> dict:
-    clean_title = " ".join((title or "").split()).strip()
+    clean_title = " ".join(html_lib.unescape(title or "").split()).strip()
     clean_url = (url or "").strip()
+    clean_summary = " ".join(html_lib.unescape(summary or "").split())[:280]
     fp = hashlib.sha256(f"{source_id}|{clean_url}".encode("utf-8")).hexdigest()[:16]
     return {
         "fingerprint": fp,
@@ -114,8 +126,8 @@ def make_item(
         "title": clean_title,
         "url": clean_url,
         "published": (published or "").strip()[:10],
-        "detected_identifiers": extract_doc_identifiers(f"{clean_title} {summary}"),
-        "summary": " ".join((summary or "").split())[:280],
+        "detected_identifiers": extract_doc_identifiers(f"{clean_title} {clean_summary}"),
+        "summary": clean_summary,
     }
 
 
@@ -164,9 +176,11 @@ def parse_rss_or_atom(xml_text: str, source_id: str, jurisdiction: str, keyword_
 def collect_cn() -> tuple[list[dict], list[dict]]:
     items: list[dict] = []
     health: list[dict] = []
-    # Targeted high-signal CAC hubs (fast daily check)
+    # Targeted high-signal CAC hubs (including statutory laws & administrative regulations)
     cac_daily = {
         "cn-cac-sjzl": cn_disc.CAC_HUBS["CAC·数据专栏总入口"],
+        "cn-cac-zcfg-fl": cn_disc.CAC_HUBS["CAC·法律"],
+        "cn-cac-zcfg-xzfg": cn_disc.CAC_HUBS["CAC·行政法规"],
         "cn-cac-bmgz": cn_disc.CAC_HUBS["CAC·部门规章"],
         "cn-cac-gfxwj": cn_disc.CAC_HUBS["CAC·规范性文件"],
         "cn-cac-wxfb": cn_disc.CAC_HUBS["CAC·网信发布"],
@@ -199,6 +213,262 @@ def collect_cn() -> tuple[list[dict], list[dict]]:
     return items, health
 
 
+def _collect_federal_register(source_id: str, agencies: list[str]) -> tuple[list[dict], dict]:
+    params = "&".join(f"conditions[agencies][]={urllib.parse.quote(a)}" for a in agencies)
+    url = f"https://www.federalregister.gov/api/v1/documents.json?per_page=20&order=newest&{params}"
+    raw, err = http_get(url, headers={"Accept": "application/json"})
+    if not raw:
+        return [], {"source_id": source_id, "ok": False, "count": 0, "error": err}
+    try:
+        data = json.loads(raw)
+        results = data.get("results") or []
+        matched = []
+        for r in results:
+            title = r.get("title") or ""
+            abstract = r.get("abstract") or ""
+            if not PRIVACY_AI_KW.search(f"{title} {abstract}"):
+                continue
+            doc_no = r.get("document_number") or ""
+            citation = r.get("citation") or ""
+            matched.append(
+                make_item(
+                    source_id=source_id,
+                    jurisdiction="US",
+                    title=f"{title} ({doc_no})" if doc_no else title,
+                    url=r.get("html_url") or "",
+                    published=r.get("publication_date") or "",
+                    summary=f"{citation} {abstract}".strip(),
+                )
+            )
+        return matched, {"source_id": source_id, "ok": len(results) > 0, "count": len(matched), "raw_total": len(results), "error": ""}
+    except ValueError as exc:
+        return [], {"source_id": source_id, "ok": False, "count": 0, "error": str(exc)}
+
+
+def _collect_eu_cellar_sparql() -> tuple[list[dict], dict]:
+    """Query EUR-Lex CELLAR SPARQL using indexed CELEX prefix + work_date_document subquery."""
+    today = dt.datetime.now(BEIJING).date()
+    since_date = (today - dt.timedelta(days=120)).isoformat()
+    years = sorted({today.year, (today - dt.timedelta(days=120)).year})
+    celex_conds = " || ".join(
+        f'STRSTARTS(?celex, "3{y}R") || STRSTARTS(?celex, "3{y}L")' for y in years
+    )
+    sparql = (
+        "PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>\n"
+        "PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>\n"
+        "SELECT ?celex ?date ?title WHERE {\n"
+        "  {\n"
+        "    SELECT DISTINCT ?work ?celex ?date WHERE {\n"
+        "      ?work cdm:resource_legal_id_celex ?celex .\n"
+        "      ?work cdm:work_date_document ?date .\n"
+        f'      FILTER(?date >= "{since_date}"^^xsd:date && ({celex_conds}))\n'
+        "    } ORDER BY DESC(?date) LIMIT 25\n"
+        "  }\n"
+        "  OPTIONAL {\n"
+        "    ?expr cdm:expression_belongs_to_work ?work .\n"
+        "    ?expr cdm:expression_uses_language <http://publications.europa.eu/resource/authority/language/ENG> .\n"
+        "    ?expr cdm:expression_title ?title .\n"
+        "  }\n"
+        "} ORDER BY DESC(?date)"
+    )
+    url = "https://publications.europa.eu/webapi/rdf/sparql?query=" + urllib.parse.quote(sparql)
+    raw, err = http_get(url, headers={"Accept": "application/sparql-results+json"}, timeout=35)
+    if not raw:
+        return [], {"source_id": "eu-cellar-sparql", "ok": False, "count": 0, "error": err}
+    try:
+        payload = json.loads(raw)
+        bindings = (payload.get("results") or {}).get("bindings") or []
+        matched: list[dict] = []
+        seen_celex: set[str] = set()
+        for row in bindings:
+            celex = (row.get("celex") or {}).get("value") or ""
+            if not celex or celex in seen_celex:
+                continue
+            seen_celex.add(celex)
+            title = (row.get("title") or {}).get("value") or f"CELEX:{celex}"
+            pub = (row.get("date") or {}).get("value") or ""
+            if not PRIVACY_AI_KW.search(title):
+                continue
+            matched.append(
+                make_item(
+                    source_id="eu-cellar-sparql",
+                    jurisdiction="EU",
+                    title=f"CELEX:{celex} — {title}",
+                    url=f"https://publications.europa.eu/resource/celex/{celex}",
+                    published=pub,
+                )
+            )
+        return matched, {
+            "source_id": "eu-cellar-sparql",
+            "ok": len(bindings) > 0,
+            "count": len(matched),
+            "raw_total": len(seen_celex),
+            "error": "" if bindings else "0 CELLAR bindings",
+        }
+    except ValueError as exc:
+        return [], {"source_id": "eu-cellar-sparql", "ok": False, "count": 0, "error": str(exc)}
+
+
+def _collect_sg_imda_press() -> tuple[list[dict], dict]:
+    url = "https://www.imda.gov.sg/resources/press-releases-factsheets-and-speeches"
+    html, err = http_get(url)
+    if not html:
+        return [], {"source_id": "sg-imda-press", "ok": False, "count": 0, "error": err}
+    raw_links: list[tuple[str, str]] = []
+    seen: set[str] = set()
+    # IMDA newsroom cards carry the article title in aria-label on the anchor link
+    tag_re = re.compile(
+        r"""<a\b([^>]*href=["'](/resources/press-releases-factsheets-and-speeches/[^"'#?]+)["'][^>]*)>(.*?)</a>""",
+        re.I | re.S,
+    )
+    aria_re = re.compile(r"""aria-label=["']([^"']+)["']""", re.I)
+    for m in tag_re.finditer(html):
+        attrs, href, inner = m.group(1), m.group(2), m.group(3)
+        full = urllib.parse.urljoin("https://www.imda.gov.sg", href)
+        if full in seen:
+            continue
+        seen.add(full)
+        am = aria_re.search(attrs)
+        title = am.group(1) if am else cn_disc.strip_tags(inner)
+        if not title:
+            title = href.rsplit("/", 1)[-1].replace("-", " ").title()
+        raw_links.append((full, title))
+    matched = [
+        make_item(source_id="sg-imda-press", jurisdiction="SG", title=title, url=full)
+        for full, title in raw_links
+        if PRIVACY_AI_KW.search(title)
+    ]
+    return matched[:15], {
+        "source_id": "sg-imda-press",
+        "ok": len(raw_links) > 0,
+        "count": len(matched),
+        "raw_total": len(raw_links),
+        "error": "" if raw_links else "0 IMDA press links extracted",
+    }
+
+
+def _collect_jp_ppc_news() -> tuple[list[dict], dict]:
+    # Year-agnostic press hub always lists the latest official PPC Japan press notices
+    url = "https://www.ppc.go.jp/news/press/"
+    html, err = http_get(url)
+    if not html:
+        return [], {"source_id": "jp-ppc-news", "ok": False, "count": 0, "error": err}
+    found: list[dict] = []
+    seen: set[str] = set()
+    for m in cn_disc.ANCHOR_RE.finditer(html):
+        href = m.group(1) or m.group(2) or m.group(3) or ""
+        if not re.search(r"/news/press/202\d/\d{6}", href):
+            continue
+        full = urllib.parse.urljoin("https://www.ppc.go.jp", href)
+        if full in seen:
+            continue
+        seen.add(full)
+        title = cn_disc.strip_tags(m.group(4))
+        if len(title) < 4:
+            continue
+        dm = re.search(r"/202\d/(\d{2})(\d{2})(\d{2})", href)
+        pub = f"20{dm.group(1)}-{dm.group(2)}-{dm.group(3)}" if dm else ""
+        found.append(make_item(source_id="jp-ppc-news", jurisdiction="JP", title=title, url=full, published=pub))
+    return found[:20], {
+        "source_id": "jp-ppc-news",
+        "ok": len(found) > 0,
+        "count": len(found),
+        "error": "" if found else "0 PPC press notices extracted",
+    }
+
+
+def _collect_kr_pipc_bbs() -> tuple[list[dict], dict]:
+    url = "https://pipc.go.kr/np/cop/bbs/selectBoardList.do?bbsId=BS074&mCode=C020010000"
+    html, err = http_get(url)
+    if not html:
+        return [], {"source_id": "kr-pipc-bbs", "ok": False, "count": 0, "error": err}
+    found: list[dict] = []
+    seen: set[str] = set()
+    for m in cn_disc.ANCHOR_RE.finditer(html):
+        href = m.group(1) or m.group(2) or m.group(3) or ""
+        if "nttId=" not in href:
+            continue
+        full = urllib.parse.urljoin("https://pipc.go.kr", html_lib.unescape(href))
+        if full in seen:
+            continue
+        seen.add(full)
+        title = re.sub(r"\s+N$", "", cn_disc.strip_tags(m.group(4))).strip()
+        if len(title) < 4:
+            continue
+        tail = html[m.end() : m.end() + 400]
+        dm = re.search(r"(202\d)[.-](\d{2})[.-](\d{2})", tail)
+        pub = f"{dm.group(1)}-{dm.group(2)}-{dm.group(3)}" if dm else ""
+        found.append(make_item(source_id="kr-pipc-bbs", jurisdiction="KR", title=title, url=full, published=pub))
+    return found[:15], {
+        "source_id": "kr-pipc-bbs",
+        "ok": len(found) > 0,
+        "count": len(found),
+        "error": "" if found else "0 PIPC notices extracted",
+    }
+
+
+def _collect_ca_opc_news() -> tuple[list[dict], dict]:
+    url = "https://www.priv.gc.ca/en/opc-news/news-and-announcements/"
+    html, err = http_get(url)
+    if not html:
+        return [], {"source_id": "ca-opc-news", "ok": False, "count": 0, "error": err}
+    found: list[dict] = []
+    seen: set[str] = set()
+    for m in cn_disc.ANCHOR_RE.finditer(html):
+        href = m.group(1) or m.group(2) or m.group(3) or ""
+        if not re.search(r"/en/opc-news/news-and-announcements/202\d/[^/]+/?$", href):
+            continue
+        full = urllib.parse.urljoin("https://www.priv.gc.ca", href)
+        if full in seen:
+            continue
+        seen.add(full)
+        title = cn_disc.strip_tags(m.group(4))
+        if len(title) < 8:
+            continue
+        dm = re.search(r"/20(\d{2})/[a-z-]+_(\d{2})(\d{2})(\d{2})/?$", href)
+        pub = f"20{dm.group(2)}-{dm.group(3)}-{dm.group(4)}" if dm else ""
+        found.append(make_item(source_id="ca-opc-news", jurisdiction="CA", title=title, url=full, published=pub))
+    return found[:15], {
+        "source_id": "ca-opc-news",
+        "ok": len(found) > 0,
+        "count": len(found),
+        "error": "" if found else "0 OPC news links extracted",
+    }
+
+
+def _collect_iso_committee_watch() -> tuple[list[dict], dict]:
+    """Monitor ISO privacy & AI standards via committee.iso.org (no Cloudflare 403 WAF)."""
+    found: list[dict] = []
+    errs: list[str] = []
+    today = dt.datetime.now(BEIJING).date().isoformat()
+    for num in ISO_COMMITTEE_TARGETS:
+        url = f"https://committee.iso.org/standard/{num}"
+        html, err = http_get(url)
+        if not html:
+            errs.append(f"{num}: {err}")
+            continue
+        tm = re.search(r"<title[^>]*>(.*?)</title>", html, re.I | re.S)
+        title = " ".join(html_lib.unescape(tm.group(1)).split()) if tm else f"ISO/IEC {num}"
+        found.append(
+            make_item(
+                source_id="iso-committee-watch",
+                jurisdiction="ISO",
+                title=title,
+                url=url,
+                published=today,
+                summary=f"Live edition check via committee.iso.org/standard/{num}",
+            )
+        )
+        time.sleep(0.2)
+    ok = len(found) == len(ISO_COMMITTEE_TARGETS)
+    return found, {
+        "source_id": "iso-committee-watch",
+        "ok": ok,
+        "count": len(found),
+        "error": "; ".join(errs) if errs else "",
+    }
+
+
 def collect_global() -> tuple[list[dict], list[dict]]:
     items: list[dict] = []
     health: list[dict] = []
@@ -207,9 +477,14 @@ def collect_global() -> tuple[list[dict], list[dict]]:
         ("eu-edpb-news", "EU", "https://www.edpb.europa.eu/feed/news_en", False),
         ("eu-edpb-pubs", "EU", "https://www.edpb.europa.eu/feed/publications_en", False),
         ("eu-cnil-en", "EU", "https://www.cnil.fr/en/rss.xml", False),
+        ("eu-ec-digital-rss", "EU", "https://digital-strategy.ec.europa.eu/en/rss.xml", False),
+        ("eu-edps-rss", "EU", "https://www.edps.europa.eu/feed/news_en", False),
         ("uk-legislation-ukpga", "UK", "https://www.legislation.gov.uk/ukpga/data.feed", True),
+        ("uk-legislation-uksi", "UK", "https://www.legislation.gov.uk/uksi/data.feed", True),
         ("uk-legislation-new", "UK", "https://www.legislation.gov.uk/new/data.feed", True),
         ("us-nist-news", "US", "https://www.nist.gov/news-events/news/rss.xml", True),
+        ("us-nist-cyber-blog-rss", "US", "https://www.nist.gov/blogs/cybersecurity-insights/rss.xml", True),
+        ("us-cisa-news-rss", "US", "https://www.cisa.gov/news.xml", True),
     ]
     for sid, jur, url, filt in rss_feeds:
         text, err = http_get(url)
@@ -226,43 +501,34 @@ def collect_global() -> tuple[list[dict], list[dict]]:
         health.append({"source_id": sid, "ok": xml_ok and (len(parsed) > 0 or filt), "count": len(parsed), "error": "" if xml_ok else "XML parse failed"})
         items.extend(parsed[:20])
 
-    # US Federal Register JSON API v1 (replaces WAF-gated ftc.gov)
-    fedreg_url = (
-        "https://www.federalregister.gov/api/v1/documents.json"
-        "?per_page=20&order=newest"
-        "&conditions[agencies][]=federal-trade-commission"
-        "&conditions[agencies][]=justice-department"
-        "&conditions[agencies][]=national-institute-of-standards-and-technology"
+    # EUR-Lex CELLAR SPARQL recent EU Regulations & Directives
+    cellar_items, cellar_health = _collect_eu_cellar_sparql()
+    health.append(cellar_health)
+    items.extend(cellar_items)
+
+    # US Federal Register JSON API v1 (core: FTC/DOJ/NIST + expanded: DHS/HHS/SEC/CFPB)
+    fr_core_items, fr_core_health = _collect_federal_register(
+        "us-federalregister-api",
+        [
+            "federal-trade-commission",
+            "justice-department",
+            "national-institute-of-standards-and-technology",
+        ],
     )
-    raw, err = http_get(fedreg_url, headers={"Accept": "application/json"})
-    if raw:
-        try:
-            data = json.loads(raw)
-            results = data.get("results") or []
-            matched = []
-            for r in results:
-                title = r.get("title") or ""
-                abstract = r.get("abstract") or ""
-                if not PRIVACY_AI_KW.search(f"{title} {abstract}"):
-                    continue
-                doc_no = r.get("document_number") or ""
-                citation = r.get("citation") or ""
-                matched.append(
-                    make_item(
-                        source_id="us-federalregister-api",
-                        jurisdiction="US",
-                        title=f"{title} ({doc_no})" if doc_no else title,
-                        url=r.get("html_url") or "",
-                        published=r.get("publication_date") or "",
-                        summary=f"{citation} {abstract}".strip(),
-                    )
-                )
-            health.append({"source_id": "us-federalregister-api", "ok": len(results) > 0, "count": len(matched), "raw_total": len(results), "error": ""})
-            items.extend(matched)
-        except ValueError as exc:
-            health.append({"source_id": "us-federalregister-api", "ok": False, "count": 0, "error": str(exc)})
-    else:
-        health.append({"source_id": "us-federalregister-api", "ok": False, "count": 0, "error": err})
+    health.append(fr_core_health)
+    items.extend(fr_core_items)
+
+    fr_exp_items, fr_exp_health = _collect_federal_register(
+        "us-federalregister-api-expanded",
+        [
+            "homeland-security-department",
+            "health-and-human-services-department",
+            "securities-and-exchange-commission",
+            "consumer-financial-protection-bureau",
+        ],
+    )
+    health.append(fr_exp_health)
+    items.extend(fr_exp_items)
 
     # NIST CSRC open-for-comment drafts JSON (UTF-8 BOM safe; shape: {"title", "entries": [...]})
     nist_drafts_url = "https://csrc.nist.gov/CSRC/media/feeds/pubs/drafts-open-for-comment.json"
@@ -320,6 +586,18 @@ def collect_global() -> tuple[list[dict], list[dict]]:
         items.extend(found_cppa[:15])
     else:
         health.append({"source_id": "us-cppa-html", "ok": False, "count": 0, "error": err})
+
+    # APAC, Canada & ISO committee watchers
+    for collector in (
+        _collect_sg_imda_press,
+        _collect_jp_ppc_news,
+        _collect_kr_pipc_bbs,
+        _collect_ca_opc_news,
+        _collect_iso_committee_watch,
+    ):
+        c_items, c_health = collector()
+        health.append(c_health)
+        items.extend(c_items)
 
     return items, health
 
