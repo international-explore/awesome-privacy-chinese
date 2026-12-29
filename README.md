@@ -658,6 +658,7 @@
 * 审计
     * [lynis](https://github.com/CISOfy/lynis) - 自动化安全审计工具，支持PCI，ISO等
     * [ICO AI审计工具包](./files/assets/ai-and-dp-risk-toolkit-v1_0.xlsx) - 英国ICO 人工智能和数据保护风险工具包
+    * [Coupang Purchase & VAT Receipt Reconciler](https://coupang.metamirror.club/?utm_source=github&utm_medium=directory&utm_campaign=awesome_privacy_chinese_20261229) - 本地优先、零云端上传的韩国 Coupang 采购凭证与 VAT 增值税对账审计浏览器扩展（[Chrome Web Store v1.3.2](https://chromewebstore.google.com/detail/ogakjogenpophdfifgppijpebigeoinb?utm_source=github&utm_medium=directory&utm_campaign=awesome_privacy_chinese_20261229) / [官方 Release 与脱敏沙盒样板包](https://github.com/ldc861117/coupang-reconciler-site/releases/tag/v1.3.2)），纯浏览器端完成 10% 进项税分离与 Excel 导出
 
 * 政策
     * [gihub policy](https://github.com/github/site-policy)  - github开源了所有的政策包
