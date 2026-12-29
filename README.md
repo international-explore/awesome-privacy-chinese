@@ -1,6 +1,6 @@
 # 国内隐私技术与数据合规交流 · Awesome Privacy Chinese [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re) [![License](https://img.shields.io/github/license/international-explore/awesome-privacy-chinese.svg?color=green)](https://github.com/international-explore/awesome-privacy-chinese/blob/main/LICENSE) ![](https://img.shields.io/github/last-commit/international-explore/awesome-privacy-chinese)
 
-> **English Overview**: Curated Chinese & global data privacy, data security, and AI compliance knowledge base — spanning a **SHA-256-verifiable primary law archive** (standalone repo: [`international-explore/china-data-compliance`](https://github.com/international-explore/china-data-compliance), mirrored in [`./compliance/`](./compliance/), 91 official archives & 168 verbatim script-verified quotes), a **cross-jurisdiction canonical Regulation Identifier (`RegID v1.0`) catalog (81 instruments)**, **103 live-verified active open-source privacy/PETs/AI-security/SBOM libraries**, a **32-source daily regulatory radar**, whitepapers, and engineering practices.
+> **English Overview**: Curated Chinese & global data privacy, data security, and AI compliance knowledge base — spanning a **SHA-256-verifiable primary law archive** (standalone repo: [`international-explore/china-data-compliance`](https://github.com/international-explore/china-data-compliance), mirrored in [`./compliance/`](./compliance/), 91 official archives & 168 verbatim script-verified quotes), a **cross-jurisdiction canonical Regulation Identifier (`RegID v1.0`) catalog (81 instruments)**, **105 live-verified active open-source privacy/PETs/AI-security/SBOM libraries**, a **32-source daily regulatory radar**, whitepapers, and engineering practices.
 
 > 旨在收集和分享隐私保护、数据安全与 AI 合规相关的一手法规、规范标识、活跃开源库、隐私计算技术、白皮书与落地实践（2026-12 更新）。
 
@@ -18,7 +18,7 @@
     * [🗞️ 历史新闻归档](./news/) - 隐私相关时事新闻按月归档
         * [2023年01月](./news/202301.md) · [02月](./news/202302.md) · [03月](./news/202303.md) · [04月](./news/202304.md) · [05月](./news/202305.md) · [06月](./news/202306.md) · [07月](./news/202307.md) · [08月](./news/202308.md) · [2022全年](./news/2022_ALL.md)
 * 技术工具与开源库
-    * [🧰 2026 开源隐私与数据安全工具库（103 个实测活跃）](#2026-开源隐私与数据安全工具库103-个实测活跃) - PII 脱敏、合规即代码、PETs、AI/LLM/Agent 安全护栏、数据血缘治理、机密扫描与 SBOM/合规 Schema
+    * [🧰 2026 开源隐私与数据安全工具库（105 个实测活跃）](#2026-开源隐私与数据安全工具库105-个实测活跃) - PII 脱敏、合规即代码、PETs、AI/LLM/Agent 安全护栏、数据血缘治理、机密扫描与 SBOM/合规 Schema
     * [🚀 隐私新技术](#隐私新技术) - 隐私相关的新技术，隐私计算、隐私检测等
     * [🔨 工具收集](#相关工具) - 隐私相关的一些工具
     * [📘 相关书籍](#书籍) - 隐私相关书籍推荐
@@ -472,9 +472,9 @@
     * [美团安全中心](https://security.meituan.com/)
 
 <!-- OSS_LIBS_START -->
-## 2026 开源隐私与数据安全工具库（103 个实测活跃）
+## 2026 开源隐私与数据安全工具库（105 个实测活跃）
 
-> 全部 **103** 个开源仓库均于 `2026-12-28` 经 GitHub API 实测核验（**零归档、零僵尸仓**，剔除 `protectai/llm-guard`、`ethyca/fides`、`bytedance/godlp` 等已归档/停更项目；机读清单见 [`compliance/data/oss_libraries.json`](./compliance/data/oss_libraries.json)，支持每日雷达自动发现增量新库）。
+> 全部 **105** 个开源仓库均于 `2026-12-29` 经 GitHub API 实测核验（**零归档、零僵尸仓**，剔除 `protectai/llm-guard`、`ethyca/fides`、`bytedance/godlp` 等已归档/停更项目；机读清单见 [`compliance/data/oss_libraries.json`](./compliance/data/oss_libraries.json)，支持每日雷达自动发现增量新库）。
 
 ### 1. PII 识别、脱敏、合成数据与保险库
 
@@ -533,6 +533,7 @@
 | [primihub/primihub](https://github.com/primihub/primihub) | C++ | Apache-2.0 | 1,413 | 2025-10-22 | 原语科技开源隐私计算平台 PrimiHub（C++/Apache-2.0），支持隐私求交（PSI）、匿踪查询（PIR）、MPC 与联邦学习。 |
 | [openfheorg/openfhe-development](https://github.com/openfheorg/openfhe-development) | C++ | BSD-2-Clause | 1,246 | 2026-12-26 | 社区联合维护的标准开源 C++ 全同态加密库（BSD-2-Clause），覆盖主流 FHE 与门限多方同态加密。 |
 | [data61/MP-SPDZ](https://github.com/data61/MP-SPDZ) | C++ | BSD-3-Clause (API: NOASSERTION) | 1,206 | 2026-12-23 | CSIRO Data61 开源旗舰多方安全计算框架（C++/BSD-3-Clause），内置 40+ 主流 MPC 协议与 Python 级 DSL。 |
+| [OpenMined/TenSEAL](https://github.com/OpenMined/TenSEAL) | C++ | Apache-2.0 | 1,049 | 2026-10-23 | OpenMined 开源张量同态加密计算库（C++/Python，基于 Microsoft SEAL），支持 CKKS/BFV 密文张量运算与隐私机器学习推理。 |
 | [NVIDIA/NVFlare](https://github.com/NVIDIA/NVFlare) | Python | Apache-2.0 | 1,034 | 2026-12-27 | NVIDIA 开源企业级联邦学习运行环境（Python/Apache-2.0），原生结合差分隐私与同态加密支撑医疗/金融多方协同训练。 |
 | [google/heir](https://github.com/google/heir) | MLIR | Apache-2.0 | 965 | 2026-12-28 | Google 开源基于 MLIR 的全同态加密编译器（Apache-2.0），自动将高级程序与计算图编译优化为 FHE 密文电路。 |
 | [IBM/differential-privacy-library](https://github.com/IBM/differential-privacy-library) | Python | MIT | 922 | 2026-12-21 | IBM 开源差分隐私机器学习库 Diffprivlib（Python/MIT），提供与 scikit-learn 兼容的差分隐私分类/聚类与统计工具。 |
@@ -591,6 +592,7 @@
 | [semgrep/semgrep](https://github.com/semgrep/semgrep) | C | LGPL-2.1 | 18,537 | 2026-12-25 | 轻量多语言静态分析引擎，广泛用于编写自定义 PII 防打印日志、污点追踪与 CI 防泄露门禁。 |
 | [openbao/openbao](https://github.com/openbao/openbao) | Go | MPL-2.0 | 9,856 | 2026-12-24 | Linux Foundation 托管 HashiCorp Vault 社区开源分支（MPL-2.0），提供企业级密钥管理与传输加密。 |
 | [Yelp/detect-secrets](https://github.com/Yelp/detect-secrets) | Python | Apache-2.0 | 4,703 | 2026-04-02 | Yelp 开源企业级密钥检测框架（Apache-2.0），通过基线审计在大型存量代码库中精准阻断新增泄露。 |
+| [notinferred/keypaste](https://github.com/notinferred/keypaste) | C# | AGPL-3.0 | 2,857 | 2026-12-29 | 基于 KeePass（KDBX）的开源本地密钥管理器（C#/AGPL-3.0），消除明文 .env 文件并对 AI Agent 获取凭据实施人工审批与规则管控。 |
 | [GitGuardian/ggshield](https://github.com/GitGuardian/ggshield) | Python | MIT | 2,041 | 2026-12-28 | GitGuardian 开源密钥防泄漏 CLI（Python/MIT），覆盖 500+ 凭证类型，支持 Git 提交、镜像与 IaC 扫描。 |
 | [mongodb/kingfisher](https://github.com/mongodb/kingfisher) | Rust | Apache-2.0 | 1,378 | 2026-12-22 | MongoDB 开源高性能 Rust 密钥扫描与实时验证引擎（Apache-2.0），支持爆炸半径映射与多语言嵌入。 |
 

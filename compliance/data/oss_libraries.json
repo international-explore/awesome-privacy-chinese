@@ -1,9 +1,9 @@
 {
-  "_comment": "Curated, live-verified open-source privacy, PII detection/redaction, PETs, data security, AI guardrail, SBOM/supply-chain, and compliance-as-code libraries. Verified via GitHub API on 2026-12-28 (zero archived, zero >24mo stale).",
+  "_comment": "Curated, live-verified open-source privacy, PII detection/redaction, PETs, data security, AI guardrail, SBOM/supply-chain, and compliance-as-code libraries. Verified via GitHub API on 2026-12-29 (zero archived, zero >24mo stale).",
   "schema_version": "1.0.0",
-  "verified_at": "2026-12-28T16:30:00+08:00",
+  "verified_at": "2026-12-29T09:35:00+08:00",
   "timezone": "Asia/Shanghai (UTC+8)",
-  "count": 103,
+  "count": 105,
   "records": [
     {
       "full_name": "google/magika",
@@ -825,6 +825,25 @@
       "verified_at": "2026-12-28T08:15:00Z"
     },
     {
+      "id": "openmined-tenseal",
+      "full_name": "OpenMined/TenSEAL",
+      "url": "https://github.com/OpenMined/TenSEAL",
+      "category": "pets",
+      "subcategory": "homomorphic_encryption",
+      "stargazers_count": 1049,
+      "forks_count": 175,
+      "license": "Apache-2.0",
+      "license_effective": "Apache-2.0",
+      "language": "C++",
+      "pushed_at": "2026-10-23T23:51:14Z",
+      "archived": false,
+      "homepage": "",
+      "description_en": "OpenMined library for homomorphic encryption operations on tensors (CKKS/BFV over Microsoft SEAL) with Python/PyTorch bindings.",
+      "description_zh": "OpenMined 开源张量同态加密计算库（C++/Python，基于 Microsoft SEAL），支持 CKKS/BFV 密文张量运算与隐私机器学习推理。",
+      "why_it_matters": "Bridges Microsoft SEAL C++ primitives with Python/PyTorch tensor workflows for encrypted ML inference.",
+      "verified_at": "2026-12-29T09:35:00+08:00"
+    },
+    {
       "id": "nvidia-nvflare",
       "full_name": "NVIDIA/NVFlare",
       "url": "https://github.com/NVIDIA/NVFlare",
@@ -1642,6 +1661,25 @@
       "why_it_matters": "Enables smooth enterprise rollout across massive monorepos without legacy false-positive lockouts.",
       "verified_at": "2026-12-27T11:00:00Z",
       "id": "yelp-detect-secrets"
+    },
+    {
+      "id": "notinferred-keypaste",
+      "full_name": "notinferred/keypaste",
+      "url": "https://github.com/notinferred/keypaste",
+      "category": "secret_scanning_dlp",
+      "subcategory": "secrets_management_kms",
+      "stargazers_count": 2857,
+      "forks_count": 14,
+      "license": "AGPL-3.0",
+      "license_effective": "AGPL-3.0",
+      "language": "C#",
+      "pushed_at": "2026-12-29T00:24:13Z",
+      "archived": false,
+      "homepage": "https://keypaste.com",
+      "description_en": "Open-source local secrets manager backed by KeePass (KDBX) that eliminates plaintext .env files and enforces human approval or policy rules before AI agents receive secrets.",
+      "description_zh": "基于 KeePass（KDBX）的开源本地密钥管理器（C#/AGPL-3.0），消除明文 .env 文件并对 AI Agent 获取凭据实施人工审批与规则管控。",
+      "why_it_matters": "Directly mitigates plaintext .env credential exposure and uncontrolled secret exfiltration by autonomous coding/AI agents.",
+      "verified_at": "2026-12-29T09:35:00+08:00"
     },
     {
       "id": "gitguardian-ggshield",

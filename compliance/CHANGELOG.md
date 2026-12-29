@@ -2,6 +2,12 @@
 
 本库的数据(归档来源)由 `scripts/fetch_sources.py` 维护;本文件记录内容与结构性变更。
 
+## 2026-12-29 — 每日雷达增量更新（活跃开源库 103 → 105）
+
+- `data/oss_libraries.json` 新增 **2 个** GitHub API 实测活跃开源库（`103 → 105`，零归档、零僵尸仓）：
+  - `OpenMined/TenSEAL`（PETs / 同态加密，C++/Python，Apache-2.0，1,049★）：基于 Microsoft SEAL 的张量同态加密计算库；
+  - `notinferred/keypaste`（机密扫描与防泄漏 / 密钥管理，C#，AGPL-3.0，2,857★）：基于 KeePass（KDBX）的本地密钥管理器，消除明文 `.env` 并为 AI Agent 凭据访问提供审批与策略门禁。
+
 ## 2026-12-28(第四轮)— RegID 扩容至 81 条 + 开源库扩容至 103 个 + 32 源官方雷达
 
 ### 修正：9 处实测核验勘误与归档升级

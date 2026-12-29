@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this corpus, RegID catalog, or verification scripts in research, policy engineering, or compliance tooling, please cite it using the metadata below."
+type: dataset
+title: "China Data Compliance: Verifiable China & Global Data Security, Privacy, and AI Regulatory Corpus"
+version: "2026.12.28"
+date-released: "2026-12-28"
+license: CC-BY-4.0
+repository-code: "https://github.com/international-explore/china-data-compliance"
+url: "https://github.com/international-explore/china-data-compliance"
+authors:
+  - family-names: Cui
+    given-names: Huan
+    alias: cuihuan
+  - name: "International Explore Contributors"
+keywords:
+  - data-privacy
+  - data-security
+  - china-data-compliance
+  - pipl
+  - gdpr
+  - eu-ai-act
+  - compliance-as-code
+  - regtech
+  - regulatory-corpus
+abstract: >-
+  An offline-verifiable, SHA-256-archived corpus of Chinese and global data
+  security, privacy, and AI compliance instruments featuring 91 archived
+  official primary sources, 168 script-verified verbatim quotes, 84
+  machine-readable obligations, 81 cross-jurisdiction canonical Regulation
+  Identifiers (RegID v1.0), 103 live-verified active open-source privacy and
+  security libraries, and a zero-dependency multi-source regulatory radar.
