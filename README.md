@@ -1,6 +1,6 @@
 # 国内隐私技术与数据合规交流 · Awesome Privacy Chinese [![Awesome](https://awesome.re/badge-flat.svg)](https://awesome.re) [![License](https://img.shields.io/github/license/international-explore/awesome-privacy-chinese.svg?color=green)](https://github.com/international-explore/awesome-privacy-chinese/blob/main/LICENSE) ![](https://img.shields.io/github/last-commit/international-explore/awesome-privacy-chinese)
 
-> **English Overview**: Curated Chinese & global data privacy, data security, and AI compliance knowledge base — spanning a **SHA-256-verifiable primary law archive** (standalone repo: [`international-explore/china-data-compliance`](https://github.com/international-explore/china-data-compliance), mirrored in [`./compliance/`](./compliance/), 91 official archives & 168 verbatim script-verified quotes), a **cross-jurisdiction canonical Regulation Identifier (`RegID v1.0`) catalog (81 instruments)**, **105 live-verified active open-source privacy/PETs/AI-security/SBOM libraries**, a **32-source daily regulatory radar**, whitepapers, and engineering practices.
+> **English Overview**: Curated Chinese & global data privacy, data security, and AI compliance knowledge base — spanning a **SHA-256-verifiable primary law archive** (standalone repo: [`international-explore/china-data-compliance`](https://github.com/international-explore/china-data-compliance), mirrored in [`./compliance/`](./compliance/), 91 official archives & 168 verbatim script-verified quotes), a **cross-jurisdiction canonical Regulation Identifier (`RegID v1.0`) catalog (81 instruments)**, **107 live-verified active open-source privacy/PETs/AI-security/SBOM libraries**, a **32-source daily regulatory radar**, whitepapers, and engineering practices.
 
 > 旨在收集和分享隐私保护、数据安全与 AI 合规相关的一手法规、规范标识、活跃开源库、隐私计算技术、白皮书与落地实践（2026-12 更新）。
 
@@ -18,7 +18,7 @@
     * [🗞️ 历史新闻归档](./news/) - 隐私相关时事新闻按月归档
         * [2023年01月](./news/202301.md) · [02月](./news/202302.md) · [03月](./news/202303.md) · [04月](./news/202304.md) · [05月](./news/202305.md) · [06月](./news/202306.md) · [07月](./news/202307.md) · [08月](./news/202308.md) · [2022全年](./news/2022_ALL.md)
 * 技术工具与开源库
-    * [🧰 2026 开源隐私与数据安全工具库（105 个实测活跃）](#2026-开源隐私与数据安全工具库105-个实测活跃) - PII 脱敏、合规即代码、PETs、AI/LLM/Agent 安全护栏、数据血缘治理、机密扫描与 SBOM/合规 Schema
+    * [🧰 2026 开源隐私与数据安全工具库（107 个实测活跃）](#2026-开源隐私与数据安全工具库107-个实测活跃) - PII 脱敏、合规即代码、PETs、AI/LLM/Agent 安全护栏、数据血缘治理、机密扫描与 SBOM/合规 Schema
     * [🚀 隐私新技术](#隐私新技术) - 隐私相关的新技术，隐私计算、隐私检测等
     * [🔨 工具收集](#相关工具) - 隐私相关的一些工具
     * [📘 相关书籍](#书籍) - 隐私相关书籍推荐
@@ -472,9 +472,9 @@
     * [美团安全中心](https://security.meituan.com/)
 
 <!-- OSS_LIBS_START -->
-## 2026 开源隐私与数据安全工具库（105 个实测活跃）
+## 2026 开源隐私与数据安全工具库（107 个实测活跃）
 
-> 全部 **105** 个开源仓库均于 `2026-12-29` 经 GitHub API 实测核验（**零归档、零僵尸仓**，剔除 `protectai/llm-guard`、`ethyca/fides`、`bytedance/godlp` 等已归档/停更项目；机读清单见 [`compliance/data/oss_libraries.json`](./compliance/data/oss_libraries.json)，支持每日雷达自动发现增量新库）。
+> 全部 **107** 个开源仓库均于 `2026-12-30` 经 GitHub API 实测核验（**零归档、零僵尸仓**，剔除 `protectai/llm-guard`、`ethyca/fides`、`bytedance/godlp` 等已归档/停更项目；机读清单见 [`compliance/data/oss_libraries.json`](./compliance/data/oss_libraries.json)，支持每日雷达自动发现增量新库）。
 
 ### 1. PII 识别、脱敏、合成数据与保险库
 
@@ -580,6 +580,7 @@
 | [MarquezProject/marquez](https://github.com/MarquezProject/marquez) | Java | Apache-2.0 | 2,329 | 2026-12-20 | OpenLineage 官方参考元数据服务（Apache-2.0），聚合版本化并可视化全链路数据血缘与加工审计。 |
 | [apache/polaris](https://github.com/apache/polaris) | Java | Apache-2.0 | 2,158 | 2026-12-27 | Apache 开源 Iceberg 互操作目录，提供细粒度 RBAC 管控与临时凭证签发，杜绝静态密钥滥用。 |
 | [apache/ranger](https://github.com/apache/ranger) | Java | Apache-2.0 | 1,097 | 2026-12-26 | 企业级集中式数据授权框架（Apache-2.0），支持敏感标签驱动的列脱敏、行过滤与全链路审计。 |
+| [odpi/egeria](https://github.com/odpi/egeria) | Java | Apache-2.0 | 932 | 2026-12-29 | Linux Foundation 开源开放元数据与数据治理平台 Egeria（Java/Apache-2.0），提供分布式元数据知识图谱、跨平台血缘交换与自动化合规治理引擎。 |
 
 ### 6. 机密扫描、配置加密与防泄漏
 
@@ -595,6 +596,7 @@
 | [notinferred/keypaste](https://github.com/notinferred/keypaste) | C# | AGPL-3.0 | 2,857 | 2026-12-29 | 基于 KeePass（KDBX）的开源本地密钥管理器（C#/AGPL-3.0），消除明文 .env 文件并对 AI Agent 获取凭据实施人工审批与规则管控。 |
 | [GitGuardian/ggshield](https://github.com/GitGuardian/ggshield) | Python | MIT | 2,041 | 2026-12-28 | GitGuardian 开源密钥防泄漏 CLI（Python/MIT），覆盖 500+ 凭证类型，支持 Git 提交、镜像与 IaC 扫描。 |
 | [mongodb/kingfisher](https://github.com/mongodb/kingfisher) | Rust | Apache-2.0 | 1,378 | 2026-12-22 | MongoDB 开源高性能 Rust 密钥扫描与实时验证引擎（Apache-2.0），支持爆炸半径映射与多语言嵌入。 |
+| [duriantaco/skylos](https://github.com/duriantaco/skylos) | Python | Apache-2.0 | 1,030 | 2026-12-29 | 本地开源 AI 编程 Agent 代码审查与 PR 安全门禁（Python/Apache-2.0），在合并前自动拦截密钥泄露、污点漏洞、幻觉依赖包与跳过测试等风险。 |
 
 ### 7. 合规 Schema、OSCAL、SBOM 与软件供应链合规
 

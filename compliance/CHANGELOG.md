@@ -2,6 +2,12 @@
 
 本库的数据(归档来源)由 `scripts/fetch_sources.py` 维护;本文件记录内容与结构性变更。
 
+## 2026-12-30 — 每日雷达增量更新（活跃开源库 105 → 107）
+
+- `data/oss_libraries.json` 新增 **2 个** GitHub API 实测活跃开源库（`105 → 107`，零归档、零僵尸仓）：
+  - `odpi/egeria`（数据分类分级与治理 / 开放元数据治理，Java，Apache-2.0，932★）：Linux Foundation 开源开放元数据与数据治理平台，提供分布式元数据知识图谱、跨平台血缘交换与自动化合规治理引擎；
+  - `duriantaco/skylos`（机密扫描与防泄漏 / AI Agent 代码安全门禁，Python，Apache-2.0，1,030★）：本地开源 AI 编程 Agent 代码审查与 PR 安全门禁，在合并前自动拦截密钥泄露、污点漏洞与幻觉依赖包。
+
 ## 2026-12-29 — 每日雷达增量更新（活跃开源库 103 → 105）
 
 - `data/oss_libraries.json` 新增 **2 个** GitHub API 实测活跃开源库（`103 → 105`，零归档、零僵尸仓）：

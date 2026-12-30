@@ -1,6 +1,6 @@
 # 中国数据与隐私合规资料库 · China Data Compliance [![Validate](https://github.com/international-explore/china-data-compliance/actions/workflows/validate.yml/badge.svg)](https://github.com/international-explore/china-data-compliance/actions/workflows/validate.yml) [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/) [![Last Commit](https://img.shields.io/github/last-commit/international-explore/china-data-compliance)](https://github.com/international-explore/china-data-compliance/commits/main)
 
-> **English Overview**: A machine-readable, SHA-256-verifiable corpus of China & global data security, privacy, and AI compliance instruments — **91 archived official primary sources**, **168 verbatim script-verified quotes**, **50 Chinese laws/rules/standards** (`data/regulations.json`), **81 cross-jurisdiction canonical Regulation Identifiers (`RegID v1.0`)** (`data/global_regid_catalog.json`), **105 live-verified active OSS privacy, PETs, AI-security & SBOM libraries** (`data/oss_libraries.json`), and a zero-dependency daily regulatory radar covering **32 official Tier-1 feeds** (`scripts/radar_crawl.py`). Designed as an auditable foundation for privacy/compliance-as-code engineering.
+> **English Overview**: A machine-readable, SHA-256-verifiable corpus of China & global data security, privacy, and AI compliance instruments — **91 archived official primary sources**, **168 verbatim script-verified quotes**, **50 Chinese laws/rules/standards** (`data/regulations.json`), **81 cross-jurisdiction canonical Regulation Identifiers (`RegID v1.0`)** (`data/global_regid_catalog.json`), **107 live-verified active OSS privacy, PETs, AI-security & SBOM libraries** (`data/oss_libraries.json`), and a zero-dependency daily regulatory radar covering **32 official Tier-1 feeds** (`scripts/radar_crawl.py`). Designed as an auditable foundation for privacy/compliance-as-code engineering.
 
 中国数据/隐私合规的**可核验**参考库:法律法规体系、国家标准、执法案例、数据跨境、生成式 AI 合规、全球法规标识库（RegID）与活跃开源隐私安全库。
 
@@ -8,7 +8,7 @@
 
 - **91 份官方来源全部归档在仓内**（覆盖 2016–2026 年底全国人大、国务院、网信办令第 11–25 号、公安部、国密局、工信部、TC260 实践指南等），每份记录来源 URL、取回时间与 **sha256**（原始字节与抽取文本各一份摘要）。clone 下来**离线**就能复核，也能验证归档没被改过。
 - **168 条引文 + 61 处数量口径由脚本逐字校验**，改一个字 CI 就红。
-- **81 条跨法域统一法规标识（RegID v1.0）** + **105 个实测活跃的开源隐私/数据安全/AI护栏/SBOM库** + **32 个官方一手数据源每日雷达**，可直接作为合规工程、策略引擎与 RAG 检索的机读底座。
+- **81 条跨法域统一法规标识（RegID v1.0）** + **107 个实测活跃的开源隐私/数据安全/AI护栏/SBOM库** + **32 个官方一手数据源每日雷达**，可直接作为合规工程、策略引擎与 RAG 检索的机读底座。
 
 **脚本保证的是什么、不保证什么**(重要):脚本校验「引文确实逐字存在于归档原文」与「摘要里的数量与原文一致」;**引文与摘要的语义对应关系是人工核对的**。文档正文中尚未取得归档佐证的条目一律标 ⚠️,并写明「这条我能不能自己查」。
 
@@ -51,7 +51,7 @@ python3 scripts/fetch_sources.py --only <source-id>
   按 `kind`(deadline/threshold/filing/…)与 `topic` 筛选可当合规日历骨架用;**具体到期日需按各条的触发事件自行推算**,本表不含日期列。
 - [`data/regulations.json`](data/regulations.json) — **50 部**中国法规、规章、国标与实践指南（全部附规范 `reg_id` 与逐字核验引文）
 - [`data/global_regid_catalog.json`](data/global_regid_catalog.json) — **81 条**跨法域规范法规标识（RegID v1.0），覆盖 CN / EU / UK / US（联邦 + 14 州隐私/AI 法）/ SG / VN / MY / IN / JP / KR / AU / ISO，含官方文号、施行/生效里程碑与抓取源映射
-- [`data/oss_libraries.json`](data/oss_libraries.json) — **105 个**实测活跃的开源隐私、脱敏、PETs（MPC/DP/FHE/TEE）、AI/Agent 安全护栏与红队、数据血缘治理、机密扫描与 SBOM/软件供应链合规库（零归档、零僵尸仓，含有效许可证与最近活跃时间）
+- [`data/oss_libraries.json`](data/oss_libraries.json) — **107 个**实测活跃的开源隐私、脱敏、PETs（MPC/DP/FHE/TEE）、AI/Agent 安全护栏与红队、数据血缘治理、机密扫描与 SBOM/软件供应链合规库（零归档、零僵尸仓，含有效许可证与最近活跃时间）
 - [`data/enforcement_cases.csv`](data/enforcement_cases.csv) — 13 条执法记录
 - schema 见 [`data/schema/`](data/schema/)
 

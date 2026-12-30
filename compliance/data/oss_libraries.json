@@ -1,9 +1,9 @@
 {
-  "_comment": "Curated, live-verified open-source privacy, PII detection/redaction, PETs, data security, AI guardrail, SBOM/supply-chain, and compliance-as-code libraries. Verified via GitHub API on 2026-12-29 (zero archived, zero >24mo stale).",
+  "_comment": "Curated, live-verified open-source privacy, PII detection/redaction, PETs, data security, AI guardrail, SBOM/supply-chain, and compliance-as-code libraries. Verified via GitHub API on 2026-12-30 (zero archived, zero >24mo stale).",
   "schema_version": "1.0.0",
-  "verified_at": "2026-12-29T09:35:00+08:00",
+  "verified_at": "2026-12-30T09:35:00+08:00",
   "timezone": "Asia/Shanghai (UTC+8)",
-  "count": 105,
+  "count": 107,
   "records": [
     {
       "full_name": "google/magika",
@@ -1529,6 +1529,25 @@
       "id": "apache-ranger"
     },
     {
+      "id": "odpi-egeria",
+      "full_name": "odpi/egeria",
+      "url": "https://github.com/odpi/egeria",
+      "category": "data_governance_access",
+      "subcategory": "open_metadata_governance",
+      "stargazers_count": 932,
+      "forks_count": 267,
+      "license": "Apache-2.0",
+      "license_effective": "Apache-2.0",
+      "language": "Java",
+      "pushed_at": "2026-12-29T23:44:55Z",
+      "archived": false,
+      "homepage": "https://egeria-project.org",
+      "description_en": "Linux Foundation open metadata and data governance platform providing an open type system, distributed knowledge graph, and automated governance action engines.",
+      "description_zh": "Linux Foundation 开源开放元数据与数据治理平台 Egeria（Java/Apache-2.0），提供分布式元数据知识图谱、跨平台血缘交换与自动化合规治理引擎。",
+      "why_it_matters": "Peer-to-peer open metadata exchange standard unifying classification, lineage, and retention policies across heterogeneous enterprise catalogs.",
+      "verified_at": "2026-12-30T09:35:00+08:00"
+    },
+    {
       "full_name": "aquasecurity/trivy",
       "url": "https://github.com/aquasecurity/trivy",
       "category": "secret_scanning_dlp",
@@ -1718,6 +1737,25 @@
       "why_it_matters": "Modern Rust-native secret scanner (2025–2026) succeeding archived noseyparker, embeddable in DLP.",
       "verified_at": "2026-12-27T11:00:00Z",
       "id": "mongodb-kingfisher"
+    },
+    {
+      "id": "duriantaco-skylos",
+      "full_name": "duriantaco/skylos",
+      "url": "https://github.com/duriantaco/skylos",
+      "category": "secret_scanning_dlp",
+      "subcategory": "ai_agent_code_security_gate",
+      "stargazers_count": 1030,
+      "forks_count": 86,
+      "license": "Apache-2.0",
+      "license_effective": "Apache-2.0",
+      "language": "Python",
+      "pushed_at": "2026-12-29T16:05:56Z",
+      "archived": false,
+      "homepage": "https://skylos.dev/",
+      "description_en": "Local open-source CLI and PR security gate auditing AI coding agent diffs for hardcoded secrets, taint bugs, slopsquatting packages, and vulnerable dependencies.",
+      "description_zh": "本地开源 AI 编程 Agent 代码审查与 PR 安全门禁（Python/Apache-2.0），在合并前自动拦截密钥泄露、污点漏洞、幻觉依赖包与跳过测试等风险。",
+      "why_it_matters": "Addresses AI-generated code supply-chain and secret-leakage risks locally before merge without external SaaS data upload.",
+      "verified_at": "2026-12-30T09:35:00+08:00"
     },
     {
       "id": "anchore-syft",
