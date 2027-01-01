@@ -329,7 +329,7 @@
       "title_zh": "数据安全技术 电子产品信息清除技术要求",
       "title_en": "Data Security Technology — Technical Requirements for Information Erasure of Electronic Products",
       "doc_type": "mandatory_standard",
-      "status": "adopted_not_yet_in_force",
+      "status": "in_force",
       "promulgated_date": "2025-12-02",
       "effective_date": "2027-01-01",
       "milestones": [
@@ -346,7 +346,7 @@
       "http_verified_status": "HTTP_200",
       "feed_source": "cn-cac-wlaq",
       "verification": "unverified",
-      "notes": "CAC official announcement verified HTTP 200; standard full text not archived.",
+      "notes": "CAC official announcement verified HTTP 200; standard full text not archived. Transitioned to in_force on scheduled effective date 2027-01-01 (no postponement announced).",
       "machine_url": "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=5C4386F0FACDE55499DA42891EA3A9D5"
     },
     {
@@ -1370,13 +1370,21 @@
       "title_zh": "科罗拉多州自动化决策技术法案 (SB26-189，替代 SB24-205)",
       "title_en": "Colorado Automated Decision-Making Technology Act (SB26-189)",
       "doc_type": "statute",
-      "status": "adopted_not_yet_in_force",
+      "status": "in_force",
       "promulgated_date": "2026-05-14",
       "effective_date": "2027-01-01",
       "milestones": [
         {
           "date": "2027-01-01",
           "scope": "Covered ADMT developer documentation & deployer consumer disclosure/review obligations apply to consequential decisions"
+        },
+        {
+          "date": "2027-01-14",
+          "scope": "Colorado Department of Law implementing rules effective date (finalized 2026-11-19)"
+        },
+        {
+          "date": "2027-04-01",
+          "scope": "End of 3-month Colorado AG enforcement deferral"
         }
       ],
       "domains": [
@@ -1391,7 +1399,7 @@
         "US-CO-ACT-SB24-205"
       ],
       "verification": "unverified",
-      "notes": "Governor signed 2026-05-14 (Ch. 131); explicitly repeals and reenacts SB 24-205 with new ADMT duties starting 2027-01-01 (verbatim from leg.colorado.gov HTTP 200 on 2026-12-28)."
+      "notes": "Governor signed 2026-05-14 (Ch. 131); explicitly repeals and reenacts SB 24-205 with new ADMT duties starting 2027-01-01 (verbatim from leg.colorado.gov HTTP 200 on 2026-12-28). Transitioned to in_force on 2027-01-01; AG implementing rules take effect 2027-01-14 with a 3-month enforcement deferral."
     },
     {
       "id": "us-de-code-12d",

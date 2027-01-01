@@ -46,7 +46,7 @@
 | `CN-NORM-CAC-2026-04` | CN | [网络安全标识管理办法](https://www.miit.gov.cn/jgsj/waj/wjfb/art/2026/art_b269dcde9d9d4381b35119b0b1d88f83.html) | 国信办发文〔2026〕4号 | 2026-07-01 | 现行有效 |
 | `CN-ORDER-CAC-2026-24` | CN | [网络数据安全风险评估办法](https://www.cac.gov.cn/2026-06/18/c_1783525609815499.htm) | 国家网信办、工信部、公安部令 第24号 | 2026-08-20 | 现行有效 |
 | `CN-ORDER-CAC-2026-25` | CN | [小型个人信息处理者个人信息保护简化措施规定](https://www.cac.gov.cn/2026-07/24/c_1786638889704872.htm) | 国家网信办、公安部令 第25号 | 2026-09-01 | 现行有效 |
-| `CN-STD-GB46864-2025` | CN | [数据安全技术 电子产品信息清除技术要求](https://www.cac.gov.cn/2025-12/13/c_1767269721368254.htm) | GB 46864-2025 | 2027-01-01（下一节点: 2027-01-01） | 已公布待施行 |
+| `CN-STD-GB46864-2025` | CN | [数据安全技术 电子产品信息清除技术要求](https://www.cac.gov.cn/2025-12/13/c_1767269721368254.htm) | GB 46864-2025 | 2027-01-01 | 现行有效 |
 | `CN-NORM-CAC-2026-09` | CN | [分布式数字身份互通互认应用规定](https://www.cac.gov.cn/2026-11/27/c_1797537998148556.htm) | 国信办发文〔2026〕9号 | 2027-03-01（下一节点: 2027-03-01） | 已公布待施行 |
 | `CN-GUIDE-TC260-2026-139` | CN | [网络安全标准实践指南——个人信息保护 个人信息识别指南](https://www.tc260.org.cn/tc260/tzgg/202612/1f38ae6dffab47f5b7b3e432f3ceaaaf.shtml) | 网安秘字〔2026〕139号 | 2026-12-10 | 现行有效 |
 | `CN-DRAFT-TC260-2026-142` | CN | [网络安全标准实践指南——人工智能生成合成内容标识方法 应用场景 终端智能助手等4项（征求意见稿）](https://www.tc260.org.cn/tc260/tzgg/202612/04ae3d2f4f764f3db3b5380b6ddd810f.shtml) | 网安秘字〔2026〕142号 | 2026-12-25 | 征求意见稿（未生效） |
@@ -82,9 +82,9 @@
 | `US-NIST-AI-100-1` | US | [NIST 人工智能风险管理框架 1.0 (AI RMF 1.0)](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf) | NIST AI 100-1 | 2023-01-26 | 现行有效 |
 | `US-NIST-AI-600-1` | US | [NIST 生成式人工智能风险轮廓](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf) | NIST AI 600-1 | 2024-07-26 | 现行有效 |
 | `US-NIST-CSWP-40` | US | [NIST 隐私框架 1.1 版](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.40.pdf) | NIST CSWP 40 | 2026-12-08 | 现行有效 |
-| `US-CA-CPPA-2026` | US-CA | [加州隐私保护局 CCPA 最终条例（ADMT、风险评估与网络安全审计）](https://cppa.ca.gov/regulations/) | 11 CCR Div. 6 (2025 Final Rulemaking: ADMT, Risk Assessments, Cybersecurity Audits) | 2026-01-01（下一节点: 2027-01-01） | 分阶段施行 |
+| `US-CA-CPPA-2026` | US-CA | [加州隐私保护局 CCPA 最终条例（ADMT、风险评估与网络安全审计）](https://cppa.ca.gov/regulations/) | 11 CCR Div. 6 (2025 Final Rulemaking: ADMT, Risk Assessments, Cybersecurity Audits) | 2026-01-01（下一节点: 2028-04-01） | 分阶段施行 |
 | `US-CA-ACT-SB362` | US-CA | [加州删除法案 (SB 362 / DROP 一站式数据经纪商删除平台)](https://cppa.ca.gov/data_broker_registry/) | SB 362 (Cal. Civ. Code § 1798.99.80 et seq.) — Delete Act & DROP | 2024-01-01（下一节点: 2028-01-01） | 现行有效 |
-| `US-CO-ACT-SB26-189` | US-CO | [科罗拉多州自动化决策技术法案 (SB26-189，替代 SB24-205)](https://leg.colorado.gov/bills/sb26-189) | SB26-189 (Ch. 131, 2026 Session Laws; repeals & reenacts SB24-205) | 2027-01-01（下一节点: 2027-01-01） | 已公布待施行 |
+| `US-CO-ACT-SB26-189` | US-CO | [科罗拉多州自动化决策技术法案 (SB26-189，替代 SB24-205)](https://leg.colorado.gov/bills/sb26-189) | SB26-189 (Ch. 131, 2026 Session Laws; repeals & reenacts SB24-205) | 2027-01-01（下一节点: 2027-01-14） | 现行有效 |
 | `US-DE-CODE-12D` | US-DE | [特拉华州个人数据隐私法 (DPDPA)](https://delcode.delaware.gov/title6/c012d/index.html) | Del. Code tit. 6, Ch. 12D (84 Del. Laws, c. 197 / HB 154) | 2025-01-01 | 现行有效 |
 | `US-FL-STAT-501` | US-FL | [佛罗里达州数字权利法案 (FDBR)](https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0500-0599/0501/0501PartVContentsIndex.html) | Fla. Stat. § 501.701 et seq. (Ch. 2023-201 / SB 262) | 2024-07-01 | 现行有效 |
 | `US-IA-CODE-715D` | US-IA | [爱荷华州消费者数据保护法 (ICDPA)](https://www.legis.iowa.gov/docs/code/715D.pdf) | Iowa Code Ch. 715D (SF 262) | 2025-01-01 | 现行有效 |
