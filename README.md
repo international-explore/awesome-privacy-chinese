@@ -741,6 +741,7 @@
 * 中文书籍
     * [联邦学习](https://book.douban.com/subject/35062813/)
     * [《Tor 解剖》(Anatomia di Tor / Onion Routing Anatomy)](https://github.com/aleff-github/onion-routing-anatomy/tree/main/book/zh-Hans) - 免费开源的 Tor 协议技术书籍，包含 20 个 Python 和 Docker 实验；中文版由 AI 翻译，尚未经母语者审校。
+    * [《高性价比安全指南》](https://yuzhang-zhong.github.io/how-to-stay-safe/?lang=zh) - 免费开源的个人安全手册，110 条建议讲账户、转账、假消息、隐私和 AI Agent 权限，每条写明耗时、收益和证据等级；来源都打开核对过，尚未逐篇人工复核全文。
 * 英文视频
     * [TED - Why Privacy Matters](https://www.ted.com/talks/glenn_greenwald_why_privacy_matters) - by Glenn Greenwald
     * [TED - Online Privacy Doesn't Exist](https://www.youtube.com/watch?v=LgWrD3EJ1Do) - 数据导致的意想不到的危险，作者：Denelle Dixon
